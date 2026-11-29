@@ -15,7 +15,7 @@ import { getImage } from '@/db/db';
 describe('SaveCreation / LoadCreation', () => {
   beforeEach(async () => { await useGallery.getState().clear(); });
 
-  it('guarda imagen y miniatura; con editingId actualiza', async () => {
+  it('guarda imagen y miniatura; cada foto es nueva y conserva la original', async () => {
     const look = defaultLookFor('sofi');
     const a = await saveCreation(look, { backgroundId: 'bg-beach', frameId: null });
     expect(useGallery.getState().items).toHaveLength(1);
@@ -24,10 +24,13 @@ describe('SaveCreation / LoadCreation', () => {
     const { composeScene } = await import('@/utils/ImageComposer');
     const sizes = vi.mocked(composeScene).mock.calls.map((c) => c[2].width);
     expect(sizes).toEqual(expect.arrayContaining([1600, 320]));
+    // Varias fotos seguidas (incluso viniendo de "volver a editar") no se sobrescriben.
     const b = await saveCreation(look, { backgroundId: 'bg-stars', frameId: 'fr-gold' }, a.id);
-    expect(b.id).toBe(a.id);
-    expect(useGallery.getState().items).toHaveLength(1);
-    expect(useGallery.getState().items[0].scene.backgroundId).toBe('bg-stars');
+    const c = await saveCreation(look, { backgroundId: 'bg-garden', frameId: null }, a.id);
+    expect(new Set([a.id, b.id, c.id]).size).toBe(3);
+    expect(b.parentId).toBe(a.id);
+    expect(useGallery.getState().items).toHaveLength(3);
+    expect(useGallery.getState().items.find((x) => x.id === a.id)?.scene.backgroundId).toBe('bg-beach');
   });
   it('loadCreation carga look, escena y va al salón', async () => {
     const look = { ...defaultLookFor('sofi'), hair: { styleId: 'x-test', color: { mode: 'rainbow' as const } } };

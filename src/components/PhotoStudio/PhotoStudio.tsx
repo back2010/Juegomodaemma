@@ -43,8 +43,9 @@ export function PhotoStudio() {
     setBusy(true); setFlash(true); sfx.play('sparkle');
     setTimeout(() => alive.current && setFlash(false), 450);
     try {
-      const rec = await saveCreation(look, photo.scene, photo.editingCreationId);
-      setPhoto({ scene: photo.scene, editingCreationId: rec.id });
+      await saveCreation(look, photo.scene, photo.editingCreationId);
+      // Se mantiene el origen (si lo hay) solo como referencia: la siguiente foto también será nueva.
+      setPhoto({ scene: photo.scene, editingCreationId: photo.editingCreationId });
       sfx.play('chime'); void voice.say('photo.saved');
       if (alive.current) { setSaved(true); setTimeout(() => alive.current && setSaved(false), 1600); }
     } catch (e) { console.error(e); } finally { if (alive.current) setBusy(false); }

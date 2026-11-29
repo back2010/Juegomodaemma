@@ -1,7 +1,9 @@
 .editor { height: 100%; display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: var(--gap); padding: 0 20px 20px; }
 .stage {
   position: relative; border-radius: var(--radius); min-height: 0; overflow: hidden;
-  background: radial-gradient(circle at 50% 40%, #fff 0, #ffe3f3 45%, #f6d2ff 100%);
+  /* Translúcido: deja ver la recámara de la princesa detrás. */
+  background: radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.78) 0, rgba(255, 240, 250, 0.45) 55%, rgba(246, 210, 255, 0.25) 100%);
+  backdrop-filter: blur(2px); -webkit-backdrop-filter: blur(2px);
   border: 6px solid #fff; box-shadow: var(--shadow);
 }
 .stage::before {
