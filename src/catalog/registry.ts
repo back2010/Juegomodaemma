@@ -9,6 +9,14 @@ import makeup from '@/assets/makeup';
 import stickers from '@/assets/stickers';
 import clothes from '@/assets/clothes';
 import accessories from '@/assets/accessories';
+import princesa from '@/packs/princesa';
+
+/**
+ * Familias de arte que se muestran a la niña (D16). El arte SVG original sigue en el catálogo
+ * (pruebas y respaldo) pero ya no aparece en el juego.
+ */
+export const ACTIVE_FAMILIES = ['princesa'];
+export const familyOf = (x: { family?: string }) => x.family ?? 'svg';
 
 function byId<T extends { id: string }>(list: T[]) {
   const m = new Map<string, T>();
@@ -16,15 +24,24 @@ function byId<T extends { id: string }>(list: T[]) {
   return m;
 }
 
-const items: CatalogItem[] = [...clothes, ...accessories];
+// El arte SVG va primero (pruebas y respaldo); el juego usa `playableDolls` y filtra por familia.
+const items: CatalogItem[] = [...clothes, ...accessories, ...princesa.items];
+const allDolls: DollBase[] = [...dolls, ...princesa.dolls];
+const allHair: HairStyle[] = [...hair, ...princesa.hair];
+const allMakeup: MakeupStyle[] = [...makeup, ...princesa.makeup];
 const maps = {
-  dolls: byId(dolls), hair: byId(hair), makeup: byId(makeup), stickers: byId(stickers), items: byId(items),
+  dolls: byId(allDolls), hair: byId(allHair), makeup: byId(allMakeup), stickers: byId(stickers), items: byId(items),
 };
+const famOfDoll = (dollId?: string) => (dollId ? familyOf(maps.dolls.get(dollId) ?? {}) : undefined);
+const sameFamily = (x: { family?: string }, dollId?: string) => { const f = famOfDoll(dollId); return !f || familyOf(x) === f; };
 
 export const catalog = {
-  dolls: dolls as DollBase[],
-  hairStyles: hair as HairStyle[],
-  makeupStyles: makeup as MakeupStyle[],
+  /** Todas las muñecas (incluye las de familias ocultas). */
+  dolls: allDolls,
+  /** Muñecas que se muestran en el juego. */
+  playableDolls: allDolls.filter((d) => ACTIVE_FAMILIES.includes(familyOf(d))),
+  hairStyles: allHair,
+  makeupStyles: allMakeup,
   stickers: stickers as StickerDef[],
   items,
   doll: (id: string) => maps.dolls.get(id),
@@ -33,7 +50,10 @@ export const catalog = {
   sticker: (id: string) => maps.stickers.get(id),
   item: (id: string) => maps.items.get(id),
   itemsForSlot: (slot: WearSlot, dollId?: string) =>
-    items.filter((i) => i.slot === slot && (!i.compat?.dolls || !dollId || i.compat.dolls.includes(dollId))),
-  makeupOfKind: (k: MakeupKind) => (makeup as MakeupStyle[]).filter((m) => m.kind === k),
+    items.filter((i) => i.slot === slot && sameFamily(i, dollId) && (!i.compat?.dolls || !dollId || i.compat.dolls.includes(dollId))),
+  makeupOfKind: (k: MakeupKind, dollId?: string) => allMakeup.filter((m) => m.kind === k && sameFamily(m, dollId)),
+  hairFor: (dollId?: string) => allHair.filter((h) => sameFamily(h, dollId)),
+  /** Ítems (de cualquier slot) compatibles con la muñeca. */
+  itemsFor: (dollId?: string) => items.filter((i) => sameFamily(i, dollId) && (!i.compat?.dolls || !dollId || i.compat.dolls.includes(dollId))),
 };
 export type Catalog = typeof catalog;

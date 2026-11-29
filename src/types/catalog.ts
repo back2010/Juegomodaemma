@@ -7,7 +7,9 @@ import type { DollLook, HairColor } from './look';
 export type LayerId =
   | 'hairBack' | 'itemBack' | 'body' | 'shoes' | 'bottom' | 'top' | 'dress' | 'outer'
   | 'necklace' | 'hands' | 'bracelet' | 'ring' | 'head' | 'earrings' | 'face' | 'makeup'
-  | 'hairFront' | 'hairAcc' | 'glasses' | 'hat' | 'bag' | 'stickers';
+  | 'hairFront' | 'hairAcc' | 'glasses' | 'hat' | 'bag' | 'stickers'
+  // Capas extra para paquetes ilustrados (D16)
+  | 'gloves' | 'belt' | 'veil' | 'handL' | 'handR';
 
 export interface DollBase {
   id: string;
@@ -20,11 +22,23 @@ export interface DollBase {
   anchors: Record<AnchorName, Pt>;
   Body: SvgPart; Head: SvgPart; Face: SvgPart; Hands: SvgPart;
   defaultLook: Omit<DollLook, 'dollId'>;
+  /**
+   * Familia de arte (D16). Las muñecas solo usan ropa/peinados/maquillaje de su familia.
+   * Sin valor = 'svg' (arte vectorial original).
+   */
+  family?: string;
+  /** viewBox propio de la muñeca [x,y,w,h]; por defecto 0 0 600 1000. */
+  viewBox?: [number, number, number, number];
+  /** Recortes para miniaturas de cara y de cabello. */
+  crops?: { face: [number, number, number, number]; hair: [number, number, number, number] };
+  /** Escala de stickers relativa a la muñeca SVG (1 = radio ~40 en viewBox 600). */
+  stickerScale?: number;
 }
 
 export type WearSlot =
   | 'shoes' | 'bottom' | 'top' | 'dress' | 'outer' | 'necklace' | 'earrings' | 'bracelet'
-  | 'ring' | 'glasses' | 'hairAcc' | 'hat' | 'bag';
+  | 'ring' | 'glasses' | 'hairAcc' | 'hat' | 'bag'
+  | 'gloves' | 'belt' | 'veil' | 'handL' | 'handR';
 
 export interface ColorVariant { id: string; colorTags: [ColorName, ...ColorName[]]; palette: Palette }
 
@@ -57,6 +71,8 @@ export interface CatalogItem {
   suppresses?: WearSlot[];
   hairFit?: 'over' | 'compress';
   compat?: { dolls?: string[] };
+  /** Familia de arte (ver DollBase.family). */
+  family?: string;
   /** viewBox para miniatura [x,y,w,h] en coordenadas de la muñeca. */
   thumb?: [number, number, number, number];
 }
@@ -78,6 +94,9 @@ export interface HairStyle {
   Front: FC<HairPartProps>;
   /** Desplazamiento vertical de sombreros/coronas (negativo = más arriba). */
   hatOffsetY: number;
+  family?: string;
+  /** Colores propios del peinado (arte ilustrado): HairColor solid con `a` = hex. */
+  colors?: { hex: string; tag: ColorName }[];
 }
 export type { HairColor };
 
@@ -92,6 +111,11 @@ export interface MakeupStyle {
   /** Si se omite se usa la colocación por defecto del tipo (MAKEUP_PLACEMENT). */
   placement?: Placement;
   Part: SvgPart;
+  /** Parte que va debajo del resto del maquillaje (p.ej. el blanco del ojo). */
+  Under?: SvgPart;
+  family?: string;
+  /** Variantes propias (arte ilustrado): MakeupLayer.color = hex de la variante. */
+  variants?: { hex: string; tag: ColorName }[];
 }
 
 export interface StickerDef {

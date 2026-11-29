@@ -28,6 +28,12 @@ const MAX_MS = 1800;
 
 const wait = (ms: number) => new Promise<void>((r) => { setTimeout(r, ms); });
 
+/** Recorte de tarjeta para muñecas ilustradas: de la cabeza a las rodillas, en la proporción de la tarjeta. */
+function cardCropFor([x, y, w, h]: [number, number, number, number]): [number, number, number, number] {
+  const ch = h * 0.78, cw = ch * 0.55;
+  return [x + (w - cw) / 2 + w * 0.04, y + h * 0.02, cw, ch];
+}
+
 export function DollSelector() {
   const looks = useDolls((s) => s.looks);
   const selectDoll = useDolls((s) => s.selectDoll);
@@ -55,7 +61,7 @@ export function DollSelector() {
   return (
     <div className="doll-selector">
       <div className={`doll-row${chosen ? ' has-chosen' : ''}`} data-testid="doll-row">
-        {catalog.dolls.map((d, i) => {
+        {catalog.playableDolls.map((d, i) => {
           const [a, b] = CARD_TONES[i % CARD_TONES.length];
           const isChosen = chosen === d.id;
           return (
@@ -67,7 +73,7 @@ export function DollSelector() {
               <span className="doll-card-glow" aria-hidden="true" />
               <span className="doll-card-floor" aria-hidden="true" />
               <span className="doll-card-doll">
-                <DollRenderer look={looks[d.id] ?? defaultLookFor(d.id)} crop={CARD_CROP} idPrefix={`sel-${d.id}`} />
+                <DollRenderer look={looks[d.id] ?? defaultLookFor(d.id)} crop={d.viewBox ? cardCropFor(d.viewBox) : CARD_CROP} idPrefix={`sel-${d.id}`} />
               </span>
               <span className="doll-card-spark s1" aria-hidden="true" />
               <span className="doll-card-spark s2" aria-hidden="true" />

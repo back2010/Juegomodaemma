@@ -13,7 +13,8 @@ describe('accesorios', () => {
 
   it('cubre todas las categorías de accesorios', () => {
     const slots = new Set(accessories.map((a) => a.slot));
-    for (const s of ACCESSORY_SLOTS) expect(slots.has(s)).toBe(true);
+    // Slots del arte SVG (los nuevos —velo, objetos en mano— son de los paquetes ilustrados).
+    for (const s of ACCESSORY_SLOTS.filter((x) => !['veil', 'handL', 'handR'].includes(x))) expect(slots.has(s)).toBe(true);
   });
 
   it('hay figuras principales para los retos', () => {

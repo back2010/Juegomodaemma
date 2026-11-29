@@ -11,6 +11,8 @@ export interface ChallengeCatalog {
   stickers: StickerDef[];
   item(id: string): CatalogItem | undefined;
   sticker(id: string): StickerDef | undefined;
+  /** Ítems compatibles con la muñeca (familia de arte). Si falta, se usa `compat`. */
+  itemsFor?(dollId: string): CatalogItem[];
 }
 
 export type Challenge =
@@ -45,6 +47,8 @@ export const KIND_NOUNS: Record<string, Noun> = {
   'lentes de sol': { w: 'lentes de sol', g: 'm', pl: true }, 'moños': { w: 'moños', g: 'm', pl: true },
   'sombrero de fiesta': { w: 'sombrero de fiesta', g: 'm', pl: false }, 'traje de baño': { w: 'traje de baño', g: 'm', pl: false },
   'tutú': { w: 'tutú', g: 'm', pl: false }, zapatillas: { w: 'zapatillas', g: 'f', pl: true },
+  velo: { w: 'velo', g: 'm', pl: false }, guantes: { w: 'guantes', g: 'm', pl: true },
+  'cinturón': { w: 'cinturón', g: 'm', pl: false },
 };
 
 export const ACCESSORY_SLOTS: WearSlot[] = ['necklace', 'earrings', 'bracelet', 'ring', 'glasses', 'hairAcc', 'hat', 'bag'];
@@ -80,7 +84,8 @@ export function isChallengeMet(c: Challenge, look: DollLook, cat: ChallengeCatal
 /** Todos los retos posibles con el catálogo actual para la muñeca del look. */
 export function feasibleChallenges(look: DollLook, cat: ChallengeCatalog): Challenge[] {
   const out: Challenge[] = [];
-  const items = cat.items.filter((i) => fits(i, look.dollId) && KIND_NOUNS[i.kind]);
+  const pool = cat.itemsFor ? cat.itemsFor(look.dollId) : cat.items.filter((i) => fits(i, look.dollId));
+  const items = pool.filter((i) => KIND_NOUNS[i.kind]);
   const byKind = new Map<string, CatalogItem[]>();
   for (const i of items) byKind.set(i.kind, [...(byKind.get(i.kind) ?? []), i]);
 
@@ -96,7 +101,7 @@ export function feasibleChallenges(look: DollLook, cat: ChallengeCatalog): Chall
       for (const n of counts) if (n >= 2 && n <= 10) out.push({ type: 'itemCount', kind, slot, n });
     }
   }
-  const accShapes = new Set(cat.items.filter((i) => fits(i, look.dollId) && ACCESSORY_SLOTS.includes(i.slot) && i.shapeTag).map((i) => i.shapeTag!));
+  const accShapes = new Set(pool.filter((i) => ACCESSORY_SLOTS.includes(i.slot) && i.shapeTag).map((i) => i.shapeTag!));
   for (const shape of accShapes) out.push({ type: 'accShape', shape });
   const stickerShapes = new Set(cat.stickers.map((s) => s.shapeTag));
   for (const shape of stickerShapes) for (const n of [2, 3]) out.push({ type: 'sticker', shape, zone: 'hair', n });

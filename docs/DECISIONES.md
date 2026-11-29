@@ -17,3 +17,9 @@
 - D14. Un lock NO pausa el conteo: solo retrasa la invitación (evita congelar el contador si un lock no se libera).
 - D15. Los overlays del scheduler empiezan bajo la TopBar; durante invitación/actividad la TopBar solo muestra el
   candado de adultos (para poder cancelar una actividad obligatoria).
+- D16. Arte ilustrado por paquetes (primero "princesa", Princess Icy de igrastudios). `scripts/build-pack.py`
+  recorta todas las capas a un área común, las escala (WebP) y genera colores extra (rojo, rosa, amarillo,
+  verde, naranja, turquesa) y 3 tonos de piel más. `src/packs/<id>` las convierte en muñecas, prendas,
+  peinados y maquillaje del catálogo; cada elemento tiene `family` y la muñeca solo usa su familia. El arte
+  SVG original queda en el catálogo (pruebas/respaldo) pero el juego solo muestra `playableDolls`.
+- D17. Los recursos de paquetes comprados no deben publicarse sueltos: el repositorio debe ser privado.

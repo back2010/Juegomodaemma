@@ -1,6 +1,6 @@
 /** Miniaturas reutilizables (renderizan solo las capas necesarias, recortadas). */
 import { memo } from 'react';
-import type { CatalogItem, HairColor, MakeupKind, StickerDef } from '@/types';
+import type { CatalogItem, HairColor, LayerId, MakeupKind, StickerDef } from '@/types';
 import { DollRenderer } from '@/art/DollRenderer';
 import { SLOT_THUMB } from '@/art/layers';
 import { paletteOf, useIdp } from '@/art/kit';
@@ -34,13 +34,23 @@ export const MAKEUP_CROP: Record<MakeupKind, [number, number, number, number]> =
 };
 
 export const MakeupPreview = memo(function MakeupPreview({ kind, styleId, color, dollId }: { kind: MakeupKind; styleId: string; color: string; dollId: string }) {
-  const look = { ...base(dollId), makeup: { [kind]: { styleId, color, colorTag: 'rosa' as const, intensity: 1 as const } } };
-  return <DollRenderer look={look} only={['head', 'face', 'makeup']} crop={MAKEUP_CROP[kind]} />;
+  const doll = catalog.doll(dollId);
+  const layer = { styleId, color, colorTag: 'rosa' as const, intensity: 1 as const };
+  // Muñecas ilustradas: la cara está en el cuerpo y los ojos/iris se ven juntos, así que se parte del
+  // maquillaje por defecto y solo se cambia el tipo mostrado.
+  const look = doll?.crops
+    ? { ...base(dollId), makeup: { ...defaultLookFor(dollId).makeup, [kind]: layer } }
+    : { ...base(dollId), makeup: { [kind]: layer } };
+  const only: LayerId[] = doll?.crops ? ['body', 'face', 'makeup'] : ['head', 'face', 'makeup'];
+  return <DollRenderer look={look} only={only} crop={doll?.crops?.face ?? MAKEUP_CROP[kind]} />;
 });
 
 export const HairPreview = memo(function HairPreview({ styleId, color, dollId }: { styleId: string; color: HairColor; dollId: string }) {
   const look = { ...base(dollId), hair: { styleId, color } };
-  return <DollRenderer look={look} only={['hairBack', 'head', 'face', 'hairFront']} crop={[100, 50, 400, 560]} />;
+  const doll = catalog.doll(dollId);
+  // Muñecas ilustradas: el cabello se ve mejor sobre la cara completa (cuerpo + rasgos).
+  const only: LayerId[] = doll?.crops ? ['hairBack', 'body', 'face', 'makeup', 'hairFront'] : ['hairBack', 'head', 'face', 'hairFront'];
+  return <DollRenderer look={look} only={only} crop={doll?.crops?.hair ?? [100, 50, 400, 560]} />;
 });
 
 export const StickerPreview = memo(function StickerPreview({ def }: { def: StickerDef }) {

@@ -15,15 +15,30 @@ import { StickerPreview } from '@/components/DollEditor/Preview';
 import { IconTrash } from '@/components/Shell/icons';
 import './StickerLayer.css';
 
-/** Zona según la posición en la muñeca (viewBox 0 0 600 1000). */
-export function zoneAt(x: number, y: number): StickerZone {
+/** Zona según la posición en la muñeca (SVG: viewBox 0 0 600 1000; ilustradas: según sus anclajes). */
+export function zoneAt(x: number, y: number, dollId?: string): StickerZone {
+  const d = dollId ? catalog.doll(dollId) : undefined;
+  if (d?.viewBox) {
+    const a = d.anchors;
+    if (Math.abs(x - a.headCenter.x) < 85 && y > a.headTop.y + 45 && y < a.neck.y) return 'face';
+    if (y < a.headTop.y + 60 || (y < a.neck.y + 160 && Math.abs(x - a.headCenter.x) < 240)) return 'hair';
+    const [vx, , vw] = d.viewBox;
+    return x > vx + vw * 0.15 && x < vx + vw * 0.85 ? 'body' : 'free';
+  }
   if (y < 200 || (y < 520 && (x < 175 || x > 425))) return 'hair';
   if (y < 400 && x >= 175 && x <= 425) return 'face';
   if (y < 1000 && x > 140 && x < 460) return 'body';
   return 'free';
 }
 
-const VB = { w: 600, h: 1000 };
+/** viewBox y escala de stickers de la muñeca actual. */
+function dollGeom() {
+  const id = useDolls.getState().selectedDollId;
+  const d = catalog.doll(id);
+  const [x, y, w, h] = d?.viewBox ?? [0, 0, 600, 1000];
+  return { id, x, y, w, h, scale: 0.6 * (d?.stickerScale ?? 1), anchors: d?.anchors };
+}
+
 const HIT_RADIUS = 40; // tolerancia al tocar cerca de un sticker (unidades del viewBox)
 const clamp = (n: number, a: number, b: number) => Math.min(b, Math.max(a, n));
 
@@ -87,14 +102,15 @@ function startDrag(init: DragInit) {
     const p = svg && screenToSvg(svg, e.clientX, e.clientY);
     if (!p) return;
     const inside = insideStage(e.clientX, e.clientY);
-    const x = Math.round(clamp(p.x + init.ox, 0, VB.w)), y = Math.round(clamp(p.y + init.oy, 0, VB.h));
+    const g = dollGeom();
+    const x = Math.round(clamp(p.x + init.ox, g.x, g.x + g.w)), y = Math.round(clamp(p.y + init.oy, g.y, g.y + g.h));
     const st = useDolls.getState();
     if (!uid) {
       if (!inside || !init.stickerId) return;
       uid = newId();
-      st.addSticker({ uid, stickerId: init.stickerId, x, y, scale: 0.6, rot: 0, zone: zoneAt(x, y) });
+      st.addSticker({ uid, stickerId: init.stickerId, x, y, scale: g.scale, rot: 0, zone: zoneAt(x, y, g.id) });
     } else {
-      st.updateSticker(uid, { x, y, zone: zoneAt(x, y) });
+      st.updateSticker(uid, { x, y, zone: zoneAt(x, y, g.id) });
     }
     if (!didStart) { didStart = true; init.onStart?.(); }
     find()?.setAttribute('opacity', inside ? '1' : '0.4');
@@ -141,8 +157,11 @@ export function StickerStudio() {
         ...catalog.stickers.map((s) => ({
           key: s.id, label: s.shapeTag, preview: <StickerPreview def={s} />,
           onPick: () => {
-            const x = 200 + ((n * 67) % 200), y = 110 + ((n * 41) % 90);
-            addSticker({ uid: newId(), stickerId: s.id, x, y, scale: 0.6, rot: ((n * 23) % 40) - 20, zone: zoneAt(x, y) });
+            const g = dollGeom();
+            const top = g.anchors?.headTop ?? { x: 300, y: 112 };
+            // Alrededor de la parte alta de la cabeza (en el cabello), repartidos.
+            const span = g.w * 0.33, x = top.x - span / 2 + ((n * 67) % 100) / 100 * span, y = top.y - g.h * 0.0 + ((n * 41) % 90) / 90 * g.h * 0.09;
+            addSticker({ uid: newId(), stickerId: s.id, x: Math.round(x), y: Math.round(y), scale: g.scale, rot: ((n * 23) % 40) - 20, zone: zoneAt(x, y, g.id) });
           },
         })),
         ...(n ? [{ key: 'trash', label: 'quitar', preview: <IconTrash />, onPick: () => removeSticker(look.stickers[n - 1].uid) }] : []),
