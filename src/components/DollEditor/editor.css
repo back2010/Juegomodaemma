@@ -47,3 +47,9 @@
 .swatch { flex: none; width: 72px; height: 72px; border-radius: 50%; border: 4px solid #fff; box-shadow: var(--shadow-sm); transition: transform 0.15s var(--ease-bounce); }
 .swatch.selected { transform: scale(1.12); outline: 5px solid var(--fucsia); outline-offset: 2px; }
 .intensity { display: flex; gap: 14px; justify-content: center; flex: none; }
+
+/* Círculo con miniatura de la variante (arte ilustrado) */
+.swatch { overflow: hidden; padding: 0; display: grid; place-items: center; }
+.swatch-preview { width: 100%; height: 100%; display: block; padding: 4px; }
+.swatch-preview svg { width: 100%; height: 100%; }
+.subtab svg { padding: 6px; }

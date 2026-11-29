@@ -30,7 +30,9 @@ describe('composeScene markup', () => {
   it('todas las escenas se renderizan sin marcas prohibidas', () => {
     for (const b of BACKGROUNDS) for (const f of [null, ...FRAMES.map((x) => x.id)]) {
       const h = sceneMarkup(look, { backgroundId: b.id, frameId: f });
-      expect(h).not.toMatch(/foreignObject|<text|<image/);
+      expect(h).not.toMatch(/foreignObject|<text/);
+      // <image> solo para recursos propios del juego (se incrustan como data-URL al exportar).
+      for (const m of h.matchAll(/<image[^>]*href="([^"]+)"/g)) expect(m[1]).toMatch(/\/packs\//);
     }
   });
   it('sin marco omite su contenido', () => {

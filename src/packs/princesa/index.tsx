@@ -17,7 +17,22 @@ const [BX, BY, BW, BH] = manifest.box as [number, number, number, number];
 interface Variant { id: string; hex: string; tags: string[]; files: Record<string, string> }
 interface Group { group: string; variants: Variant[]; bbox: [number, number, number, number] }
 const cats = manifest.categories as unknown as Record<string, Group[]>;
-const groupsOf = (cat: string): Group[] => cats[cat] ?? [];
+/** Distancia entre colores (0-441). */
+function dist(a: string, b: string) {
+  const n = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+  const [x, y] = [n(a), n(b)];
+  return Math.hypot(x[0] - y[0], x[1] - y[1], x[2] - y[2]);
+}
+/** Quita los colores generados que casi no cambian la pieza (p. ej. joyas plateadas). */
+function dedupe(g: Group): Group {
+  const out: Variant[] = [];
+  for (const v of g.variants) {
+    if (v.id.startsWith('c-') && out.some((o) => dist(o.hex, v.hex) < 40)) continue;
+    out.push(v);
+  }
+  return { ...g, variants: out };
+}
+const groupsOf = (cat: string): Group[] => (cats[cat] ?? []).map(dedupe);
 
 /** URL pública de una capa (útil para precargar y para la exportación a PNG). */
 export const layerUrl = (file: string) => BASE + file;
@@ -33,7 +48,7 @@ function pick(g: Group, hex?: string): Variant {
   return g.variants.find((v) => v.hex.toLowerCase() === (hex ?? '').toLowerCase()) ?? g.variants[0];
 }
 const tagsOf = (v: Variant) => v.tags as [ColorName, ...ColorName[]];
-const pad = (b: [number, number, number, number], p = 40): [number, number, number, number] => {
+const pad = (b: [number, number, number, number], p = Math.max(8, Math.max(b[2], b[3]) * 0.12)): [number, number, number, number] => {
   const w = b[2] + p * 2, h = b[3] + p * 2, s = Math.max(w, h);
   return [b[0] - p - (s - w) / 2, b[1] - p - (s - h) / 2, s, s];
 };

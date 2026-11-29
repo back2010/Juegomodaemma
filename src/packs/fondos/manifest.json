@@ -1,0 +1,75 @@
+{
+ "id": "fondos",
+ "backgrounds": [
+  {
+   "id": "bgp-palace-entrance",
+   "file": "palace-entrance.webp",
+   "thumb": "thumbs/palace-entrance.webp",
+   "w": 1800,
+   "h": 1800
+  },
+  {
+   "id": "bgp-magic-forest",
+   "file": "magic-forest.webp",
+   "thumb": "thumbs/magic-forest.webp",
+   "w": 1800,
+   "h": 1800
+  },
+  {
+   "id": "bgp-magic-lake",
+   "file": "magic-lake.webp",
+   "thumb": "thumbs/magic-lake.webp",
+   "w": 1800,
+   "h": 1800
+  },
+  {
+   "id": "bgp-carriage",
+   "file": "carriage.webp",
+   "thumb": "thumbs/carriage.webp",
+   "w": 1800,
+   "h": 1800
+  },
+  {
+   "id": "bgp-garden",
+   "file": "garden.webp",
+   "thumb": "thumbs/garden.webp",
+   "w": 1800,
+   "h": 1800
+  },
+  {
+   "id": "bgp-castle-park",
+   "file": "castle-park.webp",
+   "thumb": "thumbs/castle-park.webp",
+   "w": 1800,
+   "h": 1800
+  },
+  {
+   "id": "bgp-stairs",
+   "file": "stairs.webp",
+   "thumb": "thumbs/stairs.webp",
+   "w": 1800,
+   "h": 1800
+  },
+  {
+   "id": "bgp-throne",
+   "file": "throne.webp",
+   "thumb": "thumbs/throne.webp",
+   "w": 1800,
+   "h": 1800
+  },
+  {
+   "id": "bgp-bedroom",
+   "file": "bedroom.webp",
+   "thumb": "thumbs/bedroom.webp",
+   "w": 1800,
+   "h": 1800
+  },
+  {
+   "id": "bgp-wardrobe",
+   "file": "wardrobe.webp",
+   "thumb": "thumbs/wardrobe.webp",
+   "w": 1800,
+   "h": 1800
+  }
+ ]
+}

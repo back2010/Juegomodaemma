@@ -14,7 +14,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#f9e0c6",
+      "hex": "#f6dac0",
       "tags": [
        "naranja"
       ],
@@ -24,7 +24,7 @@
      },
      {
       "id": "2",
-      "hex": "#f9e5db",
+      "hex": "#f0d1c7",
       "tags": [
        "naranja"
       ],
@@ -34,7 +34,7 @@
      },
      {
       "id": "3",
-      "hex": "#f9d2c2",
+      "hex": "#f6ccbd",
       "tags": [
        "naranja"
       ],
@@ -74,10 +74,10 @@
      }
     ],
     "bbox": [
-     803,
-     320,
+     804,
+     321,
      607,
-     1416
+     1415
     ]
    }
   ],
@@ -87,9 +87,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#a6bbc3",
+      "hex": "#a5a08e",
       "tags": [
-       "azul"
+       "blanco"
       ],
       "files": {
        "main": "bracelets/bracelet_left-1_1.webp"
@@ -97,7 +97,7 @@
      },
      {
       "id": "2",
-      "hex": "#d4c9c1",
+      "hex": "#bb9a79",
       "tags": [
        "naranja"
       ],
@@ -107,7 +107,7 @@
      },
      {
       "id": "3",
-      "hex": "#b086ee",
+      "hex": "#986ed2",
       "tags": [
        "morado"
       ],
@@ -117,7 +117,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#e2515e",
+      "hex": "#d1414d",
       "tags": [
        "rojo"
       ],
@@ -127,7 +127,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#f570b2",
+      "hex": "#e262a3",
       "tags": [
        "rosa"
       ],
@@ -137,7 +137,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#fdd846",
+      "hex": "#f7d741",
       "tags": [
        "amarillo"
       ],
@@ -147,7 +147,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#64e279",
+      "hex": "#56d36b",
       "tags": [
        "verde"
       ],
@@ -157,7 +157,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#f9954e",
+      "hex": "#ed8b44",
       "tags": [
        "naranja"
       ],
@@ -167,7 +167,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#68eee9",
+      "hex": "#5ee0da",
       "tags": [
        "azul",
        "verde"
@@ -178,10 +178,10 @@
      }
     ],
     "bbox": [
-     803,
-     918,
-     32,
-     15
+     802,
+     920,
+     33,
+     13
     ]
    },
    {
@@ -189,9 +189,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#cccccc",
+      "hex": "#866278",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "main": "bracelets/bracelet_left-2_1.webp"
@@ -199,9 +199,9 @@
      },
      {
       "id": "2",
-      "hex": "#cccccc",
+      "hex": "#b09681",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "bracelets/bracelet_left-2_2.webp"
@@ -209,9 +209,9 @@
      },
      {
       "id": "3",
-      "hex": "#cccccc",
+      "hex": "#b49489",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "bracelets/bracelet_left-2_3.webp"
@@ -219,7 +219,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#cccccc",
+      "hex": "#a82831",
       "tags": [
        "rojo"
       ],
@@ -229,7 +229,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#cccccc",
+      "hex": "#b13e79",
       "tags": [
        "rosa"
       ],
@@ -239,7 +239,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#cccccc",
+      "hex": "#c8aa24",
       "tags": [
        "amarillo"
       ],
@@ -249,7 +249,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#cccccc",
+      "hex": "#35a348",
       "tags": [
        "verde"
       ],
@@ -259,7 +259,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#cccccc",
+      "hex": "#b96526",
       "tags": [
        "naranja"
       ],
@@ -269,7 +269,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#cccccc",
+      "hex": "#3bada9",
       "tags": [
        "azul",
        "verde"
@@ -283,7 +283,7 @@
      805,
      891,
      37,
-     19
+     20
     ]
    },
    {
@@ -291,9 +291,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#ae9fde",
+      "hex": "#9186ca",
       "tags": [
-       "morado"
+       "azul"
       ],
       "files": {
        "main": "bracelets/bracelet_right-1_1.webp"
@@ -301,7 +301,7 @@
      },
      {
       "id": "2",
-      "hex": "#96899e",
+      "hex": "#8f7b76",
       "tags": [
        "negro"
       ],
@@ -311,9 +311,9 @@
      },
      {
       "id": "3",
-      "hex": "#c1c0a8",
+      "hex": "#bb9b6e",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "bracelets/bracelet_right-1_3.webp"
@@ -321,7 +321,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#d4636e",
+      "hex": "#c74854",
       "tags": [
        "rojo"
       ],
@@ -331,7 +331,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#e683b6",
+      "hex": "#da6ea5",
       "tags": [
        "rosa"
       ],
@@ -341,7 +341,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#f9da5e",
+      "hex": "#f4d449",
       "tags": [
        "amarillo"
       ],
@@ -351,7 +351,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#74d486",
+      "hex": "#60ca71",
       "tags": [
        "verde"
       ],
@@ -361,7 +361,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#ee9c64",
+      "hex": "#e58e4d",
       "tags": [
        "naranja"
       ],
@@ -371,7 +371,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#78dddb",
+      "hex": "#65d9d2",
       "tags": [
        "azul",
        "verde"
@@ -382,10 +382,10 @@
      }
     ],
     "bbox": [
-     1261,
+     1262,
      638,
-     34,
-     29
+     32,
+     28
     ]
    },
    {
@@ -393,9 +393,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#cccccc",
+      "hex": "#c4af95",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "bracelets/bracelet_right-2_1.webp"
@@ -403,9 +403,9 @@
      },
      {
       "id": "2",
-      "hex": "#cccccc",
+      "hex": "#5765b9",
       "tags": [
-       "blanco"
+       "azul"
       ],
       "files": {
        "main": "bracelets/bracelet_right-2_2.webp"
@@ -413,7 +413,7 @@
      },
      {
       "id": "3",
-      "hex": "#cccccc",
+      "hex": "#a6ac9d",
       "tags": [
        "blanco"
       ],
@@ -423,7 +423,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#cccccc",
+      "hex": "#af5662",
       "tags": [
        "rojo"
       ],
@@ -433,7 +433,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#cccccc",
+      "hex": "#c97da3",
       "tags": [
        "rosa"
       ],
@@ -443,7 +443,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#cccccc",
+      "hex": "#ddc561",
       "tags": [
        "amarillo"
       ],
@@ -453,7 +453,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#cccccc",
+      "hex": "#71bc80",
       "tags": [
        "verde"
       ],
@@ -463,7 +463,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#cccccc",
+      "hex": "#cb9061",
       "tags": [
        "naranja"
       ],
@@ -473,7 +473,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#cccccc",
+      "hex": "#79c6c3",
       "tags": [
        "azul",
        "verde"
@@ -484,9 +484,9 @@
      }
     ],
     "bbox": [
-     1271,
-     630,
-     31,
+     1272,
+     629,
+     28,
      23
     ]
    }
@@ -497,7 +497,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#6a33a9",
+      "hex": "#804dbb",
       "tags": [
        "morado"
       ],
@@ -508,7 +508,7 @@
      },
      {
       "id": "2",
-      "hex": "#0c3088",
+      "hex": "#2a48a4",
       "tags": [
        "azul"
       ],
@@ -519,7 +519,7 @@
      },
      {
       "id": "3",
-      "hex": "#c5e0f8",
+      "hex": "#a0c5e8",
       "tags": [
        "azul"
       ],
@@ -530,7 +530,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#7f0912",
+      "hex": "#9a202a",
       "tags": [
        "rojo"
       ],
@@ -541,7 +541,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#8e0d4d",
+      "hex": "#aa2b6b",
       "tags": [
        "rosa"
       ],
@@ -552,7 +552,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#a68709",
+      "hex": "#ccaa22",
       "tags": [
        "amarillo"
       ],
@@ -563,7 +563,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#0b801e",
+      "hex": "#299c3c",
       "tags": [
        "verde"
       ],
@@ -574,7 +574,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#944309",
+      "hex": "#b35e21",
       "tags": [
        "naranja"
       ],
@@ -585,7 +585,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#0c8783",
+      "hex": "#29a39f",
       "tags": [
        "azul",
        "verde"
@@ -597,10 +597,10 @@
      }
     ],
     "bbox": [
-     561,
-     500,
-     629,
-     778
+     560,
+     501,
+     630,
+     777
     ]
    },
    {
@@ -608,9 +608,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#eff1fa",
+      "hex": "#4e1a87",
       "tags": [
-       "azul"
+       "morado"
       ],
       "files": {
        "back": "capes/cape-2_1_back.webp",
@@ -619,7 +619,7 @@
      },
      {
       "id": "2",
-      "hex": "#eff1fa",
+      "hex": "#a5c9eb",
       "tags": [
        "azul"
       ],
@@ -630,7 +630,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#eff0f9",
+      "hex": "#7f0f19",
       "tags": [
        "rojo"
       ],
@@ -641,7 +641,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#eff0fa",
+      "hex": "#8d1b54",
       "tags": [
        "rosa"
       ],
@@ -652,7 +652,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#eff1f9",
+      "hex": "#a78807",
       "tags": [
        "amarillo"
       ],
@@ -663,7 +663,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#eef1fa",
+      "hex": "#18802a",
       "tags": [
        "verde"
       ],
@@ -674,7 +674,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#eff1f9",
+      "hex": "#94440b",
       "tags": [
        "naranja"
       ],
@@ -685,7 +685,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#eff1fa",
+      "hex": "#1b8682",
       "tags": [
        "azul",
        "verde"
@@ -710,7 +710,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#f9b7b5",
+      "hex": "#f9b8b5",
       "tags": [
        "rosa"
       ],
@@ -720,9 +720,9 @@
      },
      {
       "id": "2",
-      "hex": "#cccccc",
+      "hex": "#f9716c",
       "tags": [
-       "blanco"
+       "rosa"
       ],
       "files": {
        "main": "cheeks/cheeks-1_2.webp"
@@ -730,9 +730,9 @@
      },
      {
       "id": "3",
-      "hex": "#cccccc",
+      "hex": "#fa0d05",
       "tags": [
-       "blanco"
+       "rojo"
       ],
       "files": {
        "main": "cheeks/cheeks-1_3.webp"
@@ -740,9 +740,9 @@
      },
      {
       "id": "4",
-      "hex": "#cccccc",
+      "hex": "#f95107",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "cheeks/cheeks-1_4.webp"
@@ -750,9 +750,9 @@
      },
      {
       "id": "5",
-      "hex": "#cccccc",
+      "hex": "#f97406",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "cheeks/cheeks-1_5.webp"
@@ -760,9 +760,9 @@
      },
      {
       "id": "6",
-      "hex": "#cccccc",
+      "hex": "#fa5105",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "cheeks/cheeks-1_6.webp"
@@ -780,7 +780,7 @@
      },
      {
       "id": "8",
-      "hex": "#cccccc",
+      "hex": "#cccccd",
       "tags": [
        "blanco"
       ],
@@ -790,9 +790,9 @@
      },
      {
       "id": "9",
-      "hex": "#cccccc",
+      "hex": "#fa06be",
       "tags": [
-       "blanco"
+       "rosa"
       ],
       "files": {
        "main": "cheeks/cheeks-1_9.webp"
@@ -800,9 +800,9 @@
      },
      {
       "id": "10",
-      "hex": "#cccccc",
+      "hex": "#fd06a4",
       "tags": [
-       "blanco"
+       "rosa"
       ],
       "files": {
        "main": "cheeks/cheeks-1_10.webp"
@@ -810,10 +810,10 @@
      }
     ],
     "bbox": [
-     996,
-     398,
-     145,
-     115
+     999,
+     416,
+     128,
+     87
     ]
    }
   ],
@@ -823,7 +823,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#5674e0",
+      "hex": "#5573de",
       "tags": [
        "azul"
       ],
@@ -833,7 +833,7 @@
      },
      {
       "id": "2",
-      "hex": "#8d5ec5",
+      "hex": "#8453be",
       "tags": [
        "morado"
       ],
@@ -843,7 +843,7 @@
      },
      {
       "id": "3",
-      "hex": "#c3dff8",
+      "hex": "#b7d6f2",
       "tags": [
        "azul"
       ],
@@ -853,7 +853,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#d44550",
+      "hex": "#d2444f",
       "tags": [
        "rojo"
       ],
@@ -863,7 +863,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#eb5aa2",
+      "hex": "#e959a0",
       "tags": [
        "rosa"
       ],
@@ -873,7 +873,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#fdd842",
+      "hex": "#fdd841",
       "tags": [
        "amarillo"
       ],
@@ -883,7 +883,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#51d467",
+      "hex": "#50d366",
       "tags": [
        "verde"
       ],
@@ -893,7 +893,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#f48f47",
+      "hex": "#f38e46",
       "tags": [
        "naranja"
       ],
@@ -903,7 +903,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#56e0db",
+      "hex": "#55ded9",
       "tags": [
        "azul",
        "verde"
@@ -917,7 +917,7 @@
      519,
      566,
      972,
-     1167
+     1169
     ]
    },
    {
@@ -925,7 +925,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#c8e4f4",
+      "hex": "#c6e3f2",
       "tags": [
        "azul"
       ],
@@ -935,7 +935,7 @@
      },
      {
       "id": "2",
-      "hex": "#2630ae",
+      "hex": "#2130ac",
       "tags": [
        "azul"
       ],
@@ -945,7 +945,7 @@
      },
      {
       "id": "3",
-      "hex": "#9082d6",
+      "hex": "#8676d2",
       "tags": [
        "azul"
       ],
@@ -955,7 +955,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#a50714",
+      "hex": "#a50412",
       "tags": [
        "rojo"
       ],
@@ -965,7 +965,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#b61264",
+      "hex": "#b60e62",
       "tags": [
        "rosa"
       ],
@@ -975,7 +975,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#d5ab01",
+      "hex": "#d3a900",
       "tags": [
        "amarillo"
       ],
@@ -985,7 +985,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#10a529",
+      "hex": "#0da526",
       "tags": [
        "verde"
       ],
@@ -995,7 +995,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#bf5204",
+      "hex": "#be5002",
       "tags": [
        "naranja"
       ],
@@ -1005,7 +1005,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#11aea9",
+      "hex": "#0dada8",
       "tags": [
        "azul",
        "verde"
@@ -1016,10 +1016,10 @@
      }
     ],
     "bbox": [
-     541,
-     596,
-     943,
-     1147
+     540,
+     603,
+     944,
+     1142
     ]
    },
    {
@@ -1027,7 +1027,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#7daff0",
+      "hex": "#7aacec",
       "tags": [
        "azul"
       ],
@@ -1037,7 +1037,7 @@
      },
      {
       "id": "2",
-      "hex": "#8c7fec",
+      "hex": "#8577e3",
       "tags": [
        "azul"
       ],
@@ -1047,7 +1047,7 @@
      },
      {
       "id": "3",
-      "hex": "#d5d8e9",
+      "hex": "#d2d5e7",
       "tags": [
        "blanco"
       ],
@@ -1057,7 +1057,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#e05964",
+      "hex": "#e45966",
       "tags": [
        "rojo"
       ],
@@ -1067,7 +1067,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#f780bc",
+      "hex": "#f57fba",
       "tags": [
        "rosa"
       ],
@@ -1077,7 +1077,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#feda4c",
+      "hex": "#fedb4c",
       "tags": [
        "amarillo"
       ],
@@ -1087,7 +1087,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#71e384",
+      "hex": "#6fe283",
       "tags": [
        "verde"
       ],
@@ -1097,7 +1097,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#fb9b57",
+      "hex": "#fa9c56",
       "tags": [
        "naranja"
       ],
@@ -1107,7 +1107,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#77efeb",
+      "hex": "#75eeea",
       "tags": [
        "azul",
        "verde"
@@ -1118,10 +1118,10 @@
      }
     ],
     "bbox": [
-     628,
-     557,
+     629,
+     563,
      1089,
-     1182
+     1177
     ]
    },
    {
@@ -1129,7 +1129,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#afdbda",
+      "hex": "#a1d2d0",
       "tags": [
        "azul",
        "verde"
@@ -1140,7 +1140,7 @@
      },
      {
       "id": "2",
-      "hex": "#003bba",
+      "hex": "#0033ab",
       "tags": [
        "azul"
       ],
@@ -1150,7 +1150,7 @@
      },
      {
       "id": "3",
-      "hex": "#9663d1",
+      "hex": "#8955c4",
       "tags": [
        "morado"
       ],
@@ -1160,7 +1160,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#b1000e",
+      "hex": "#ae000d",
       "tags": [
        "rojo"
       ],
@@ -1170,7 +1170,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#c30061",
+      "hex": "#bf005e",
       "tags": [
        "rosa"
       ],
@@ -1180,7 +1180,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#ddb100",
+      "hex": "#d7ab00",
       "tags": [
        "amarillo"
       ],
@@ -1190,7 +1190,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#00b11d",
+      "hex": "#00ac19",
       "tags": [
        "verde"
       ],
@@ -1200,7 +1200,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#cc5500",
+      "hex": "#c75000",
       "tags": [
        "naranja"
       ],
@@ -1210,7 +1210,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#00bab4",
+      "hex": "#00b3ac",
       "tags": [
        "azul",
        "verde"
@@ -1221,10 +1221,10 @@
      }
     ],
     "bbox": [
-     384,
-     592,
-     1184,
-     1225
+     385,
+     594,
+     1179,
+     1224
     ]
    }
   ],
@@ -1234,7 +1234,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#73ade6",
+      "hex": "#6ea8e1",
       "tags": [
        "azul"
       ],
@@ -1244,7 +1244,7 @@
      },
      {
       "id": "2",
-      "hex": "#22338c",
+      "hex": "#34326b",
       "tags": [
        "azul"
       ],
@@ -1254,9 +1254,9 @@
      },
      {
       "id": "3",
-      "hex": "#d5d9e7",
+      "hex": "#b2844f",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "earrings/earrings-1_3.webp"
@@ -1264,7 +1264,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#841720",
+      "hex": "#7b1319",
       "tags": [
        "rojo"
       ],
@@ -1274,7 +1274,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#91245b",
+      "hex": "#862053",
       "tags": [
        "rosa"
       ],
@@ -1284,7 +1284,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#aa8a0f",
+      "hex": "#9f8210",
       "tags": [
        "amarillo"
       ],
@@ -1294,7 +1294,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#218431",
+      "hex": "#1c7a29",
       "tags": [
        "verde"
       ],
@@ -1304,7 +1304,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#974b14",
+      "hex": "#8d450f",
       "tags": [
        "naranja"
       ],
@@ -1314,7 +1314,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#238b87",
+      "hex": "#1d807d",
       "tags": [
        "azul",
        "verde"
@@ -1325,10 +1325,10 @@
      }
     ],
     "bbox": [
-     981,
+     980,
      436,
-     146,
-     86
+     147,
+     87
     ]
    },
    {
@@ -1336,7 +1336,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#a65296",
+      "hex": "#8b2e8a",
       "tags": [
        "rosa"
       ],
@@ -1346,9 +1346,9 @@
      },
      {
       "id": "2",
-      "hex": "#626887",
+      "hex": "#47547e",
       "tags": [
-       "negro"
+       "azul"
       ],
       "files": {
        "main": "earrings/earrings-2_2.webp"
@@ -1356,7 +1356,7 @@
      },
      {
       "id": "3",
-      "hex": "#cbb6a4",
+      "hex": "#b99772",
       "tags": [
        "naranja"
       ],
@@ -1366,7 +1366,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#b52b37",
+      "hex": "#a71723",
       "tags": [
        "rojo"
       ],
@@ -1376,7 +1376,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#c83f83",
+      "hex": "#b6256c",
       "tags": [
        "rosa"
       ],
@@ -1386,7 +1386,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#e4be29",
+      "hex": "#d2af16",
       "tags": [
        "amarillo"
       ],
@@ -1396,7 +1396,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#37b54c",
+      "hex": "#21a838",
       "tags": [
        "verde"
       ],
@@ -1406,7 +1406,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#d06f2b",
+      "hex": "#c15f18",
       "tags": [
        "naranja"
       ],
@@ -1416,7 +1416,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#3abfba",
+      "hex": "#23b0ab",
       "tags": [
        "azul",
        "verde"
@@ -1427,9 +1427,9 @@
      }
     ],
     "bbox": [
-     963,
-     435,
-     164,
+     964,
+     434,
+     163,
      113
     ]
    }
@@ -1440,9 +1440,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#cccccc",
+      "hex": "#340500",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "main": "eyebrows/eyebrows-1_1.webp"
@@ -1450,9 +1450,9 @@
      },
      {
       "id": "2",
-      "hex": "#cccccc",
+      "hex": "#936e57",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "eyebrows/eyebrows-1_2.webp"
@@ -1460,9 +1460,9 @@
      },
      {
       "id": "3",
-      "hex": "#cccccc",
+      "hex": "#532324",
       "tags": [
-       "blanco"
+       "rojo"
       ],
       "files": {
        "main": "eyebrows/eyebrows-1_3.webp"
@@ -1470,9 +1470,9 @@
      },
      {
       "id": "4",
-      "hex": "#cccccc",
+      "hex": "#000000",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "main": "eyebrows/eyebrows-1_4.webp"
@@ -1480,9 +1480,9 @@
      },
      {
       "id": "5",
-      "hex": "#cccccc",
+      "hex": "#6f3815",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-1_5.webp"
@@ -1490,9 +1490,9 @@
      },
      {
       "id": "6",
-      "hex": "#cccccc",
+      "hex": "#a15926",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-1_6.webp"
@@ -1500,9 +1500,9 @@
      },
      {
       "id": "7",
-      "hex": "#cccccc",
+      "hex": "#e4ad2a",
       "tags": [
-       "blanco"
+       "amarillo"
       ],
       "files": {
        "main": "eyebrows/eyebrows-1_7.webp"
@@ -1510,9 +1510,9 @@
      },
      {
       "id": "8",
-      "hex": "#cccccc",
+      "hex": "#ac604b",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "eyebrows/eyebrows-1_8.webp"
@@ -1520,9 +1520,9 @@
      },
      {
       "id": "9",
-      "hex": "#cccccc",
+      "hex": "#b69479",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "eyebrows/eyebrows-1_9.webp"
@@ -1530,9 +1530,9 @@
      },
      {
       "id": "10",
-      "hex": "#cccccc",
+      "hex": "#c69b57",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "eyebrows/eyebrows-1_10.webp"
@@ -1540,10 +1540,10 @@
      }
     ],
     "bbox": [
-     1028,
+     1029,
      393,
-     113,
-     59
+     112,
+     58
     ]
    },
    {
@@ -1551,9 +1551,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#cccccc",
+      "hex": "#030001",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "main": "eyebrows/eyebrows-2_1.webp"
@@ -1561,9 +1561,9 @@
      },
      {
       "id": "2",
-      "hex": "#cccccc",
+      "hex": "#b7937a",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "eyebrows/eyebrows-2_2.webp"
@@ -1571,9 +1571,9 @@
      },
      {
       "id": "3",
-      "hex": "#cccccc",
+      "hex": "#482f32",
       "tags": [
-       "blanco"
+       "rojo"
       ],
       "files": {
        "main": "eyebrows/eyebrows-2_3.webp"
@@ -1581,9 +1581,9 @@
      },
      {
       "id": "4",
-      "hex": "#cccccc",
+      "hex": "#a74a14",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-2_4.webp"
@@ -1591,9 +1591,9 @@
      },
      {
       "id": "5",
-      "hex": "#cccccc",
+      "hex": "#e3af27",
       "tags": [
-       "blanco"
+       "amarillo"
       ],
       "files": {
        "main": "eyebrows/eyebrows-2_5.webp"
@@ -1601,9 +1601,9 @@
      },
      {
       "id": "6",
-      "hex": "#cccccc",
+      "hex": "#431904",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "main": "eyebrows/eyebrows-2_6.webp"
@@ -1611,9 +1611,9 @@
      },
      {
       "id": "7",
-      "hex": "#cccccc",
+      "hex": "#703713",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-2_7.webp"
@@ -1621,9 +1621,9 @@
      },
      {
       "id": "8",
-      "hex": "#cccccc",
+      "hex": "#9f5b24",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-2_8.webp"
@@ -1631,9 +1631,9 @@
      },
      {
       "id": "9",
-      "hex": "#cccccc",
+      "hex": "#553322",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-2_9.webp"
@@ -1641,9 +1641,9 @@
      },
      {
       "id": "10",
-      "hex": "#cccccc",
+      "hex": "#996830",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-2_10.webp"
@@ -1653,8 +1653,8 @@
     "bbox": [
      1039,
      389,
-     106,
-     59
+     107,
+     58
     ]
    },
    {
@@ -1662,9 +1662,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#cccccc",
+      "hex": "#7a5e56",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "main": "eyebrows/eyebrows-3_1.webp"
@@ -1672,9 +1672,9 @@
      },
      {
       "id": "2",
-      "hex": "#cccccc",
+      "hex": "#362018",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "main": "eyebrows/eyebrows-3_2.webp"
@@ -1682,9 +1682,9 @@
      },
      {
       "id": "3",
-      "hex": "#cccccc",
+      "hex": "#9f6950",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "eyebrows/eyebrows-3_3.webp"
@@ -1692,9 +1692,9 @@
      },
      {
       "id": "4",
-      "hex": "#cccccc",
+      "hex": "#d09e67",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "eyebrows/eyebrows-3_4.webp"
@@ -1702,9 +1702,9 @@
      },
      {
       "id": "5",
-      "hex": "#cccccc",
+      "hex": "#000000",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "main": "eyebrows/eyebrows-3_5.webp"
@@ -1712,9 +1712,9 @@
      },
      {
       "id": "6",
-      "hex": "#cccccc",
+      "hex": "#673121",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-3_6.webp"
@@ -1722,9 +1722,9 @@
      },
      {
       "id": "7",
-      "hex": "#cccccc",
+      "hex": "#ab8978",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "eyebrows/eyebrows-3_7.webp"
@@ -1732,9 +1732,9 @@
      },
      {
       "id": "8",
-      "hex": "#cccccc",
+      "hex": "#703816",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-3_8.webp"
@@ -1742,9 +1742,9 @@
      },
      {
       "id": "9",
-      "hex": "#cccccc",
+      "hex": "#a25829",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-3_9.webp"
@@ -1752,9 +1752,9 @@
      },
      {
       "id": "10",
-      "hex": "#cccccc",
+      "hex": "#883a19",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-3_10.webp"
@@ -1764,8 +1764,8 @@
     "bbox": [
      1035,
      393,
-     108,
-     56
+     107,
+     57
     ]
    },
    {
@@ -1773,9 +1773,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#cccccc",
+      "hex": "#000000",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "main": "eyebrows/eyebrows-4_1.webp"
@@ -1783,9 +1783,9 @@
      },
      {
       "id": "2",
-      "hex": "#cccccc",
+      "hex": "#79757f",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "main": "eyebrows/eyebrows-4_2.webp"
@@ -1793,9 +1793,9 @@
      },
      {
       "id": "3",
-      "hex": "#cccccc",
+      "hex": "#915b5b",
       "tags": [
-       "blanco"
+       "rojo"
       ],
       "files": {
        "main": "eyebrows/eyebrows-4_3.webp"
@@ -1803,9 +1803,9 @@
      },
      {
       "id": "4",
-      "hex": "#cccccc",
+      "hex": "#352017",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "main": "eyebrows/eyebrows-4_4.webp"
@@ -1813,9 +1813,9 @@
      },
      {
       "id": "5",
-      "hex": "#cccccc",
+      "hex": "#533223",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-4_5.webp"
@@ -1823,9 +1823,9 @@
      },
      {
       "id": "6",
-      "hex": "#cccccc",
+      "hex": "#ab8878",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "eyebrows/eyebrows-4_6.webp"
@@ -1833,9 +1833,9 @@
      },
      {
       "id": "7",
-      "hex": "#cccccc",
+      "hex": "#a15828",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-4_7.webp"
@@ -1843,9 +1843,9 @@
      },
      {
       "id": "8",
-      "hex": "#cccccc",
+      "hex": "#703914",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-4_8.webp"
@@ -1853,9 +1853,9 @@
      },
      {
       "id": "9",
-      "hex": "#cccccc",
+      "hex": "#421a06",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "main": "eyebrows/eyebrows-4_9.webp"
@@ -1863,9 +1863,9 @@
      },
      {
       "id": "10",
-      "hex": "#cccccc",
+      "hex": "#d09f68",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "eyebrows/eyebrows-4_10.webp"
@@ -1874,9 +1874,9 @@
     ],
     "bbox": [
      1040,
-     392,
-     104,
-     57
+     393,
+     103,
+     55
     ]
    },
    {
@@ -1884,9 +1884,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#cccccc",
+      "hex": "#8a5636",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-5_1.webp"
@@ -1894,9 +1894,9 @@
      },
      {
       "id": "2",
-      "hex": "#cccccc",
+      "hex": "#000000",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "main": "eyebrows/eyebrows-5_2.webp"
@@ -1904,9 +1904,9 @@
      },
      {
       "id": "3",
-      "hex": "#cccccc",
+      "hex": "#2b1419",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "main": "eyebrows/eyebrows-5_3.webp"
@@ -1914,9 +1914,9 @@
      },
      {
       "id": "4",
-      "hex": "#cccccc",
+      "hex": "#512929",
       "tags": [
-       "blanco"
+       "rojo"
       ],
       "files": {
        "main": "eyebrows/eyebrows-5_4.webp"
@@ -1924,9 +1924,9 @@
      },
      {
       "id": "5",
-      "hex": "#cccccc",
+      "hex": "#e4ac2a",
       "tags": [
-       "blanco"
+       "amarillo"
       ],
       "files": {
        "main": "eyebrows/eyebrows-5_5.webp"
@@ -1934,9 +1934,9 @@
      },
      {
       "id": "6",
-      "hex": "#cccccc",
+      "hex": "#7c462b",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-5_6.webp"
@@ -1944,9 +1944,9 @@
      },
      {
       "id": "7",
-      "hex": "#cccccc",
+      "hex": "#b56f45",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "eyebrows/eyebrows-5_7.webp"
@@ -1954,9 +1954,9 @@
      },
      {
       "id": "8",
-      "hex": "#cccccc",
+      "hex": "#ac604b",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "eyebrows/eyebrows-5_8.webp"
@@ -1964,9 +1964,9 @@
      },
      {
       "id": "9",
-      "hex": "#cccccc",
+      "hex": "#af8a78",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "main": "eyebrows/eyebrows-5_9.webp"
@@ -1974,9 +1974,9 @@
      },
      {
       "id": "10",
-      "hex": "#cccccc",
+      "hex": "#5c3d2c",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-5_10.webp"
@@ -1984,10 +1984,10 @@
      }
     ],
     "bbox": [
-     1031,
-     390,
-     115,
-     55
+     1034,
+     393,
+     112,
+     50
     ]
    },
    {
@@ -1995,7 +1995,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#69666e",
+      "hex": "#69676f",
       "tags": [
        "negro"
       ],
@@ -2005,7 +2005,7 @@
      },
      {
       "id": "2",
-      "hex": "#6e5751",
+      "hex": "#6e574e",
       "tags": [
        "negro"
       ],
@@ -2015,9 +2015,9 @@
      },
      {
       "id": "3",
-      "hex": "#cccccc",
+      "hex": "#6f554c",
       "tags": [
-       "blanco"
+       "cafe"
       ],
       "files": {
        "main": "eyebrows/eyebrows-6_3.webp"
@@ -2025,10 +2025,10 @@
      }
     ],
     "bbox": [
-     1034,
+     1035,
      389,
-     120,
-     51
+     118,
+     50
     ]
    }
   ],
@@ -2038,9 +2038,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#0a0307",
+      "hex": "#516277",
       "tags": [
-       "negro"
+       "azul"
       ],
       "files": {
        "back": "eyes/eyes-1_1_back.webp",
@@ -2049,9 +2049,9 @@
      },
      {
       "id": "2",
-      "hex": "#0a0307",
+      "hex": "#924575",
       "tags": [
-       "negro"
+       "rosa"
       ],
       "files": {
        "back": "eyes/eyes-1_2_back.webp",
@@ -2060,9 +2060,9 @@
      },
      {
       "id": "3",
-      "hex": "#0a0307",
+      "hex": "#684482",
       "tags": [
-       "negro"
+       "morado"
       ],
       "files": {
        "back": "eyes/eyes-1_3_back.webp",
@@ -2071,9 +2071,9 @@
      },
      {
       "id": "4",
-      "hex": "#0a0307",
+      "hex": "#714734",
       "tags": [
-       "negro"
+       "cafe"
       ],
       "files": {
        "back": "eyes/eyes-1_4_back.webp",
@@ -2082,9 +2082,9 @@
      },
      {
       "id": "5",
-      "hex": "#0a0307",
+      "hex": "#405e2f",
       "tags": [
-       "negro"
+       "verde"
       ],
       "files": {
        "back": "eyes/eyes-1_5_back.webp",
@@ -2093,9 +2093,9 @@
      },
      {
       "id": "6",
-      "hex": "#0a0307",
+      "hex": "#1a337c",
       "tags": [
-       "negro"
+       "azul"
       ],
       "files": {
        "back": "eyes/eyes-1_6_back.webp",
@@ -2104,9 +2104,9 @@
      },
      {
       "id": "7",
-      "hex": "#0a0307",
+      "hex": "#7a205a",
       "tags": [
-       "negro"
+       "rosa"
       ],
       "files": {
        "back": "eyes/eyes-1_7_back.webp",
@@ -2115,9 +2115,9 @@
      },
      {
       "id": "8",
-      "hex": "#0a0307",
+      "hex": "#b45530",
       "tags": [
-       "negro"
+       "naranja"
       ],
       "files": {
        "back": "eyes/eyes-1_8_back.webp",
@@ -2126,9 +2126,9 @@
      },
      {
       "id": "9",
-      "hex": "#0a0307",
+      "hex": "#906131",
       "tags": [
-       "negro"
+       "cafe"
       ],
       "files": {
        "back": "eyes/eyes-1_9_back.webp",
@@ -2137,7 +2137,7 @@
      },
      {
       "id": "10",
-      "hex": "#0a0307",
+      "hex": "#464e5a",
       "tags": [
        "negro"
       ],
@@ -2148,10 +2148,10 @@
      }
     ],
     "bbox": [
-     1020,
-     394,
-     126,
-     73
+     1025,
+     403,
+     115,
+     65
     ]
    },
    {
@@ -2159,9 +2159,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#cccccc",
+      "hex": "#6c2746",
       "tags": [
-       "blanco"
+       "rosa"
       ],
       "files": {
        "back": "eyes/eyes-2_1_back.webp",
@@ -2170,9 +2170,9 @@
      },
      {
       "id": "2",
-      "hex": "#cccccc",
+      "hex": "#222e9f",
       "tags": [
-       "blanco"
+       "azul"
       ],
       "files": {
        "back": "eyes/eyes-2_2_back.webp",
@@ -2181,9 +2181,9 @@
      },
      {
       "id": "3",
-      "hex": "#cccccc",
+      "hex": "#4c4074",
       "tags": [
-       "blanco"
+       "morado"
       ],
       "files": {
        "back": "eyes/eyes-2_3_back.webp",
@@ -2192,9 +2192,9 @@
      },
      {
       "id": "4",
-      "hex": "#cccccc",
+      "hex": "#616c59",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "back": "eyes/eyes-2_4_back.webp",
@@ -2203,9 +2203,9 @@
      },
      {
       "id": "5",
-      "hex": "#cccccc",
+      "hex": "#5f3f69",
       "tags": [
-       "blanco"
+       "morado"
       ],
       "files": {
        "back": "eyes/eyes-2_5_back.webp",
@@ -2214,9 +2214,9 @@
      },
      {
       "id": "6",
-      "hex": "#cccccc",
+      "hex": "#394275",
       "tags": [
-       "blanco"
+       "azul"
       ],
       "files": {
        "back": "eyes/eyes-2_6_back.webp",
@@ -2225,9 +2225,9 @@
      },
      {
       "id": "7",
-      "hex": "#cccccc",
+      "hex": "#ae6835",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "back": "eyes/eyes-2_7_back.webp",
@@ -2236,9 +2236,9 @@
      },
      {
       "id": "8",
-      "hex": "#cccccc",
+      "hex": "#826063",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "back": "eyes/eyes-2_8_back.webp",
@@ -2247,9 +2247,9 @@
      },
      {
       "id": "9",
-      "hex": "#cccccc",
+      "hex": "#87355f",
       "tags": [
-       "blanco"
+       "rosa"
       ],
       "files": {
        "back": "eyes/eyes-2_9_back.webp",
@@ -2258,9 +2258,9 @@
      },
      {
       "id": "10",
-      "hex": "#cccccc",
+      "hex": "#af3f4f",
       "tags": [
-       "blanco"
+       "rojo"
       ],
       "files": {
        "back": "eyes/eyes-2_10_back.webp",
@@ -2269,10 +2269,10 @@
      }
     ],
     "bbox": [
-     1025,
-     397,
-     122,
-     70
+     1029,
+     401,
+     113,
+     67
     ]
    },
    {
@@ -2280,9 +2280,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#cccccc",
+      "hex": "#31359d",
       "tags": [
-       "blanco"
+       "azul"
       ],
       "files": {
        "back": "eyes/eyes-3_1_back.webp",
@@ -2291,9 +2291,9 @@
      },
      {
       "id": "2",
-      "hex": "#cccccc",
+      "hex": "#6b7385",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "back": "eyes/eyes-3_2_back.webp",
@@ -2302,9 +2302,9 @@
      },
      {
       "id": "3",
-      "hex": "#cccccc",
+      "hex": "#aa4c61",
       "tags": [
-       "blanco"
+       "rojo"
       ],
       "files": {
        "back": "eyes/eyes-3_3_back.webp",
@@ -2313,9 +2313,9 @@
      },
      {
       "id": "4",
-      "hex": "#cccccc",
+      "hex": "#1e2875",
       "tags": [
-       "blanco"
+       "azul"
       ],
       "files": {
        "back": "eyes/eyes-3_4_back.webp",
@@ -2324,9 +2324,9 @@
      },
      {
       "id": "5",
-      "hex": "#cccccc",
+      "hex": "#975e84",
       "tags": [
-       "blanco"
+       "rosa"
       ],
       "files": {
        "back": "eyes/eyes-3_5_back.webp",
@@ -2335,9 +2335,9 @@
      },
      {
       "id": "6",
-      "hex": "#cccccc",
+      "hex": "#7b407c",
       "tags": [
-       "blanco"
+       "rosa"
       ],
       "files": {
        "back": "eyes/eyes-3_6_back.webp",
@@ -2346,9 +2346,9 @@
      },
      {
       "id": "7",
-      "hex": "#cccccc",
+      "hex": "#b55f47",
       "tags": [
-       "blanco"
+       "naranja"
       ],
       "files": {
        "back": "eyes/eyes-3_7_back.webp",
@@ -2357,9 +2357,9 @@
      },
      {
       "id": "8",
-      "hex": "#cccccc",
+      "hex": "#0f6d33",
       "tags": [
-       "blanco"
+       "verde"
       ],
       "files": {
        "back": "eyes/eyes-3_8_back.webp",
@@ -2368,9 +2368,9 @@
      },
      {
       "id": "9",
-      "hex": "#cccccc",
+      "hex": "#6d716a",
       "tags": [
-       "blanco"
+       "negro"
       ],
       "files": {
        "back": "eyes/eyes-3_9_back.webp",
@@ -2379,9 +2379,9 @@
      },
      {
       "id": "10",
-      "hex": "#cccccc",
+      "hex": "#bc26a8",
       "tags": [
-       "blanco"
+       "rosa"
       ],
       "files": {
        "back": "eyes/eyes-3_10_back.webp",
@@ -2390,10 +2390,10 @@
      }
     ],
     "bbox": [
-     1023,
-     396,
-     121,
-     70
+     1027,
+     401,
+     112,
+     65
     ]
    }
   ],
@@ -2403,7 +2403,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#7ea9e8",
+      "hex": "#618aca",
       "tags": [
        "azul"
       ],
@@ -2413,7 +2413,7 @@
      },
      {
       "id": "2",
-      "hex": "#6b2caa",
+      "hex": "#4b1585",
       "tags": [
        "morado"
       ],
@@ -2423,7 +2423,7 @@
      },
      {
       "id": "3",
-      "hex": "#bae0eb",
+      "hex": "#aad4de",
       "tags": [
        "azul"
       ],
@@ -2433,7 +2433,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#a01d28",
+      "hex": "#800b13",
       "tags": [
        "rojo"
       ],
@@ -2443,7 +2443,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#b02d6e",
+      "hex": "#8c1550",
       "tags": [
        "rosa"
       ],
@@ -2453,7 +2453,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#cba715",
+      "hex": "#a38305",
       "tags": [
        "amarillo"
       ],
@@ -2463,7 +2463,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#29a03d",
+      "hex": "#127e23",
       "tags": [
        "verde"
       ],
@@ -2473,7 +2473,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#b75b1a",
+      "hex": "#924007",
       "tags": [
        "naranja"
       ],
@@ -2483,7 +2483,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#2ba8a4",
+      "hex": "#128380",
       "tags": [
        "azul",
        "verde"
@@ -2494,9 +2494,9 @@
      }
     ],
     "bbox": [
-     968,
-     807,
-     141,
+     967,
+     808,
+     142,
      72
     ]
    }
@@ -2507,7 +2507,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#c2ddee",
+      "hex": "#c0ddee",
       "tags": [
        "azul"
       ],
@@ -2517,7 +2517,7 @@
      },
      {
       "id": "2",
-      "hex": "#80b6f5",
+      "hex": "#72a4e1",
       "tags": [
        "azul"
       ],
@@ -2527,7 +2527,7 @@
      },
      {
       "id": "3",
-      "hex": "#6229a1",
+      "hex": "#4f1a8a",
       "tags": [
        "morado"
       ],
@@ -2537,7 +2537,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#991b25",
+      "hex": "#830f19",
       "tags": [
        "rojo"
       ],
@@ -2547,7 +2547,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#a92a69",
+      "hex": "#921b56",
       "tags": [
        "rosa"
       ],
@@ -2557,7 +2557,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#caa615",
+      "hex": "#ae8d0c",
       "tags": [
        "amarillo"
       ],
@@ -2567,7 +2567,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#269939",
+      "hex": "#19842b",
       "tags": [
        "verde"
       ],
@@ -2577,7 +2577,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#b15819",
+      "hex": "#98470e",
       "tags": [
        "naranja"
       ],
@@ -2587,7 +2587,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#28a19d",
+      "hex": "#1a8b87",
       "tags": [
        "azul",
        "verde"
@@ -2598,7 +2598,7 @@
      }
     ],
     "bbox": [
-     803,
+     804,
      574,
      607,
      495
@@ -2611,7 +2611,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#dacab2",
+      "hex": "#c8b79e",
       "tags": [
        "naranja"
       ],
@@ -2621,7 +2621,7 @@
      },
      {
       "id": "2",
-      "hex": "#b4b5c2",
+      "hex": "#aaaab7",
       "tags": [
        "blanco"
       ],
@@ -2631,7 +2631,7 @@
      },
      {
       "id": "3",
-      "hex": "#7583bb",
+      "hex": "#6574ab",
       "tags": [
        "azul"
       ],
@@ -2641,7 +2641,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#bd5d8d",
+      "hex": "#b35484",
       "tags": [
        "rosa"
       ],
@@ -2651,7 +2651,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#66bcba",
+      "hex": "#58aeac",
       "tags": [
        "azul",
        "verde"
@@ -2662,7 +2662,7 @@
      },
      {
       "id": "c-pelirrojo",
-      "hex": "#ac5c44",
+      "hex": "#9c5239",
       "tags": [
        "rojo"
       ],
@@ -2672,7 +2672,7 @@
      },
      {
       "id": "c-morado",
-      "hex": "#9262b5",
+      "hex": "#8555a7",
       "tags": [
        "morado"
       ],
@@ -2683,9 +2683,9 @@
     ],
     "bbox": [
      912,
-     262,
+     261,
      305,
-     501
+     502
     ]
    },
    {
@@ -2693,7 +2693,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#c3a399",
+      "hex": "#b29287",
       "tags": [
        "naranja"
       ],
@@ -2704,7 +2704,7 @@
      },
      {
       "id": "2",
-      "hex": "#281516",
+      "hex": "#180a0b",
       "tags": [
        "negro"
       ],
@@ -2715,7 +2715,7 @@
      },
      {
       "id": "3",
-      "hex": "#d2ced8",
+      "hex": "#c5c2cd",
       "tags": [
        "blanco"
       ],
@@ -2726,7 +2726,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#240e19",
+      "hex": "#18070f",
       "tags": [
        "rosa"
       ],
@@ -2737,7 +2737,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#112626",
+      "hex": "#071716",
       "tags": [
        "azul",
        "verde"
@@ -2749,7 +2749,7 @@
      },
      {
       "id": "c-pelirrojo",
-      "hex": "#22110c",
+      "hex": "#130704",
       "tags": [
        "rojo"
       ],
@@ -2760,7 +2760,7 @@
      },
      {
       "id": "c-morado",
-      "hex": "#1d1126",
+      "hex": "#110818",
       "tags": [
        "morado"
       ],
@@ -2771,10 +2771,10 @@
      }
     ],
     "bbox": [
-     788,
+     787,
      283,
-     413,
-     456
+     415,
+     457
     ]
    },
    {
@@ -2782,7 +2782,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#d4b99f",
+      "hex": "#c2a68d",
       "tags": [
        "naranja"
       ],
@@ -2792,7 +2792,7 @@
      },
      {
       "id": "2",
-      "hex": "#dac6c0",
+      "hex": "#ccb7b1",
       "tags": [
        "naranja"
       ],
@@ -2802,9 +2802,9 @@
      },
      {
       "id": "3",
-      "hex": "#907ed4",
+      "hex": "#7d6ec2",
       "tags": [
-       "morado"
+       "azul"
       ],
       "files": {
        "main": "hair/hair-3_3.webp"
@@ -2812,7 +2812,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#d5639c",
+      "hex": "#c5558d",
       "tags": [
        "rosa"
       ],
@@ -2822,7 +2822,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#6dd5d2",
+      "hex": "#5cc4c0",
       "tags": [
        "azul",
        "verde"
@@ -2833,7 +2833,7 @@
      },
      {
       "id": "c-pelirrojo",
-      "hex": "#b76147",
+      "hex": "#aa573d",
       "tags": [
        "rojo"
       ],
@@ -2843,7 +2843,7 @@
      },
      {
       "id": "c-morado",
-      "hex": "#a168ca",
+      "hex": "#9159ba",
       "tags": [
        "morado"
       ],
@@ -2864,7 +2864,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#c2a398",
+      "hex": "#b29287",
       "tags": [
        "naranja"
       ],
@@ -2874,7 +2874,7 @@
      },
      {
       "id": "2",
-      "hex": "#5c2d1a",
+      "hex": "#451f0f",
       "tags": [
        "cafe"
       ],
@@ -2884,7 +2884,7 @@
      },
      {
       "id": "3",
-      "hex": "#dda378",
+      "hex": "#cb8d65",
       "tags": [
        "naranja"
       ],
@@ -2894,7 +2894,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#5b0531",
+      "hex": "#4a0326",
       "tags": [
        "rosa"
       ],
@@ -2904,7 +2904,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#0d5c5a",
+      "hex": "#054442",
       "tags": [
        "azul",
        "verde"
@@ -2915,7 +2915,7 @@
      },
      {
       "id": "c-pelirrojo",
-      "hex": "#501200",
+      "hex": "#3b0d00",
       "tags": [
        "rojo"
       ],
@@ -2925,7 +2925,7 @@
      },
      {
       "id": "c-morado",
-      "hex": "#380c57",
+      "hex": "#2c0846",
       "tags": [
        "morado"
       ],
@@ -2935,10 +2935,10 @@
      }
     ],
     "bbox": [
-     931,
-     270,
-     264,
-     314
+     930,
+     269,
+     265,
+     313
     ]
    },
    {
@@ -2946,9 +2946,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#e4c4e7",
+      "hex": "#dcbade",
       "tags": [
-       "blanco"
+       "rosa"
       ],
       "files": {
        "main": "hair/hair-5_1.webp"
@@ -2956,7 +2956,7 @@
      },
      {
       "id": "2",
-      "hex": "#16181c",
+      "hex": "#0c0e11",
       "tags": [
        "negro"
       ],
@@ -2966,7 +2966,7 @@
      },
      {
       "id": "3",
-      "hex": "#d6bcb6",
+      "hex": "#c9aeaa",
       "tags": [
        "rosa"
       ],
@@ -2976,7 +2976,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#25121b",
+      "hex": "#190910",
       "tags": [
        "rosa"
       ],
@@ -2986,7 +2986,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#162828",
+      "hex": "#081414",
       "tags": [
        "azul",
        "verde"
@@ -2997,7 +2997,7 @@
      },
      {
       "id": "c-pelirrojo",
-      "hex": "#22120d",
+      "hex": "#110704",
       "tags": [
        "rojo"
       ],
@@ -3007,7 +3007,7 @@
      },
      {
       "id": "c-morado",
-      "hex": "#1d1324",
+      "hex": "#0f0814",
       "tags": [
        "morado"
       ],
@@ -3019,8 +3019,8 @@
     "bbox": [
      949,
      274,
-     241,
-     218
+     242,
+     217
     ]
    }
   ],
@@ -3030,9 +3030,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#828daa",
+      "hex": "#6f6974",
       "tags": [
-       "azul"
+       "negro"
       ],
       "files": {
        "main": "hats/hat-1_1.webp"
@@ -3040,7 +3040,7 @@
      },
      {
       "id": "2",
-      "hex": "#dbd9e5",
+      "hex": "#aeacbd",
       "tags": [
        "blanco"
       ],
@@ -3050,7 +3050,7 @@
      },
      {
       "id": "3",
-      "hex": "#bb8fe0",
+      "hex": "#9e74c0",
       "tags": [
        "morado"
       ],
@@ -3060,7 +3060,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#cb313e",
+      "hex": "#ab212b",
       "tags": [
        "rojo"
       ],
@@ -3070,7 +3070,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#dd4792",
+      "hex": "#b72c72",
       "tags": [
        "rosa"
       ],
@@ -3080,7 +3080,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#eec82b",
+      "hex": "#d4b221",
       "tags": [
        "amarillo"
       ],
@@ -3090,7 +3090,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#3dcb55",
+      "hex": "#28a83d",
       "tags": [
        "verde"
       ],
@@ -3100,7 +3100,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#e37b2f",
+      "hex": "#c36521",
       "tags": [
        "naranja"
       ],
@@ -3110,7 +3110,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#41d6d1",
+      "hex": "#2ab0ac",
       "tags": [
        "azul",
        "verde"
@@ -3122,9 +3122,9 @@
     ],
     "bbox": [
      1081,
-     299,
-     111,
-     83
+     301,
+     110,
+     77
     ]
    },
    {
@@ -3132,7 +3132,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#7297d1",
+      "hex": "#4b72ae",
       "tags": [
        "azul"
       ],
@@ -3142,7 +3142,7 @@
      },
      {
       "id": "2",
-      "hex": "#c2d4e1",
+      "hex": "#bbb9ad",
       "tags": [
        "blanco"
       ],
@@ -3152,9 +3152,9 @@
      },
      {
       "id": "3",
-      "hex": "#b991d8",
+      "hex": "#a76baf",
       "tags": [
-       "morado"
+       "rosa"
       ],
       "files": {
        "main": "hats/hat-2_3.webp"
@@ -3162,7 +3162,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#cb5a65",
+      "hex": "#bb212c",
       "tags": [
        "rojo"
       ],
@@ -3172,7 +3172,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#d868a2",
+      "hex": "#cb307f",
       "tags": [
        "rosa"
       ],
@@ -3182,7 +3182,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#e7cb5a",
+      "hex": "#e2bf25",
       "tags": [
        "amarillo"
       ],
@@ -3192,7 +3192,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#62cc75",
+      "hex": "#2ec046",
       "tags": [
        "verde"
       ],
@@ -3202,7 +3202,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#dd915b",
+      "hex": "#d26d23",
       "tags": [
        "naranja"
       ],
@@ -3212,7 +3212,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#63d4d2",
+      "hex": "#31cac6",
       "tags": [
        "azul",
        "verde"
@@ -3224,9 +3224,9 @@
     ],
     "bbox": [
      1005,
-     280,
-     96,
-     91
+     279,
+     93,
+     88
     ]
    },
    {
@@ -3234,7 +3234,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#b8e2fb",
+      "hex": "#99d0ef",
       "tags": [
        "azul"
       ],
@@ -3244,7 +3244,7 @@
      },
      {
       "id": "2",
-      "hex": "#c68fe8",
+      "hex": "#a468d1",
       "tags": [
        "morado"
       ],
@@ -3254,9 +3254,9 @@
      },
      {
       "id": "3",
-      "hex": "#cfdbe8",
+      "hex": "#b9cadb",
       "tags": [
-       "blanco"
+       "azul"
       ],
       "files": {
        "main": "hats/hat-3_3.webp"
@@ -3264,7 +3264,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#dd606b",
+      "hex": "#d14b57",
       "tags": [
        "rojo"
       ],
@@ -3274,7 +3274,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#f283bb",
+      "hex": "#e36ba7",
       "tags": [
        "rosa"
       ],
@@ -3284,7 +3284,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#fedd58",
+      "hex": "#fcdc4a",
       "tags": [
        "amarillo"
       ],
@@ -3294,7 +3294,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#73dd84",
+      "hex": "#5dd171",
       "tags": [
        "verde"
       ],
@@ -3304,7 +3304,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#f89f60",
+      "hex": "#ef934e",
       "tags": [
        "naranja"
       ],
@@ -3314,7 +3314,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#77e8e5",
+      "hex": "#62dcd8",
       "tags": [
        "azul",
        "verde"
@@ -3327,7 +3327,7 @@
     "bbox": [
      1052,
      308,
-     143,
+     142,
      107
     ]
    },
@@ -3336,7 +3336,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#1f60ce",
+      "hex": "#054ac0",
       "tags": [
        "azul"
       ],
@@ -3346,9 +3346,9 @@
      },
      {
       "id": "2",
-      "hex": "#c4cfed",
+      "hex": "#c5d0ea",
       "tags": [
-       "azul"
+       "blanco"
       ],
       "files": {
        "main": "hats/hat-4_2.webp"
@@ -3356,9 +3356,9 @@
      },
      {
       "id": "3",
-      "hex": "#c0b2fa",
+      "hex": "#b6a6f3",
       "tags": [
-       "azul"
+       "morado"
       ],
       "files": {
        "main": "hats/hat-4_3.webp"
@@ -3366,7 +3366,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#c41221",
+      "hex": "#bb0311",
       "tags": [
        "rojo"
       ],
@@ -3376,7 +3376,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#d81a79",
+      "hex": "#cc0567",
       "tags": [
        "rosa"
       ],
@@ -3386,7 +3386,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#f7ca10",
+      "hex": "#f3c406",
       "tags": [
        "amarillo"
       ],
@@ -3396,7 +3396,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#16c433",
+      "hex": "#06bc23",
       "tags": [
        "verde"
       ],
@@ -3406,7 +3406,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#e16812",
+      "hex": "#d95c04",
       "tags": [
        "naranja"
       ],
@@ -3416,7 +3416,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#17cec8",
+      "hex": "#07c7c0",
       "tags": [
        "azul",
        "verde"
@@ -3427,10 +3427,10 @@
      }
     ],
     "bbox": [
-     1058,
-     317,
+     1057,
+     323,
      132,
-     122
+     113
     ]
    }
   ],
@@ -3440,7 +3440,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#6c87c9",
+      "hex": "#0244d7",
       "tags": [
        "azul"
       ],
@@ -3450,7 +3450,7 @@
      },
      {
       "id": "2",
-      "hex": "#bbc0d7",
+      "hex": "#b2b9d8",
       "tags": [
        "azul"
       ],
@@ -3460,7 +3460,7 @@
      },
      {
       "id": "3",
-      "hex": "#9db4e1",
+      "hex": "#80aff8",
       "tags": [
        "azul"
       ],
@@ -3472,7 +3472,7 @@
     "bbox": [
      792,
      925,
-     206,
+     205,
      147
     ]
    },
@@ -3481,7 +3481,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#329ae4",
+      "hex": "#248fd8",
       "tags": [
        "azul"
       ],
@@ -3491,7 +3491,7 @@
      },
      {
       "id": "2",
-      "hex": "#6769ee",
+      "hex": "#5456de",
       "tags": [
        "azul"
       ],
@@ -3501,7 +3501,7 @@
      },
      {
       "id": "3",
-      "hex": "#a8b8f5",
+      "hex": "#9eafec",
       "tags": [
        "azul"
       ],
@@ -3512,9 +3512,9 @@
     ],
     "bbox": [
      679,
-     823,
+     824,
      400,
-     353
+     352
     ]
    },
    {
@@ -3522,7 +3522,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#c4d4f6",
+      "hex": "#a5b8db",
       "tags": [
        "azul"
       ],
@@ -3532,7 +3532,7 @@
      },
      {
       "id": "2",
-      "hex": "#49aaf9",
+      "hex": "#43a0ed",
       "tags": [
        "azul"
       ],
@@ -3542,7 +3542,7 @@
      },
      {
       "id": "3",
-      "hex": "#a05dfe",
+      "hex": "#9958f5",
       "tags": [
        "morado"
       ],
@@ -3552,10 +3552,10 @@
      }
     ],
     "bbox": [
-     791,
-     944,
-     175,
-     149
+     792,
+     945,
+     173,
+     148
     ]
    },
    {
@@ -3563,7 +3563,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#f1f8fa",
+      "hex": "#d4e8ee",
       "tags": [
        "blanco"
       ],
@@ -3573,7 +3573,7 @@
      },
      {
       "id": "2",
-      "hex": "#c7dff1",
+      "hex": "#92bedf",
       "tags": [
        "azul"
       ],
@@ -3583,9 +3583,9 @@
      },
      {
       "id": "3",
-      "hex": "#ded8f1",
+      "hex": "#b8aee0",
       "tags": [
-       "blanco"
+       "morado"
       ],
       "files": {
        "main": "inhandleft/in_hand_left-4_3.webp"
@@ -3594,9 +3594,9 @@
     ],
     "bbox": [
      802,
-     927,
-     172,
-     151
+     933,
+     167,
+     145
     ]
    }
   ],
@@ -3606,7 +3606,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#a3b4f0",
+      "hex": "#a5b4ea",
       "tags": [
        "azul"
       ],
@@ -3616,7 +3616,7 @@
      },
      {
       "id": "2",
-      "hex": "#c4acf0",
+      "hex": "#c3adeb",
       "tags": [
        "morado"
       ],
@@ -3626,9 +3626,10 @@
      },
      {
       "id": "3",
-      "hex": "#ace4f0",
+      "hex": "#b2e5ef",
       "tags": [
-       "azul"
+       "azul",
+       "verde"
       ],
       "files": {
        "main": "inhandright/in_hand_right-1_3.webp"
@@ -3636,10 +3637,10 @@
      }
     ],
     "bbox": [
-     1293,
-     243,
-     168,
-     352
+     1292,
+     261,
+     163,
+     333
     ]
    },
    {
@@ -3647,7 +3648,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#248bde",
+      "hex": "#1c7ad5",
       "tags": [
        "azul"
       ],
@@ -3657,7 +3658,7 @@
      },
      {
       "id": "2",
-      "hex": "#b9c4eb",
+      "hex": "#aeb8e5",
       "tags": [
        "azul"
       ],
@@ -3667,9 +3668,9 @@
      },
      {
       "id": "3",
-      "hex": "#927fea",
+      "hex": "#876fdf",
       "tags": [
-       "azul"
+       "morado"
       ],
       "files": {
        "main": "inhandright/in_hand_right-2_3.webp"
@@ -3677,10 +3678,10 @@
      }
     ],
     "bbox": [
-     1303,
-     485,
-     81,
-     127
+     1302,
+     486,
+     78,
+     125
     ]
    },
    {
@@ -3688,7 +3689,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#6cc5c5",
+      "hex": "#40acab",
       "tags": [
        "azul",
        "verde"
@@ -3699,7 +3700,7 @@
      },
      {
       "id": "2",
-      "hex": "#90befa",
+      "hex": "#6ba4f1",
       "tags": [
        "azul"
       ],
@@ -3709,7 +3710,7 @@
      },
      {
       "id": "3",
-      "hex": "#cab2fa",
+      "hex": "#b393f3",
       "tags": [
        "morado"
       ],
@@ -3719,10 +3720,10 @@
      }
     ],
     "bbox": [
-     1285,
-     552,
-     255,
-     66
+     1287,
+     561,
+     250,
+     57
     ]
    },
    {
@@ -3730,9 +3731,10 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#c1eaf5",
+      "hex": "#92eaf8",
       "tags": [
-       "azul"
+       "azul",
+       "verde"
       ],
       "files": {
        "main": "inhandright/in_hand_right-4_1.webp"
@@ -3740,7 +3742,7 @@
      },
      {
       "id": "2",
-      "hex": "#d8c0f4",
+      "hex": "#b08cf2",
       "tags": [
        "morado"
       ],
@@ -3750,7 +3752,7 @@
      },
      {
       "id": "3",
-      "hex": "#94b9f5",
+      "hex": "#5c9bf3",
       "tags": [
        "azul"
       ],
@@ -3760,10 +3762,10 @@
      }
     ],
     "bbox": [
-     1332,
-     360,
-     90,
-     238
+     1339,
+     368,
+     77,
+     227
     ]
    }
   ],
@@ -3773,7 +3775,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#40879d",
+      "hex": "#014d7d",
       "tags": [
        "azul"
       ],
@@ -3783,9 +3785,9 @@
      },
      {
       "id": "2",
-      "hex": "#385f77",
+      "hex": "#002641",
       "tags": [
-       "azul"
+       "negro"
       ],
       "files": {
        "main": "irises/irises-1_2.webp"
@@ -3793,9 +3795,9 @@
      },
      {
       "id": "3",
-      "hex": "#663477",
+      "hex": "#310045",
       "tags": [
-       "morado"
+       "negro"
       ],
       "files": {
        "main": "irises/irises-1_3.webp"
@@ -3803,9 +3805,9 @@
      },
      {
       "id": "4",
-      "hex": "#7a5a3d",
+      "hex": "#4e1d02",
       "tags": [
-       "cafe"
+       "negro"
       ],
       "files": {
        "main": "irises/irises-1_4.webp"
@@ -3813,9 +3815,9 @@
      },
      {
       "id": "5",
-      "hex": "#356950",
+      "hex": "#00370e",
       "tags": [
-       "verde"
+       "negro"
       ],
       "files": {
        "main": "irises/irises-1_5.webp"
@@ -3823,7 +3825,7 @@
      },
      {
       "id": "6",
-      "hex": "#8b5293",
+      "hex": "#5d0766",
       "tags": [
        "rosa"
       ],
@@ -3833,7 +3835,7 @@
      },
      {
       "id": "7",
-      "hex": "#51423f",
+      "hex": "#1b0604",
       "tags": [
        "negro"
       ],
@@ -3843,9 +3845,9 @@
      },
      {
       "id": "8",
-      "hex": "#937356",
+      "hex": "#653c11",
       "tags": [
-       "naranja"
+       "cafe"
       ],
       "files": {
        "main": "irises/irises-1_8.webp"
@@ -3853,9 +3855,9 @@
      },
      {
       "id": "9",
-      "hex": "#5b7635",
+      "hex": "#1c3d00",
       "tags": [
-       "verde"
+       "negro"
       ],
       "files": {
        "main": "irises/irises-1_9.webp"
@@ -3863,7 +3865,7 @@
      },
      {
       "id": "10",
-      "hex": "#363291",
+      "hex": "#00006a",
       "tags": [
        "azul"
       ],
@@ -3874,9 +3876,9 @@
     ],
     "bbox": [
      1039,
-     415,
+     416,
      85,
-     48
+     47
     ]
    }
   ],
@@ -3886,9 +3888,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#ec8195",
+      "hex": "#bc3c50",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-1_1.webp"
@@ -3896,7 +3898,7 @@
      },
      {
       "id": "2",
-      "hex": "#d43c3e",
+      "hex": "#bf0508",
       "tags": [
        "rojo"
       ],
@@ -3906,9 +3908,9 @@
      },
      {
       "id": "3",
-      "hex": "#db726b",
+      "hex": "#b63734",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-1_3.webp"
@@ -3916,9 +3918,9 @@
      },
      {
       "id": "4",
-      "hex": "#dda09d",
+      "hex": "#b96f6e",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-1_4.webp"
@@ -3926,7 +3928,7 @@
      },
      {
       "id": "5",
-      "hex": "#b97b7f",
+      "hex": "#92464c",
       "tags": [
        "rojo"
       ],
@@ -3936,7 +3938,7 @@
      },
      {
       "id": "6",
-      "hex": "#b95e4e",
+      "hex": "#8f210f",
       "tags": [
        "rojo"
       ],
@@ -3946,7 +3948,7 @@
      },
      {
       "id": "7",
-      "hex": "#e09478",
+      "hex": "#be5d39",
       "tags": [
        "naranja"
       ],
@@ -3956,7 +3958,7 @@
      },
      {
       "id": "8",
-      "hex": "#da77b6",
+      "hex": "#aa347c",
       "tags": [
        "rosa"
       ],
@@ -3966,7 +3968,7 @@
      },
      {
       "id": "9",
-      "hex": "#9b3a3a",
+      "hex": "#790303",
       "tags": [
        "rojo"
       ],
@@ -3976,9 +3978,9 @@
      },
      {
       "id": "10",
-      "hex": "#f96384",
+      "hex": "#e22d55",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-1_10.webp"
@@ -3987,8 +3989,8 @@
     ],
     "bbox": [
      1040,
-     480,
-     45,
+     481,
+     43,
      32
     ]
    },
@@ -3997,7 +3999,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#d65344",
+      "hex": "#b1312d",
       "tags": [
        "rojo"
       ],
@@ -4007,7 +4009,7 @@
      },
      {
       "id": "2",
-      "hex": "#9e2316",
+      "hex": "#911d11",
       "tags": [
        "rojo"
       ],
@@ -4017,7 +4019,7 @@
      },
      {
       "id": "3",
-      "hex": "#cf0001",
+      "hex": "#bb0002",
       "tags": [
        "rojo"
       ],
@@ -4027,9 +4029,9 @@
      },
      {
       "id": "4",
-      "hex": "#f57d75",
+      "hex": "#cc4a4c",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-2_4.webp"
@@ -4037,7 +4039,7 @@
      },
      {
       "id": "5",
-      "hex": "#f575a6",
+      "hex": "#ca4671",
       "tags": [
        "rosa"
       ],
@@ -4047,9 +4049,9 @@
      },
      {
       "id": "6",
-      "hex": "#f89376",
+      "hex": "#dc6d55",
       "tags": [
-       "naranja"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-2_6.webp"
@@ -4057,7 +4059,7 @@
      },
      {
       "id": "7",
-      "hex": "#f523d7",
+      "hex": "#cc0bad",
       "tags": [
        "rosa"
       ],
@@ -4067,9 +4069,9 @@
      },
      {
       "id": "8",
-      "hex": "#f55c68",
+      "hex": "#c5222b",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-2_8.webp"
@@ -4077,7 +4079,7 @@
      },
      {
       "id": "9",
-      "hex": "#8f2325",
+      "hex": "#731517",
       "tags": [
        "rojo"
       ],
@@ -4087,9 +4089,9 @@
      },
      {
       "id": "10",
-      "hex": "#f8999e",
+      "hex": "#d1676e",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-2_10.webp"
@@ -4097,9 +4099,9 @@
      }
     ],
     "bbox": [
-     1038,
+     1039,
      486,
-     46,
+     45,
      27
     ]
    },
@@ -4108,7 +4110,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#b43d5a",
+      "hex": "#860c26",
       "tags": [
        "rojo"
       ],
@@ -4118,7 +4120,7 @@
      },
      {
       "id": "2",
-      "hex": "#cd626d",
+      "hex": "#a23442",
       "tags": [
        "rojo"
       ],
@@ -4128,7 +4130,7 @@
      },
      {
       "id": "3",
-      "hex": "#bc2732",
+      "hex": "#ac0103",
       "tags": [
        "rojo"
       ],
@@ -4138,7 +4140,7 @@
      },
      {
       "id": "4",
-      "hex": "#af404f",
+      "hex": "#890f1b",
       "tags": [
        "rojo"
       ],
@@ -4148,7 +4150,7 @@
      },
      {
       "id": "5",
-      "hex": "#973b47",
+      "hex": "#761823",
       "tags": [
        "rojo"
       ],
@@ -4158,7 +4160,7 @@
      },
      {
       "id": "6",
-      "hex": "#bc4e52",
+      "hex": "#962422",
       "tags": [
        "rojo"
       ],
@@ -4168,7 +4170,7 @@
      },
      {
       "id": "7",
-      "hex": "#cf507b",
+      "hex": "#ac2350",
       "tags": [
        "rosa"
       ],
@@ -4178,7 +4180,7 @@
      },
      {
       "id": "8",
-      "hex": "#c45a51",
+      "hex": "#a23420",
       "tags": [
        "rojo"
       ],
@@ -4188,7 +4190,7 @@
      },
      {
       "id": "9",
-      "hex": "#bf5f7b",
+      "hex": "#9a3250",
       "tags": [
        "rosa"
       ],
@@ -4198,7 +4200,7 @@
      },
      {
       "id": "10",
-      "hex": "#a74251",
+      "hex": "#7f1b27",
       "tags": [
        "rojo"
       ],
@@ -4210,7 +4212,7 @@
     "bbox": [
      1040,
      481,
-     49,
+     48,
      37
     ]
    },
@@ -4219,7 +4221,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#cd4556",
+      "hex": "#a82635",
       "tags": [
        "rojo"
       ],
@@ -4229,7 +4231,7 @@
      },
      {
       "id": "2",
-      "hex": "#801a1a",
+      "hex": "#6a1213",
       "tags": [
        "rojo"
       ],
@@ -4239,7 +4241,7 @@
      },
      {
       "id": "3",
-      "hex": "#c6130d",
+      "hex": "#9f0405",
       "tags": [
        "rojo"
       ],
@@ -4249,9 +4251,9 @@
      },
      {
       "id": "4",
-      "hex": "#ec7670",
+      "hex": "#bf4e4f",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-4_4.webp"
@@ -4259,7 +4261,7 @@
      },
      {
       "id": "5",
-      "hex": "#f04877",
+      "hex": "#c52957",
       "tags": [
        "rosa"
       ],
@@ -4269,9 +4271,9 @@
      },
      {
       "id": "6",
-      "hex": "#de7d7e",
+      "hex": "#b85255",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-4_6.webp"
@@ -4279,7 +4281,7 @@
      },
      {
       "id": "7",
-      "hex": "#c8565a",
+      "hex": "#a43a3d",
       "tags": [
        "rojo"
       ],
@@ -4289,9 +4291,9 @@
      },
      {
       "id": "8",
-      "hex": "#d36a2c",
+      "hex": "#b64d1b",
       "tags": [
-       "naranja"
+       "cafe"
       ],
       "files": {
        "main": "lips/lips-4_8.webp"
@@ -4299,7 +4301,7 @@
      },
      {
       "id": "9",
-      "hex": "#db7796",
+      "hex": "#b75070",
       "tags": [
        "rosa"
       ],
@@ -4309,7 +4311,7 @@
      },
      {
       "id": "10",
-      "hex": "#cd5240",
+      "hex": "#a93626",
       "tags": [
        "rojo"
       ],
@@ -4320,9 +4322,9 @@
     ],
     "bbox": [
      1042,
-     482,
-     46,
-     31
+     483,
+     45,
+     30
     ]
    },
    {
@@ -4330,7 +4332,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#bc2a2c",
+      "hex": "#a80104",
       "tags": [
        "rojo"
       ],
@@ -4340,7 +4342,7 @@
      },
      {
       "id": "2",
-      "hex": "#a32a2b",
+      "hex": "#880104",
       "tags": [
        "rojo"
       ],
@@ -4350,7 +4352,7 @@
      },
      {
       "id": "3",
-      "hex": "#db5dad",
+      "hex": "#ae1d7a",
       "tags": [
        "rosa"
       ],
@@ -4360,7 +4362,7 @@
      },
      {
       "id": "4",
-      "hex": "#db6c8a",
+      "hex": "#ae3554",
       "tags": [
        "rosa"
       ],
@@ -4370,9 +4372,9 @@
      },
      {
       "id": "5",
-      "hex": "#db6467",
+      "hex": "#af3030",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-5_5.webp"
@@ -4380,9 +4382,9 @@
      },
      {
       "id": "6",
-      "hex": "#db7a63",
+      "hex": "#af462d",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-5_6.webp"
@@ -4390,9 +4392,9 @@
      },
      {
       "id": "7",
-      "hex": "#db8a81",
+      "hex": "#ab4f46",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-5_7.webp"
@@ -4400,9 +4402,9 @@
      },
      {
       "id": "8",
-      "hex": "#d9726c",
+      "hex": "#b1423b",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-5_8.webp"
@@ -4410,9 +4412,9 @@
      },
      {
       "id": "9",
-      "hex": "#db7f83",
+      "hex": "#b95257",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-5_9.webp"
@@ -4420,7 +4422,7 @@
      },
      {
       "id": "10",
-      "hex": "#c15160",
+      "hex": "#a42c3d",
       "tags": [
        "rojo"
       ],
@@ -4430,10 +4432,10 @@
      }
     ],
     "bbox": [
-     1043,
+     1044,
      484,
-     41,
-     31
+     40,
+     30
     ]
    },
    {
@@ -4441,7 +4443,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#da5f67",
+      "hex": "#ab2c3a",
       "tags": [
        "rojo"
       ],
@@ -4451,9 +4453,9 @@
      },
      {
       "id": "2",
-      "hex": "#f48378",
+      "hex": "#d05f56",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-6_2.webp"
@@ -4461,9 +4463,9 @@
      },
      {
       "id": "3",
-      "hex": "#e85b6f",
+      "hex": "#c33153",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-6_3.webp"
@@ -4471,7 +4473,7 @@
      },
      {
       "id": "4",
-      "hex": "#f38e8d",
+      "hex": "#d26f6e",
       "tags": [
        "rosa"
       ],
@@ -4481,9 +4483,9 @@
      },
      {
       "id": "5",
-      "hex": "#d97373",
+      "hex": "#b2494e",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-6_5.webp"
@@ -4491,9 +4493,9 @@
      },
      {
       "id": "6",
-      "hex": "#f3727f",
+      "hex": "#ca495b",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-6_6.webp"
@@ -4501,7 +4503,7 @@
      },
      {
       "id": "7",
-      "hex": "#cb5c5d",
+      "hex": "#972e34",
       "tags": [
        "rojo"
       ],
@@ -4511,7 +4513,7 @@
      },
      {
       "id": "8",
-      "hex": "#de363b",
+      "hex": "#b8000d",
       "tags": [
        "rojo"
       ],
@@ -4521,7 +4523,7 @@
      },
      {
       "id": "9",
-      "hex": "#c74e4f",
+      "hex": "#8a1118",
       "tags": [
        "rojo"
       ],
@@ -4531,7 +4533,7 @@
      },
      {
       "id": "10",
-      "hex": "#e3805a",
+      "hex": "#bd5b30",
       "tags": [
        "naranja"
       ],
@@ -4544,7 +4546,7 @@
      1040,
      479,
      45,
-     36
+     35
     ]
    },
    {
@@ -4552,7 +4554,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#c26d86",
+      "hex": "#8b2344",
       "tags": [
        "rosa"
       ],
@@ -4562,7 +4564,7 @@
      },
      {
       "id": "2",
-      "hex": "#f5b1c5",
+      "hex": "#da7693",
       "tags": [
        "rosa"
       ],
@@ -4572,9 +4574,9 @@
      },
      {
       "id": "3",
-      "hex": "#f18ea4",
+      "hex": "#d04c69",
       "tags": [
-       "rosa"
+       "rojo"
       ],
       "files": {
        "main": "lips/lips-7_3.webp"
@@ -4582,9 +4584,9 @@
      }
     ],
     "bbox": [
-     1040,
-     482,
-     46,
+     1039,
+     483,
+     47,
      33
     ]
    }
@@ -4595,7 +4597,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#403ac5",
+      "hex": "#2320c0",
       "tags": [
        "azul"
       ],
@@ -4605,7 +4607,7 @@
      },
      {
       "id": "2",
-      "hex": "#946bda",
+      "hex": "#7e4fd9",
       "tags": [
        "morado"
       ],
@@ -4615,7 +4617,7 @@
      },
      {
       "id": "3",
-      "hex": "#64b9da",
+      "hex": "#4db1db",
       "tags": [
        "azul"
       ],
@@ -4625,7 +4627,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#c31c2a",
+      "hex": "#bb0d1a",
       "tags": [
        "rojo"
       ],
@@ -4635,7 +4637,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#d72c81",
+      "hex": "#ce1973",
       "tags": [
        "rosa"
       ],
@@ -4645,7 +4647,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#f3c716",
+      "hex": "#efc50d",
       "tags": [
        "amarillo"
       ],
@@ -4655,7 +4657,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#27c341",
+      "hex": "#18bd33",
       "tags": [
        "verde"
       ],
@@ -4665,7 +4667,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#e06d1a",
+      "hex": "#d9620e",
       "tags": [
        "naranja"
       ],
@@ -4675,7 +4677,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#29cdc8",
+      "hex": "#1ac7c1",
       "tags": [
        "azul",
        "verde"
@@ -4686,10 +4688,10 @@
      }
     ],
     "bbox": [
-     943,
+     942,
      541,
      138,
-     52
+     53
     ]
    },
    {
@@ -4697,7 +4699,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#9cafd5",
+      "hex": "#a2b1d2",
       "tags": [
        "azul"
       ],
@@ -4707,7 +4709,7 @@
      },
      {
       "id": "2",
-      "hex": "#84b4fd",
+      "hex": "#4c92f5",
       "tags": [
        "azul"
       ],
@@ -4717,7 +4719,7 @@
      },
      {
       "id": "3",
-      "hex": "#cda1f8",
+      "hex": "#c7a0ee",
       "tags": [
        "morado"
       ],
@@ -4727,7 +4729,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#f16775",
+      "hex": "#ed3646",
       "tags": [
        "rojo"
       ],
@@ -4737,7 +4739,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#fc7dc0",
+      "hex": "#f74da4",
       "tags": [
        "rosa"
       ],
@@ -4747,7 +4749,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#fee05d",
+      "hex": "#fbd62b",
       "tags": [
        "amarillo"
       ],
@@ -4757,7 +4759,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#76f18d",
+      "hex": "#49f065",
       "tags": [
        "verde"
       ],
@@ -4767,7 +4769,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#fea465",
+      "hex": "#f98832",
       "tags": [
        "naranja"
       ],
@@ -4777,7 +4779,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#79fbfa",
+      "hex": "#4ffaf6",
       "tags": [
        "azul",
        "verde"
@@ -4788,10 +4790,10 @@
      }
     ],
     "bbox": [
-     941,
-     542,
-     142,
-     75
+     940,
+     541,
+     143,
+     77
     ]
    }
   ],
@@ -4801,7 +4803,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#dadded",
+      "hex": "#c6c9de",
       "tags": [
        "blanco"
       ],
@@ -4811,7 +4813,7 @@
      },
      {
       "id": "2",
-      "hex": "#95cced",
+      "hex": "#82b9df",
       "tags": [
        "azul"
       ],
@@ -4821,7 +4823,7 @@
      },
      {
       "id": "3",
-      "hex": "#af98e9",
+      "hex": "#9880d5",
       "tags": [
        "morado"
       ],
@@ -4831,7 +4833,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#e25b66",
+      "hex": "#da5461",
       "tags": [
        "rojo"
       ],
@@ -4841,7 +4843,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#f788c0",
+      "hex": "#ef81b8",
       "tags": [
        "rosa"
       ],
@@ -4851,7 +4853,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#ffde4e",
+      "hex": "#fddc4b",
       "tags": [
        "amarillo"
       ],
@@ -4861,7 +4863,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#72e385",
+      "hex": "#69d97c",
       "tags": [
        "verde"
       ],
@@ -4871,7 +4873,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#fc9e59",
+      "hex": "#f79953",
       "tags": [
        "naranja"
       ],
@@ -4881,7 +4883,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#78efeb",
+      "hex": "#6ee3de",
       "tags": [
        "azul",
        "verde"
@@ -4893,8 +4895,8 @@
     ],
     "bbox": [
      1009,
-     1664,
-     309,
+     1665,
+     307,
      77
     ]
    },
@@ -4903,7 +4905,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#99d1f1",
+      "hex": "#83b9dd",
       "tags": [
        "azul"
       ],
@@ -4913,7 +4915,7 @@
      },
      {
       "id": "2",
-      "hex": "#0540be",
+      "hex": "#0033a1",
       "tags": [
        "azul"
       ],
@@ -4923,7 +4925,7 @@
      },
      {
       "id": "3",
-      "hex": "#9139d3",
+      "hex": "#7a25ba",
       "tags": [
        "morado"
       ],
@@ -4933,7 +4935,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#b60311",
+      "hex": "#9a000b",
       "tags": [
        "rojo"
       ],
@@ -4943,7 +4945,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#c80566",
+      "hex": "#a90053",
       "tags": [
        "rosa"
       ],
@@ -4953,7 +4955,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#e8ba03",
+      "hex": "#c29b00",
       "tags": [
        "amarillo"
       ],
@@ -4963,7 +4965,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#05b521",
+      "hex": "#009615",
       "tags": [
        "verde"
       ],
@@ -4973,7 +4975,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#d15803",
+      "hex": "#ad4500",
       "tags": [
        "naranja"
       ],
@@ -4983,7 +4985,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#05beb8",
+      "hex": "#009d97",
       "tags": [
        "azul",
        "verde"
@@ -4994,10 +4996,10 @@
      }
     ],
     "bbox": [
-     1005,
-     1563,
-     314,
-     178
+     1007,
+     1565,
+     308,
+     177
     ]
    },
    {
@@ -5005,9 +5007,9 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#cdd1dd",
+      "hex": "#c6cadb",
       "tags": [
-       "blanco"
+       "azul"
       ],
       "files": {
        "main": "shoes/shoes-3_1.webp"
@@ -5015,7 +5017,7 @@
      },
      {
       "id": "2",
-      "hex": "#869ae0",
+      "hex": "#6279cc",
       "tags": [
        "azul"
       ],
@@ -5025,7 +5027,7 @@
      },
      {
       "id": "3",
-      "hex": "#b287e9",
+      "hex": "#9f71db",
       "tags": [
        "morado"
       ],
@@ -5035,7 +5037,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#de5863",
+      "hex": "#d64f5c",
       "tags": [
        "rojo"
       ],
@@ -5045,7 +5047,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#f27eb8",
+      "hex": "#ea73af",
       "tags": [
        "rosa"
       ],
@@ -5055,7 +5057,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#feda4d",
+      "hex": "#fcdb48",
       "tags": [
        "amarillo"
       ],
@@ -5065,7 +5067,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#6cde7f",
+      "hex": "#62d676",
       "tags": [
        "verde"
       ],
@@ -5075,7 +5077,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#f79a56",
+      "hex": "#f3954f",
       "tags": [
        "naranja"
       ],
@@ -5085,7 +5087,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#72e9e5",
+      "hex": "#67e1dc",
       "tags": [
        "azul",
        "verde"
@@ -5096,10 +5098,10 @@
      }
     ],
     "bbox": [
-     1008,
-     1573,
-     310,
-     168
+     1009,
+     1576,
+     307,
+     165
     ]
    }
   ],
@@ -5109,7 +5111,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#4fccf3",
+      "hex": "#46c1e7",
       "tags": [
        "azul"
       ],
@@ -5119,7 +5121,7 @@
      },
      {
       "id": "2",
-      "hex": "#d5b7fa",
+      "hex": "#ccadf3",
       "tags": [
        "morado"
       ],
@@ -5129,7 +5131,7 @@
      },
      {
       "id": "3",
-      "hex": "#9bdcf7",
+      "hex": "#96d7f3",
       "tags": [
        "azul"
       ],
@@ -5139,7 +5141,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#e73c4a",
+      "hex": "#dd3442",
       "tags": [
        "rojo"
       ],
@@ -5149,7 +5151,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#f851a4",
+      "hex": "#ee489b",
       "tags": [
        "rosa"
       ],
@@ -5159,7 +5161,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#fdd530",
+      "hex": "#f9d12a",
       "tags": [
        "amarillo"
       ],
@@ -5169,7 +5171,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#4be765",
+      "hex": "#43dc5d",
       "tags": [
        "verde"
       ],
@@ -5179,7 +5181,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#fa8938",
+      "hex": "#f28230",
       "tags": [
        "naranja"
       ],
@@ -5189,7 +5191,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#4ff2ed",
+      "hex": "#48eae4",
       "tags": [
        "azul",
        "verde"
@@ -5201,9 +5203,9 @@
     ],
     "bbox": [
      904,
-     627,
-     254,
-     383
+     629,
+     253,
+     380
     ]
    }
   ],
@@ -5213,7 +5215,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#9fb3eb",
+      "hex": "#677fd4",
       "tags": [
        "azul"
       ],
@@ -5223,7 +5225,7 @@
      },
      {
       "id": "2",
-      "hex": "#cddaef",
+      "hex": "#b1c5e3",
       "tags": [
        "azul"
       ],
@@ -5233,7 +5235,7 @@
      },
      {
       "id": "3",
-      "hex": "#bbb5e5",
+      "hex": "#968cda",
       "tags": [
        "azul"
       ],
@@ -5243,7 +5245,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#e15863",
+      "hex": "#ca4f59",
       "tags": [
        "rojo"
       ],
@@ -5253,7 +5255,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#f67fba",
+      "hex": "#e06da7",
       "tags": [
        "rosa"
       ],
@@ -5263,7 +5265,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#ffda4c",
+      "hex": "#fedb4c",
       "tags": [
        "amarillo"
       ],
@@ -5273,7 +5275,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#6de180",
+      "hex": "#61cc74",
       "tags": [
        "verde"
       ],
@@ -5283,7 +5285,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#f99956",
+      "hex": "#ea904f",
       "tags": [
        "naranja"
       ],
@@ -5293,7 +5295,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#72ede9",
+      "hex": "#69ddd9",
       "tags": [
        "azul",
        "verde"
@@ -5304,10 +5306,10 @@
      }
     ],
     "bbox": [
-     801,
+     802,
      286,
-     461,
-     511
+     460,
+     512
     ]
    },
    {
@@ -5315,7 +5317,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#d1b1f9",
+      "hex": "#caa6f5",
       "tags": [
        "morado"
       ],
@@ -5325,7 +5327,7 @@
      },
      {
       "id": "2",
-      "hex": "#b1cbf9",
+      "hex": "#abc7f8",
       "tags": [
        "azul"
       ],
@@ -5335,7 +5337,7 @@
      },
      {
       "id": "3",
-      "hex": "#e0e5f9",
+      "hex": "#dae0f7",
       "tags": [
        "azul"
       ],
@@ -5345,7 +5347,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#ec5d69",
+      "hex": "#ee5e6b",
       "tags": [
        "rojo"
       ],
@@ -5355,7 +5357,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#fe8bc5",
+      "hex": "#fe8ac5",
       "tags": [
        "rosa"
       ],
@@ -5365,7 +5367,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#ffda4c",
+      "hex": "#fedb4b",
       "tags": [
        "amarillo"
       ],
@@ -5375,7 +5377,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#75ec89",
+      "hex": "#76ed8a",
       "tags": [
        "verde"
       ],
@@ -5385,7 +5387,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#ff9d58",
+      "hex": "#fe9e58",
       "tags": [
        "naranja"
       ],
@@ -5395,7 +5397,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#7cf9f5",
+      "hex": "#7cfbf7",
       "tags": [
        "azul",
        "verde"
@@ -5408,7 +5410,7 @@
     "bbox": [
      742,
      301,
-     539,
+     538,
      1017
     ]
    },
@@ -5417,7 +5419,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#f5f7ff",
+      "hex": "#f5f7fe",
       "tags": [
        "azul"
       ],
@@ -5427,7 +5429,7 @@
      },
      {
       "id": "2",
-      "hex": "#d1e9ff",
+      "hex": "#d0e9fe",
       "tags": [
        "azul"
       ],
@@ -5437,7 +5439,7 @@
      },
      {
       "id": "3",
-      "hex": "#976bcd",
+      "hex": "#966ace",
       "tags": [
        "morado"
       ],
@@ -5457,7 +5459,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#d770a4",
+      "hex": "#d76fa4",
       "tags": [
        "rosa"
       ],
@@ -5467,7 +5469,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#ffda4c",
+      "hex": "#fedb4c",
       "tags": [
        "amarillo"
       ],
@@ -5477,7 +5479,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#61c371",
+      "hex": "#60c472",
       "tags": [
        "verde"
       ],
@@ -5511,7 +5513,7 @@
      730,
      299,
      582,
-     756
+     755
     ]
    },
    {
@@ -5519,7 +5521,7 @@
     "variants": [
      {
       "id": "1",
-      "hex": "#f7f8ff",
+      "hex": "#f7f8fe",
       "tags": [
        "azul"
       ],
@@ -5529,7 +5531,7 @@
      },
      {
       "id": "2",
-      "hex": "#93b2f8",
+      "hex": "#7b9de7",
       "tags": [
        "azul"
       ],
@@ -5539,7 +5541,7 @@
      },
      {
       "id": "3",
-      "hex": "#be92f8",
+      "hex": "#a97be8",
       "tags": [
        "morado"
       ],
@@ -5549,7 +5551,7 @@
      },
      {
       "id": "c-rojo",
-      "hex": "#eb5d69",
+      "hex": "#e15863",
       "tags": [
        "rojo"
       ],
@@ -5559,7 +5561,7 @@
      },
      {
       "id": "c-rosa",
-      "hex": "#fe8ac5",
+      "hex": "#f782bc",
       "tags": [
        "rosa"
       ],
@@ -5569,7 +5571,7 @@
      },
      {
       "id": "c-amarillo",
-      "hex": "#ffda4c",
+      "hex": "#fedb4c",
       "tags": [
        "amarillo"
       ],
@@ -5579,7 +5581,7 @@
      },
      {
       "id": "c-verde",
-      "hex": "#75eb89",
+      "hex": "#6cdf7f",
       "tags": [
        "verde"
       ],
@@ -5589,7 +5591,7 @@
      },
      {
       "id": "c-naranja",
-      "hex": "#fe9d57",
+      "hex": "#fb9d57",
       "tags": [
        "naranja"
       ],
@@ -5599,7 +5601,7 @@
      },
      {
       "id": "c-turquesa",
-      "hex": "#7bf8f4",
+      "hex": "#72eae6",
       "tags": [
        "azul",
        "verde"
@@ -5611,9 +5613,9 @@
     ],
     "bbox": [
      779,
-     270,
-     484,
-     639
+     269,
+     485,
+     640
     ]
    }
   ]
