@@ -3,6 +3,7 @@ import { voice, sfx } from '@/audio';
 import { BigButton } from './BigButton';
 import { IconPlay, IconRotate } from './icons';
 import { TopBar } from './TopBar';
+import { ScreenBackdrop } from './ScreenBackdrop';
 
 const DECO = ['★', '♥', '✦', '✿', '★', '♥', '✦', '✿', '★', '♥', '✦', '✿'];
 const DECO_COLORS = ['#ff2d95', '#9b4dff', '#22d3c5', '#ffd23f', '#ff6f61', '#3a8bff', '#3ddc84'];
@@ -34,6 +35,7 @@ export function AppShell({ children, overlays }: { children: ReactNode; overlays
   const [started, setStarted] = useState(false);
   return (
     <div className="app">
+      <ScreenBackdrop />
       <Decorations />
       <TopBar />
       <main className="screen">{children}</main>
