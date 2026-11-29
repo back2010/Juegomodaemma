@@ -35,7 +35,7 @@ interface DollActions {
 }
 export type DollStore = DollState & DollActions;
 
-const firstDoll = () => catalog.dolls[0]?.id ?? 'sofi';
+const firstDoll = () => catalog.playableDolls[0]?.id ?? catalog.dolls[0]?.id ?? 'sofi';
 
 export const useDolls = create<DollStore>()(
   persist(
@@ -84,12 +84,28 @@ export const useDolls = create<DollStore>()(
     },
     {
       name: 'emma.dolls',
-      version: 1,
+      // v2: muñecas ilustradas (D16). Si la muñeca guardada ya no se muestra, se elige la primera princesa.
+      version: 2,
+      migrate: (persisted) => {
+        const st = (persisted ?? {}) as Partial<DollState>;
+        const playable = catalog.playableDolls.map((d) => d.id);
+        if (!st.selectedDollId || !playable.includes(st.selectedDollId)) {
+          return { ...st, selectedDollId: firstDoll(), editorTab: 'clothes', subTab: '' } as DollState;
+        }
+        return st as DollState;
+      },
       partialize: (s) => ({ selectedDollId: s.selectedDollId, looks: s.looks, editorTab: s.editorTab, subTab: s.subTab }),
     },
   ),
 );
 
 /** Look actual de la muñeca seleccionada (selector reactivo). */
-export const selectCurrentLook = (s: DollStore): DollLook => s.looks[s.selectedDollId] ?? defaultLookFor(s.selectedDollId);
+/** Look por defecto estable por muñeca (un selector debe devolver la misma referencia, si no React entra en bucle). */
+const stableDefaults = new Map<string, DollLook>();
+const stableDefault = (id: string) => {
+  let l = stableDefaults.get(id);
+  if (!l) { l = defaultLookFor(id); stableDefaults.set(id, l); }
+  return l;
+};
+export const selectCurrentLook = (s: DollStore): DollLook => s.looks[s.selectedDollId] ?? stableDefault(s.selectedDollId);
 export const useCurrentLook = () => useDolls(selectCurrentLook);

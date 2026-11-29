@@ -7,7 +7,7 @@ import { ItemGrid } from '@/components/DollEditor/ItemGrid';
 import { ColorSwatches } from '@/components/DollEditor/ColorSwatches';
 import { SubTabs } from '@/components/DollEditor/SubTabs';
 import { HairPreview } from '@/components/DollEditor/Preview';
-import { hairPaintCss } from '@/components/DollEditor/paint';
+import { hairPaintCss, swatchPaint } from '@/components/DollEditor/paint';
 
 export type HairGroup = 'largos' | 'rizos' | 'cortos' | 'recogidos' | 'fiesta';
 export const HAIR_GROUPS: HairGroup[] = ['largos', 'rizos', 'cortos', 'recogidos', 'fiesta'];
@@ -61,7 +61,8 @@ export function HairStudio() {
   const look = useCurrentLook();
   const subTab = useDolls((s) => s.subTab);
   const { setHairStyle, setHairColor, setSubTab } = useDolls.getState();
-  const styles = catalog.hairStyles;
+  const styles = catalog.hairFor(look.dollId);
+  if (styles.some((h) => h.colors?.length)) return <IllustratedHair />;
   const groups = HAIR_GROUPS.filter((g) => styles.some((h) => hairGroupOf(h) === g));
   const current = catalog.hair(look.hair.styleId);
   const group = (groups.includes(subTab as HairGroup) ? subTab : current ? hairGroupOf(current) : groups[0]) as HairGroup;
@@ -84,6 +85,36 @@ export function HairStudio() {
       <div data-testid="hair-colors" style={{ flex: 'none', display: 'flex', flexDirection: 'column', gap: 4 }}>
         <ColorSwatches testId="hair-colors-solid" swatches={swatches(HAIR_SOLIDS)} />
         <ColorSwatches testId="hair-colors-mix" swatches={swatches(HAIR_MIXES)} />
+      </div>
+    </div>
+  );
+}
+
+/** Peinados ilustrados: cada peinado trae sus propios colores (la variante se elige por hex). */
+function IllustratedHair() {
+  const look = useCurrentLook();
+  const { setHairStyle, setHairColor } = useDolls.getState();
+  const styles = catalog.hairFor(look.dollId);
+  const current = catalog.hair(look.hair.styleId);
+  const curHex = look.hair.color.mode === 'solid' ? look.hair.color.a.toLowerCase() : '';
+  const colorIdx = Math.max(0, current?.colors?.findIndex((c) => c.hex.toLowerCase() === curHex) ?? 0);
+  const colorFor = (h: HairStyle): HairColor => {
+    const cs = h.colors ?? [];
+    const keep = cs.find((c) => c.hex.toLowerCase() === curHex) ?? cs[Math.min(colorIdx, cs.length - 1)] ?? cs[0];
+    return { mode: 'solid', a: keep?.hex ?? '#000000' };
+  };
+  return (
+    <div className="studio-body">
+      <ItemGrid testId="item-grid" tiles={styles.map((h) => ({
+        key: h.id, label: h.spokenName, selected: look.hair.styleId === h.id,
+        preview: <HairPreview styleId={h.id} color={colorFor(h)} dollId={look.dollId} />,
+        onPick: () => { setHairStyle(h.id); setHairColor(colorFor(h)); },
+      }))} />
+      <div data-testid="hair-colors" style={{ flex: 'none' }}>
+        <ColorSwatches testId="hair-colors-solid" swatches={(current?.colors ?? []).map((c, i) => ({
+          key: `${i}`, label: c.tag, paint: swatchPaint(c.hex), selected: c.hex.toLowerCase() === curHex,
+          onPick: () => setHairColor({ mode: 'solid', a: c.hex }),
+        }))} />
       </div>
     </div>
   );

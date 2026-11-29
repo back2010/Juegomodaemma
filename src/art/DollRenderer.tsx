@@ -107,8 +107,14 @@ function DollRendererImpl({ look, crop, only, nested, className, idPrefix, title
     const k = style.kind;
     const pal = makePalette(layer.color);
     const ip = (n: string) => idp(`m${k}-${n}`);
+    // Maquillaje ilustrado (con variantes propias): siempre opaco; el color lo da la variante.
+    const opacity = style.variants || k === 'gloss' || k === 'sparkle' ? 1 : layer.intensity;
+    if (style.Under) {
+      const U = style.Under;
+      add('face', `mku-${kind}`, <U doll={doll} palette={pal} idp={(n) => idp(`mu${k}-${n}`)} />, LAYER_Z.face + 0.5);
+    }
     add('makeup', `mk-${kind}`, (
-      <g opacity={k === 'gloss' || k === 'sparkle' ? 1 : layer.intensity} data-makeup={k}>
+      <g opacity={opacity} data-makeup={k}>
         <Placed placement={style.placement ?? MAKEUP_PLACEMENT[k]} doll={doll}>
           <style.Part doll={doll} palette={pal} intensity={layer.intensity} idp={ip} />
         </Placed>
@@ -147,7 +153,7 @@ function DollRendererImpl({ look, crop, only, nested, className, idPrefix, title
   });
 
   nodes.sort((a, b) => a.z - b.z); // Array.prototype.sort es estable
-  const vb = crop ?? [0, 0, VIEWBOX.w, VIEWBOX.h];
+  const vb = crop ?? doll.viewBox ?? [0, 0, VIEWBOX.w, VIEWBOX.h];
   const content = (
     <>
       {hp.def && <defs>{hp.def}</defs>}

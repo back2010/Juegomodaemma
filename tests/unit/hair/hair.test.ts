@@ -1,6 +1,8 @@
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { catalog } from '@/catalog/registry';
+import { catalog, familyOf } from '@/catalog/registry';
+import { useDolls } from '@/store/dollStore';
+import { render } from '@testing-library/react';
 import { DollRenderer } from '@/art/DollRenderer';
 import { defaultLookFor } from '@/store/dollStore';
 import type { DollLook, HairColor, HairKind } from '@/types';
@@ -15,7 +17,8 @@ const MODES: HairColor[] = [
 ];
 
 describe('peinados', () => {
-  const styles = catalog.hairStyles;
+  // Paquete SVG (P3); los peinados ilustrados tienen su propia prueba.
+  const styles = catalog.hairStyles.filter((h) => familyOf(h) === 'svg');
 
   it('hay al menos 12 estilos con ids únicos y ondas largas primero', () => {
     expect(styles.length).toBeGreaterThanOrEqual(12);
@@ -68,7 +71,11 @@ describe('colores de cabello', () => {
   });
 
   it('el estudio muestra cuadrícula, grupos y colores', () => {
-    const html = renderToStaticMarkup(createElement(HairStudio));
+    // Render de cliente: el render de servidor de zustand usa el estado inicial (princesa).
+    useDolls.setState({ selectedDollId: 'sofi' });
+    const { container, unmount } = render(createElement(HairStudio));
+    const html = container.innerHTML;
+    unmount();
     expect(html).toContain('data-testid="item-grid"');
     expect(html).toContain('data-testid="hair-colors"');
     expect(html).toContain('data-testid="swatch-arcoiris"');

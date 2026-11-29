@@ -248,7 +248,7 @@ export function Flower({ color, size }: { color: Tint; size?: number | string })
   );
 }
 
-const GARMENT_PATHS: Record<WearSlot, string> = {
+const GARMENT_PATHS: Partial<Record<WearSlot, string>> & Record<'dress' | 'top' | 'bottom' | 'outer' | 'shoes', string> = {
   dress: 'M38 10h24l-2 14 8 10-6 6 22 50H14l22-50-6-6 8-10z',
   top: 'M34 16l-22 12 8 18 10-4v44h40V42l10 4 8-18-22-12q-16 12-32 0z',
   bottom: 'M28 18h44l16 66q-38 10-76 0z',
