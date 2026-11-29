@@ -6,3 +6,4 @@ playwright-report
 .DS_Store
 *.tsbuildinfo
 dist-e2e
+.claude/settings.local.json

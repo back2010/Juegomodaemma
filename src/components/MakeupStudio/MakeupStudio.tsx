@@ -9,6 +9,7 @@ import { SubTabs } from '@/components/DollEditor/SubTabs';
 import { MakeupPreview } from '@/components/DollEditor/Preview';
 import { swatchPaint } from '@/components/DollEditor/paint';
 import { IconBig, IconMedium, IconSmall } from '@/components/Shell/icons';
+import { MAKEUP_ICONS } from '@/components/Shell/categoryIcons';
 
 export const MAKEUP_UI_ORDER: MakeupKind[] = ['lips', 'eyeshadow', 'blush', 'lashes', 'liner', 'brows', 'gloss', 'freckles', 'sparkle'];
 const NO_INTENSITY: MakeupKind[] = ['gloss', 'sparkle'];
@@ -42,10 +43,7 @@ export function MakeupStudio() {
   return (
     <div className="studio-body">
       <SubTabs value={kind} onChange={setSubTab} tabs={kinds.map((k) => ({
-        key: k, label: k, icon: (() => {
-          const st = catalog.makeupOfKind(k, look.dollId)[0];
-          return <MakeupPreview kind={k} styleId={st.id} color={st.variants?.[0]?.hex ?? MAKEUP_COLORS[k][0].hex} dollId={look.dollId} />;
-        })(),
+        key: k, label: k, icon: MAKEUP_ICONS[k](),
       }))} />
       <ItemGrid testId="item-grid" onNone={required ? undefined : () => setMakeup(kind, null)} noneSelected={!cur}
         tiles={styles.map((st) => ({
