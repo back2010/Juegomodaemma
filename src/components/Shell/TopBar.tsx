@@ -2,6 +2,7 @@ import { useGame } from '@/store/gameStore';
 import { voice } from '@/audio';
 import { BigButton } from './BigButton';
 import { IconHome, IconLock, IconSpeaker } from './icons';
+import { BackdropButton } from './ScreenBackdrop';
 
 export function TopBar() {
   const screen = useGame((s) => s.screen.name);
@@ -15,6 +16,7 @@ export function TopBar() {
       {screen !== 'home' && !busy && <BigButton icon={<IconHome />} label="Inicio" testId="nav-home" onPress={() => go('home')} />}
       <div className="spacer" />
       {!busy && <BigButton icon={<IconSpeaker />} label="Repetir instrucción" testId="repeat-voice" tone="yellow" onPress={() => voice.repeatLast()} />}
+      {!busy && screen !== 'photo' && <BackdropButton />}
       <div className="spacer" />
       <button type="button" className="lock-btn" aria-label="Zona de adultos" data-testid="parent-lock"
         onClick={() => setOverlay('parent')}>

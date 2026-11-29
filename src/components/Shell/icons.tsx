@@ -71,3 +71,7 @@ export const IconRotate = (p: P) => (
 export const IconSmall = (p: P) => (<S {...p}><circle cx="50" cy="50" r="12" fill="#ff8ac6" {...st} /></S>);
 export const IconMedium = (p: P) => (<S {...p}><circle cx="50" cy="50" r="22" fill="#ff8ac6" {...st} /></S>);
 export const IconBig = (p: P) => (<S {...p}><circle cx="50" cy="50" r="34" fill="#ff8ac6" {...st} /></S>);
+export const IconBackdrop = (p: P) => (
+  <S {...p}><rect x="10" y="20" width="80" height="60" rx="10" fill="#fff" {...st} /><path d="M14 72L36 46L52 60L64 50L86 70" fill="#9b4dff" {...st} />
+    <path d="M18 36q10-12 24 0" fill="none" {...st} stroke="#ff2d95" strokeWidth={6} /><circle cx="70" cy="34" r="8" fill="#ffd23f" {...st} /></S>
+);

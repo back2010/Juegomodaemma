@@ -80,7 +80,7 @@ export function PhotoStudio() {
           {BACKGROUNDS.map((b) => (
             <button key={b.id} type="button" className={`photo-thumb ${photo.scene.backgroundId === b.id ? 'selected' : ''}`}
               aria-label={b.id} data-testid={`pick-${b.id}`} onClick={() => { sfx.play('pop'); setScene({ backgroundId: b.id }); }}>
-              <Thumb><Background id={b.id} /></Thumb>
+              <Thumb><Background id={b.id} thumb /></Thumb>
             </button>
           ))}
         </div>

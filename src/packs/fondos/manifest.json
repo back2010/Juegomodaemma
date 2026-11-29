@@ -1,0 +1,26 @@
+{
+ "id": "fondos",
+ "backgrounds": [
+  {
+   "id": "bgp-palace-entrance",
+   "file": "palace-entrance.webp",
+   "thumb": "thumbs/palace-entrance.webp",
+   "w": 1800,
+   "h": 1800
+  },
+  {
+   "id": "bgp-magic-forest",
+   "file": "magic-forest.webp",
+   "thumb": "thumbs/magic-forest.webp",
+   "w": 1800,
+   "h": 1800
+  },
+  {
+   "id": "bgp-throne",
+   "file": "throne.webp",
+   "thumb": "thumbs/throne.webp",
+   "w": 1800,
+   "h": 1800
+  }
+ ]
+}

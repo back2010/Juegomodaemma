@@ -1,23 +1,59 @@
-/** Fondo ilustrado por pantalla (no en la foto, que tiene su propio fondo elegible). */
-import type { Screen } from '@/types';
+/**
+ * Fondo ilustrado de las pantallas del juego (D18), elegido por la niña con el botón de la barra superior.
+ * No se usa en la foto (tiene su propio selector de fondos).
+ */
+import { useState } from 'react';
+import { createPortal } from 'react-dom';
 import { useGame } from '@/store/gameStore';
-import { Background, SCENE_W, SCENE_H } from '@/assets/scenes';
+import { PACK_BACKGROUNDS } from '@/packs/fondos';
+import { voice, definePhrases, sfx } from '@/audio';
+import { BigButton } from './BigButton';
+import { IconBackdrop, IconCheck, IconNone } from './icons';
 
-const SCREEN_BG: Partial<Record<Screen['name'], { id: string; veil: number }>> = {
-  home: { id: 'bg-castle', veil: 0.15 },
-  salon: { id: 'bg-bedroom', veil: 0.2 },
-  gallery: { id: 'bg-stars', veil: 0.1 },
-  learning: { id: 'bg-garden', veil: 0.35 },
-};
+definePhrases({
+  'backdrop.pick': ['Elige tu fondo favorito', '¿Dónde quieres jugar hoy?'],
+});
 
 export function ScreenBackdrop() {
   const screen = useGame((s) => s.screen.name);
-  const bg = SCREEN_BG[screen];
-  if (!bg) return null;
+  const id = useGame((s) => s.screenBg);
+  const bg = PACK_BACKGROUNDS.find((b) => b.id === id);
+  if (!bg || screen === 'photo') return null;
   return (
-    <div className="screen-bg" aria-hidden="true" data-testid={`screen-bg-${bg.id}`}>
-      <svg viewBox={`0 0 ${SCENE_W} ${SCENE_H}`} preserveAspectRatio="xMidYMid slice"><Background id={bg.id} /></svg>
-      <div className="screen-bg-veil" style={{ opacity: bg.veil }} />
+    <div className="screen-bg" aria-hidden="true" data-testid={`screen-bg-${bg.id}`}
+      style={{ backgroundImage: `url("${bg.url}")` }}>
+      <div className="screen-bg-veil" />
     </div>
+  );
+}
+
+/** Botón + selector de fondos (cuadrícula de miniaturas grandes). */
+export function BackdropButton() {
+  const [open, setOpen] = useState(false);
+  const current = useGame((s) => s.screenBg);
+  const setScreenBg = useGame((s) => s.setScreenBg);
+  if (!PACK_BACKGROUNDS.length) return null;
+  const pick = (id: string | null) => { sfx.play('sparkle'); setScreenBg(id); setOpen(false); };
+  return (
+    <>
+      <BigButton icon={<IconBackdrop />} label="Cambiar fondo" testId="backdrop-open" tone="purple"
+        onPress={() => { setOpen(true); void voice.say('backdrop.pick'); }} />
+      {open && createPortal(
+        <div className="backdrop-picker pop-in" data-testid="backdrop-picker" role="dialog" aria-label="Fondos">
+          <div className="backdrop-grid">
+            {PACK_BACKGROUNDS.map((b) => (
+              <button key={b.id} type="button" className={`backdrop-tile ${current === b.id ? 'selected' : ''}`}
+                aria-label="fondo" data-testid={`backdrop-${b.id}`} onClick={() => pick(b.id)}>
+                <img src={b.thumbUrl} alt="" draggable={false} />
+              </button>
+            ))}
+            <button type="button" className={`backdrop-tile none ${current === null ? 'selected' : ''}`}
+              aria-label="sin fondo" data-testid="backdrop-none" onClick={() => pick(null)}><IconNone /></button>
+          </div>
+          <BigButton size="lg" tone="green" icon={<IconCheck />} label="Listo" testId="backdrop-close" onPress={() => setOpen(false)} />
+        </div>,
+        document.body,
+      )}
+    </>
   );
 }
