@@ -4,7 +4,9 @@
   /* Translúcido: deja ver la recámara de la princesa detrás. */
   background: radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.78) 0, rgba(255, 240, 250, 0.45) 55%, rgba(246, 210, 255, 0.25) 100%);
   backdrop-filter: blur(2px); -webkit-backdrop-filter: blur(2px);
-  border: 6px solid #fff; box-shadow: var(--shadow);
+  border: 4px solid transparent; box-shadow: var(--shadow);
+  background-clip: padding-box;
+  outline: 3px solid rgba(255, 255, 255, 0.8); outline-offset: -1px;
 }
 .stage::before {
   content: ''; position: absolute; left: 10%; right: 10%; bottom: 4%; height: 8%; border-radius: 50%;
@@ -15,20 +17,24 @@
 
 .panel {
   min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: 14px;
-  background: var(--panel); border: 5px solid var(--panel-border); border-radius: var(--radius); box-shadow: var(--shadow);
+  /* Panel de vidrio con borde tornasol */
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.78), rgba(246, 238, 255, 0.7)) padding-box, var(--holo) border-box;
+  border: 4px solid transparent; border-radius: var(--radius); box-shadow: var(--shadow);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
 }
 .main-tabs { display: flex; justify-content: space-between; gap: 10px; }
 .main-tabs .btn { width: 84px; height: 84px; }
+.stage-actions .btn:not(.lg) { width: 72px; height: 72px; }
 .studio { flex: 1; min-height: 0; animation: pop-in 0.25s var(--ease-bounce); }
 .studio-body { height: 100%; display: flex; flex-direction: column; gap: 12px; min-height: 0; }
 
 .subtabs { display: flex; gap: 10px; overflow-x: auto; padding: 4px; flex: none; }
 .subtab {
-  flex: none; width: 84px; height: 84px; border-radius: 22px; background: #fff; border: 4px solid #f3dcf0;
+  flex: none; width: 84px; height: 84px; border-radius: 22px; background: #fff; border: 4px solid #eadcff;
   box-shadow: var(--shadow-sm); padding: 4px; transition: transform 0.15s var(--ease-bounce);
 }
 .subtab svg { width: 100%; height: 100%; }
-.subtab.selected { border-color: var(--fucsia); transform: scale(1.06); }
+.subtab.selected { border-color: transparent; background: linear-gradient(#fff, #fff) padding-box, linear-gradient(135deg, #ff6fbf, #a983ff, #4fd0ec) border-box; transform: scale(1.06); box-shadow: 0 0 14px rgba(255, 111, 191, 0.45); }
 
 .item-grid {
   flex: 1; min-height: 0; overflow-y: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
@@ -36,16 +42,16 @@
 }
 .tile {
   aspect-ratio: 1; border-radius: var(--radius-sm); background: linear-gradient(180deg, #fff, #fff3fa);
-  border: 4px solid #f3dcf0; box-shadow: var(--shadow-sm); padding: 8px; display: grid; place-items: center;
+  border: 4px solid #eadcff; box-shadow: var(--shadow-sm); padding: 8px; display: grid; place-items: center;
   transition: transform 0.15s var(--ease-bounce);
 }
 .tile svg { width: 100%; height: 100%; }
 .tile:active { transform: scale(0.93); }
-.tile.selected { border-color: var(--fucsia); box-shadow: 0 0 0 4px #ff2d9555, var(--shadow-sm); }
+.tile.selected { border-color: transparent; background: linear-gradient(#fff, #fff8fd) padding-box, linear-gradient(135deg, #ff6fbf, #a983ff, #4fd0ec) border-box; box-shadow: 0 0 16px rgba(255, 111, 191, 0.45); }
 
 .swatches { display: flex; gap: 12px; overflow-x: auto; padding: 6px; flex: none; }
 .swatch { flex: none; width: 72px; height: 72px; border-radius: 50%; border: 4px solid #fff; box-shadow: var(--shadow-sm); transition: transform 0.15s var(--ease-bounce); }
-.swatch.selected { transform: scale(1.12); outline: 5px solid var(--fucsia); outline-offset: 2px; }
+.swatch.selected { transform: scale(1.12); box-shadow: 0 0 0 3px #fff, 0 0 0 7px #ff8fd0, 0 0 14px rgba(255, 111, 191, 0.5); }
 .intensity { display: flex; gap: 14px; justify-content: center; flex: none; }
 
 /* Círculo con miniatura de la variante (arte ilustrado) */
