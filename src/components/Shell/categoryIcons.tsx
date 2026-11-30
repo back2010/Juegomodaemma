@@ -81,5 +81,7 @@ export const SLOT_ICONS: Record<WearSlot, () => ReactNode> = {
   hairAcc: () => <S><path d="M50 50L12 28q-8 22 0 44zM50 50l38-22q8 22 0 44z" fill="#ff5fb0" {...st} />{gem(50, 50, 10, '#ffd23f')}</S>,
   bag: () => <S><path d="M34 34q0-20 16-20t16 20" fill="none" {...st} strokeWidth={6} /><rect x="16" y="34" width="68" height="54" rx="12" fill="#ff8ac6" {...st} />{gem(50, 58, 7, '#ffd23f')}</S>,
   handL: () => <S><path d="M20 88L66 34" {...st} stroke="#9b4dff" strokeWidth={8} /><path d="M72 8l6 14 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z" fill="#ffd23f" {...st} strokeWidth={3} /></S>,
+  legwear: () => <S><path d="M30 8h16v60q0 8 4 14l-4 10H22q-4-8 0-12 6-6 8-12zM54 8h16v58q0 8 6 14l-2 12H56q-6-8-4-14 2-6 2-12z" fill="#ff9ad5" {...st} /><path d="M30 24h16M54 24h16M30 40h16M54 40h16" {...st} stroke="#fff" strokeWidth={5} /></S>,
+  scarf: () => <S><path d="M14 30q36 26 72 0l-4 18q-32 20-64 0z" fill="#ff6f9c" {...st} /><path d="M58 44l10 46h-16l-6-40z" fill="#ff6f9c" {...st} /><path d="M54 70h12M56 80h12" {...st} stroke="#fff" /></S>,
   handR: () => <S><path d="M50 8L72 40L60 92H40L28 40Z" fill="#8fd3ff" {...st} /><path d="M50 8L50 92M28 40h44" {...st} opacity={0.4} /></S>,
 };

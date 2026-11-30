@@ -9,7 +9,7 @@ export type LayerId =
   | 'necklace' | 'hands' | 'bracelet' | 'ring' | 'head' | 'earrings' | 'face' | 'makeup'
   | 'hairFront' | 'hairAcc' | 'glasses' | 'hat' | 'bag' | 'stickers'
   // Capas extra para paquetes ilustrados (D16)
-  | 'gloves' | 'belt' | 'veil' | 'handL' | 'handR';
+  | 'gloves' | 'belt' | 'veil' | 'handL' | 'handR' | 'legwear' | 'scarf';
 
 export interface DollBase {
   id: string;
@@ -38,7 +38,7 @@ export interface DollBase {
 export type WearSlot =
   | 'shoes' | 'bottom' | 'top' | 'dress' | 'outer' | 'necklace' | 'earrings' | 'bracelet'
   | 'ring' | 'glasses' | 'hairAcc' | 'hat' | 'bag'
-  | 'gloves' | 'belt' | 'veil' | 'handL' | 'handR';
+  | 'gloves' | 'belt' | 'veil' | 'handL' | 'handR' | 'legwear' | 'scarf';
 
 export interface ColorVariant { id: string; colorTags: [ColorName, ...ColorName[]]; palette: Palette }
 

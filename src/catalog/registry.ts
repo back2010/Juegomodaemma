@@ -10,12 +10,13 @@ import stickers from '@/assets/stickers';
 import clothes from '@/assets/clothes';
 import accessories from '@/assets/accessories';
 import princesa from '@/packs/princesa';
+import estudiante from '@/packs/estudiante';
 
 /**
  * Familias de arte que se muestran a la niña (D16). El arte SVG original sigue en el catálogo
  * (pruebas y respaldo) pero ya no aparece en el juego.
  */
-export const ACTIVE_FAMILIES = ['princesa'];
+export const ACTIVE_FAMILIES = ['princesa', 'estudiante'];
 export const familyOf = (x: { family?: string }) => x.family ?? 'svg';
 
 function byId<T extends { id: string }>(list: T[]) {
@@ -25,10 +26,11 @@ function byId<T extends { id: string }>(list: T[]) {
 }
 
 // El arte SVG va primero (pruebas y respaldo); el juego usa `playableDolls` y filtra por familia.
-const items: CatalogItem[] = [...clothes, ...accessories, ...princesa.items];
-const allDolls: DollBase[] = [...dolls, ...princesa.dolls];
-const allHair: HairStyle[] = [...hair, ...princesa.hair];
-const allMakeup: MakeupStyle[] = [...makeup, ...princesa.makeup];
+const PACKS = [princesa, estudiante];
+const items: CatalogItem[] = [...clothes, ...accessories, ...PACKS.flatMap((p) => p.items)];
+const allDolls: DollBase[] = [...dolls, ...PACKS.flatMap((p) => p.dolls)];
+const allHair: HairStyle[] = [...hair, ...PACKS.flatMap((p) => p.hair)];
+const allMakeup: MakeupStyle[] = [...makeup, ...PACKS.flatMap((p) => p.makeup)];
 const maps = {
   dolls: byId(allDolls), hair: byId(allHair), makeup: byId(allMakeup), stickers: byId(stickers), items: byId(items),
 };

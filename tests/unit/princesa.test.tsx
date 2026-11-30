@@ -9,9 +9,12 @@ import { inlineImages } from '@/utils/ImageComposer';
 const fam = <T extends { family?: string }>(xs: T[]) => xs.filter((x) => familyOf(x) === 'princesa');
 
 describe('paquete princesa', () => {
-  it('6 princesas jugables con tonos de piel distintos', () => {
-    expect(catalog.playableDolls).toHaveLength(6);
-    expect(new Set(catalog.playableDolls.map((d) => d.skin.main)).size).toBe(6);
+  it('6 princesas y 6 estudiantes jugables, cada grupo con tonos de piel distintos', () => {
+    for (const f of ['princesa', 'estudiante']) {
+      const ds = catalog.playableDolls.filter((d) => familyOf(d) === f);
+      expect(ds, f).toHaveLength(6);
+      expect(new Set(ds.map((d) => d.skin.main)).size, f).toBe(6);
+    }
   });
 
   it('prendas con colores educativos variados (≥3 variantes y etiquetas válidas)', () => {
@@ -25,13 +28,13 @@ describe('paquete princesa', () => {
     for (const c of ['rojo', 'azul', 'amarillo', 'verde', 'naranja', 'morado', 'rosa']) expect(tags.has(c), c).toBe(true);
   });
 
-  it('cada princesa se dibuja con todas sus capas en orden', () => {
+  it('cada muñeca ilustrada se dibuja con todas sus capas en orden', () => {
     for (const d of catalog.playableDolls) {
       const html = renderToStaticMarkup(<DollRenderer look={defaultLookFor(d.id)} idPrefix="t" />);
       const layers = [...html.matchAll(/data-layer="(\w+)"/g)].map((m) => m[1]);
       expect(layers[0] === 'hairBack' || layers[0] === 'body').toBe(true);
       expect(layers).toContain('makeup');
-      expect(html).toContain('packs/princesa/');
+      expect(html).toContain(`packs/${familyOf(d)}/`);
     }
   });
 

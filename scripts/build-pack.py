@@ -5,7 +5,9 @@ común, carpetas por categoría, archivos `<nombre>-<grupo>_<variante>[_back|_fr
 en recursos optimizados para el juego.
 
 Uso:
-  python3 scripts/build-pack.py <carpeta Sprites> <id del paquete> [--scale 0.6]
+  python3 scripts/build-pack.py <carpeta Sprites> <id del paquete> [--scale 0.6] [--no-recolor] [--no-skin] [--jobs N]
+
+La carpeta puede traer subcarpetas por categoría o todos los archivos juntos (se agrupan por prefijo).
 
 Genera:
   public/packs/<id>/<categoria>/<archivo>.webp   (recortados al área común y escalados)
@@ -35,6 +37,18 @@ RECOLOR_CATS = {'Dresses', 'Capes', 'Veils', 'Hats', 'Shoes', 'Gloves', 'Girdles
 HAIR_RECOLOR = {'rosa': (330, 1.3, 1.0, 0.5), 'turquesa': (178, 1.2, 1.0, 0.45), 'pelirrojo': (14, 1.4, 0.85, 0.6),
                 'morado': (275, 1.2, 0.95, 0.45)}
 EXTRA_SKIN = ['#c98a5c', '#9a5f39', '#6b3e24']
+
+# Prefijo de archivo -> categoría (para paquetes que vienen sin subcarpetas).
+PREFIX_CAT = {
+    'body': 'Bodies', 'underwear': 'Underwear', 'dress': 'Dresses', 'muslimdress': 'Dresses', 'swimsuit': 'Swimsuits',
+    'top': 'Tops', 'skirt': 'Skirts', 'shorts': 'Shorts', 'leggings': 'Leggings', 'socks': 'Socks', 'stockings': 'Stockings',
+    'jacket': 'Jackets', 'coat': 'Coats', 'cape': 'Capes', 'scarf': 'Scarves', 'belt': 'Belts', 'girdle': 'Girdles',
+    'gloves': 'Gloves', 'shoes': 'Shoes', 'hat': 'Hats', 'hijab': 'Hijabs', 'veil': 'Veils', 'glasses': 'Glasses',
+    'earrings': 'Earrings', 'necklace': 'Necklaces', 'bracelet_left': 'Bracelets', 'bracelet_right': 'Bracelets',
+    'bracelet': 'Bracelets', 'backpack': 'Backpacks', 'shoulder_left': 'ShoulderBags', 'shoulder_right': 'ShoulderBags',
+    'in_hand_left': 'InHandLeft', 'in_hand_right': 'InHandRight', 'hair': 'Hair', 'eyes': 'Eyes', 'irises': 'Irises',
+    'eyebrows': 'Eyebrows', 'lips': 'Lips', 'cheeks': 'Cheeks',
+}
 
 NAME_RE = re.compile(r'^(?P<name>[a-z_]+)-(?P<group>\d+)_(?P<var>\d+)(?:_(?P<part>back|front))?\.png$')
 
@@ -141,18 +155,28 @@ def main():
 
     # 1) Inventario y área común
     files = []
-    for cat in sorted(os.listdir(src)):
-        d = os.path.join(src, cat)
-        if not os.path.isdir(d):
-            continue
-        for f in sorted(os.listdir(d)):
+    entries = sorted(os.listdir(src))
+    if any(os.path.isdir(os.path.join(src, e)) for e in entries):
+        for cat in entries:
+            d = os.path.join(src, cat)
+            if not os.path.isdir(d):
+                continue
+            for f in sorted(os.listdir(d)):
+                m = NAME_RE.match(f)
+                if m:
+                    files.append((cat, f, m.groupdict()))
+    else:  # todo junto: la categoría sale del prefijo
+        for f in entries:
             m = NAME_RE.match(f)
             if m:
-                files.append((cat, f, m.groupdict()))
+                files.append((PREFIX_CAT.get(m['name'], m['name'].capitalize() + 's'), f, m.groupdict()))
+    def path_of(cat, f):
+        p = os.path.join(src, cat, f)
+        return p if os.path.exists(p) else os.path.join(src, f)
     box = [10 ** 9, 10 ** 9, 0, 0]
     bboxes = {}
     for cat, f, _ in files:
-        bb = Image.open(os.path.join(src, cat, f)).getbbox()
+        bb = Image.open(path_of(cat, f)).getbbox()
         bboxes[(cat, f)] = bb
         if bb:
             box = [min(box[0], bb[0]), min(box[1], bb[1]), max(box[2], bb[2]), max(box[3], bb[3])]
@@ -164,7 +188,7 @@ def main():
     def save(im, rel):
         p = os.path.join(out_img, rel)
         os.makedirs(os.path.dirname(p), exist_ok=True)
-        im.crop(tuple(box)).resize((ow, oh), Image.LANCZOS).save(p, 'WEBP', quality=86, method=6)
+        im.crop(tuple(box)).resize((ow, oh), Image.LANCZOS).save(p, 'WEBP', quality=86, method=4)
         return rel
 
     # 2) Agrupar: categoría → grupo → variante → partes
@@ -181,7 +205,7 @@ def main():
         best = None
         for vid in sorted(variants, key=int):
             parts = variants[vid]
-            imgs = {p: Image.open(os.path.join(src, cat, fn)).convert('RGBA') for p, fn in parts.items()}
+            imgs = {p: Image.open(path_of(cat, fn)).convert('RGBA') for p, fn in parts.items()}
             for p, fn in parts.items():
                 bb = bboxes[(cat, fn)]
                 if bb:
@@ -193,7 +217,7 @@ def main():
             if best is None or sat > best[0]:
                 best = (sat, vid, imgs)
         # colores extra
-        table = RECOLOR if cat in RECOLOR_CATS else HAIR_RECOLOR if cat == 'Hair' else None
+        table = None if '--no-recolor' in sys.argv else RECOLOR if cat in RECOLOR_CATS else HAIR_RECOLOR if cat == 'Hair' else None
         if table and best:
             for cname, params in table.items():
                 imgs = {p: recolor(im, *params) for p, im in best[2].items()}
@@ -204,9 +228,9 @@ def main():
                 tags = ['rojo'] if cname == 'pelirrojo' else (['azul', 'verde'] if cname == 'turquesa' else [cname])
                 entry['variants'].append({'id': vid, 'hex': hexc, 'tags': tags, 'files': rel})
         # tonos de piel extra
-        if cat == 'Bodies' and variants:
+        if cat == 'Bodies' and variants and '--no-skin' not in sys.argv:
             base_v = sorted(variants, key=int)[0]
-            base_img = Image.open(os.path.join(src, cat, variants[base_v]['main'])).convert('RGBA')
+            base_img = Image.open(path_of(cat, variants[base_v]['main'])).convert('RGBA')
             base_hex, _ = dominant(base_img)
             for i, sk in enumerate(EXTRA_SKIN):
                 vid = f's{i + 1}'

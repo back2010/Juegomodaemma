@@ -1,0 +1,9248 @@
+{
+ "id": "estudiante",
+ "box": [
+  651,
+  251,
+  718,
+  1498
+ ],
+ "canvas": 2048,
+ "categories": {
+  "Backpacks": [
+   {
+    "group": "backpack-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#c3426d",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "back": "backpacks/backpack-1_1_back.webp",
+       "front": "backpacks/backpack-1_1_front.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#6e962b",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "back": "backpacks/backpack-1_2_back.webp",
+       "front": "backpacks/backpack-1_2_front.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#c33f45",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "back": "backpacks/backpack-1_3_back.webp",
+       "front": "backpacks/backpack-1_3_front.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#0033a8",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "back": "backpacks/backpack-1_4_back.webp",
+       "front": "backpacks/backpack-1_4_front.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#635851",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "back": "backpacks/backpack-1_5_back.webp",
+       "front": "backpacks/backpack-1_5_front.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#48615e",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "back": "backpacks/backpack-1_6_back.webp",
+       "front": "backpacks/backpack-1_6_front.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#454858",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "back": "backpacks/backpack-1_7_back.webp",
+       "front": "backpacks/backpack-1_7_front.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#c6aa57",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "back": "backpacks/backpack-1_8_back.webp",
+       "front": "backpacks/backpack-1_8_front.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#5f023e",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "back": "backpacks/backpack-1_9_back.webp",
+       "front": "backpacks/backpack-1_9_front.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#916b5f",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "back": "backpacks/backpack-1_10_back.webp",
+       "front": "backpacks/backpack-1_10_front.webp"
+      }
+     }
+    ],
+    "bbox": [
+     811,
+     503,
+     157,
+     371
+    ]
+   },
+   {
+    "group": "backpack-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#638f89",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "back": "backpacks/backpack-2_1_back.webp",
+       "front": "backpacks/backpack-2_1_front.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#1c5e3b",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "back": "backpacks/backpack-2_2_back.webp",
+       "front": "backpacks/backpack-2_2_front.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#cf9484",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "back": "backpacks/backpack-2_3_back.webp",
+       "front": "backpacks/backpack-2_3_front.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#e3b115",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "back": "backpacks/backpack-2_4_back.webp",
+       "front": "backpacks/backpack-2_4_front.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#8050ca",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "back": "backpacks/backpack-2_5_back.webp",
+       "front": "backpacks/backpack-2_5_front.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#a60403",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "back": "backpacks/backpack-2_6_back.webp",
+       "front": "backpacks/backpack-2_6_front.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#c78192",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "back": "backpacks/backpack-2_7_back.webp",
+       "front": "backpacks/backpack-2_7_front.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#5b83c2",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "back": "backpacks/backpack-2_8_back.webp",
+       "front": "backpacks/backpack-2_8_front.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#83838f",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "back": "backpacks/backpack-2_9_back.webp",
+       "front": "backpacks/backpack-2_9_front.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#19171c",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "back": "backpacks/backpack-2_10_back.webp",
+       "front": "backpacks/backpack-2_10_front.webp"
+      }
+     }
+    ],
+    "bbox": [
+     1076,
+     519,
+     133,
+     327
+    ]
+   },
+   {
+    "group": "backpack-3",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#292527",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "backpacks/backpack-3_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#927b3e",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "backpacks/backpack-3_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#668881",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "backpacks/backpack-3_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#b9557c",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "backpacks/backpack-3_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#59368a",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "backpacks/backpack-3_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#940707",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "backpacks/backpack-3_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#353440",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "backpacks/backpack-3_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#405981",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "backpacks/backpack-3_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#02339e",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "backpacks/backpack-3_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#2c2828",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "backpacks/backpack-3_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     918,
+     524,
+     222,
+     288
+    ]
+   }
+  ],
+  "Belts": [
+   {
+    "group": "belt-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#c60805",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "belts/belt-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#2f2723",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "belts/belt-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#5d250b",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "belts/belt-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#c8c2c7",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "belts/belt-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#54503a",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "belts/belt-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#6a0346",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "belts/belt-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#e2969e",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "belts/belt-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#79757b",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "belts/belt-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#0038b2",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "belts/belt-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#013d31",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "belts/belt-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     943,
+     786,
+     172,
+     48
+    ]
+   }
+  ],
+  "Bodies": [
+   {
+    "group": "body-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#de9875",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bodies/body-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#e2ac8c",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bodies/body-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#e1b4a8",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bodies/body-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#e8b8a3",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bodies/body-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#e2b292",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bodies/body-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#dd9f81",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bodies/body-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#d89280",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bodies/body-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#de9868",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bodies/body-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#c86f44",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bodies/body-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#b05229",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bodies/body-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     716,
+     316,
+     616,
+     1414
+    ]
+   }
+  ],
+  "Bracelets": [
+   {
+    "group": "bracelet-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#bf9a6d",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#0c40ab",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#c19368",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#6c0648",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#af8e60",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#c09869",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#826545",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#e9b234",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#a40605",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#803ea5",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     1224,
+     629,
+     35,
+     32
+    ]
+   },
+   {
+    "group": "bracelet-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#216d41",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#8d6f51",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#e14a76",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#690643",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#99a78d",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#0c41af",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#ce9a78",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#594939",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#a97c52",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#b31412",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     1229,
+     619,
+     32,
+     20
+    ]
+   },
+   {
+    "group": "bracelet-3",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#989474",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-3_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#846744",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-3_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#d1a757",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-3_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#a00804",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-3_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#600940",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-3_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#bb8b62",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-3_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#0a379c",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-3_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#93724f",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-3_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#245730",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-3_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#7a8bae",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-3_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     813,
+     921,
+     25,
+     23
+    ]
+   },
+   {
+    "group": "bracelet-4",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#813ea1",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-4_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#9e8058",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-4_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#dbb560",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-4_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#a80707",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-4_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#baa279",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-4_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#b59464",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-4_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#720649",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-4_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#c6a377",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-4_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#c79d71",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-4_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#a7815b",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "bracelets/bracelet-4_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     819,
+     909,
+     27,
+     28
+    ]
+   }
+  ],
+  "Capes": [
+   {
+    "group": "cape-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#ebac9d",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "capes/cape-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#523e3d",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "capes/cape-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#470d81",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "capes/cape-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#6fa2e9",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "capes/cape-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#fad86b",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "capes/cape-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#b50503",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "capes/cape-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#1b1d28",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "capes/cape-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#ed487c",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "capes/cape-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#003ab8",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "capes/cape-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#e8d6c7",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "capes/cape-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     821,
+     501,
+     380,
+     478
+    ]
+   },
+   {
+    "group": "cape-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#0e473b",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "capes/cape-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#1d1e2a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "capes/cape-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#f4bb00",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "capes/cape-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#91c3bd",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "capes/cape-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#f7a4bb",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "capes/cape-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#995eec",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "capes/cape-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#666647",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "capes/cape-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#6f024a",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "capes/cape-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#795c58",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "capes/cape-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#003ec4",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "capes/cape-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     818,
+     481,
+     375,
+     571
+    ]
+   }
+  ],
+  "Cheeks": [
+   {
+    "group": "cheeks-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#f75d91",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "cheeks/cheeks-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#f64140",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "cheeks/cheeks-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#b9332c",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "cheeks/cheeks-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#ae0b00",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "cheeks/cheeks-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#cccccc",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "cheeks/cheeks-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#dc966b",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "cheeks/cheeks-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#8b0500",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "cheeks/cheeks-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#df4d1c",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "cheeks/cheeks-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#fe5a4c",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "cheeks/cheeks-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#f97f97",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "cheeks/cheeks-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     983,
+     431,
+     102,
+     25
+    ]
+   }
+  ],
+  "Coats": [
+   {
+    "group": "coat-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#89c2b9",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "coats/coat-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#6ea2e8",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "coats/coat-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#c90704",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "coats/coat-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#6f024a",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "coats/coat-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#f9d56a",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "coats/coat-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#161822",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "coats/coat-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#ea477a",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "coats/coat-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#e5d2c3",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "coats/coat-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#3b231d",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "coats/coat-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#5d6655",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "coats/coat-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     793,
+     489,
+     480,
+     783
+    ]
+   },
+   {
+    "group": "coat-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#474a82",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "coats/coat-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#191b26",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "coats/coat-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#7e8caa",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "coats/coat-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#f2a2b8",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "coats/coat-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#6f024a",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "coats/coat-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#f7c621",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "coats/coat-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#216e45",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "coats/coat-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#d92015",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "coats/coat-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#9d61f1",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "coats/coat-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#5f4641",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "coats/coat-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     796,
+     494,
+     483,
+     466
+    ]
+   },
+   {
+    "group": "coat-3",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#9a6847",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "coats/coat-3_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#191a21",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "coats/coat-3_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#d8c3ae",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "coats/coat-3_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#91a1b5",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "coats/coat-3_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#513c38",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "coats/coat-3_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#f3a1b5",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "coats/coat-3_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#575c49",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "coats/coat-3_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#f8d569",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "coats/coat-3_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#57345f",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "coats/coat-3_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#e8aa9a",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "coats/coat-3_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     796,
+     489,
+     478,
+     503
+    ]
+   }
+  ],
+  "Dresses": [
+   {
+    "group": "dress-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#1e202c",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "dresses/dress-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#775b5a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "dresses/dress-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#242a35",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "dresses/dress-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#c299ac",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "dresses/dress-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#e48e01",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "dresses/dress-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#1f204c",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "dresses/dress-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#621887",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "dresses/dress-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#71014c",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "dresses/dress-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#004746",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "dresses/dress-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#455732",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "dresses/dress-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     774,
+     539,
+     520,
+     615
+    ]
+   },
+   {
+    "group": "dress-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#41062f",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "dresses/dress-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#042d2f",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "dresses/dress-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#293c5d",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "dresses/dress-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#650413",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "dresses/dress-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#7c574f",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "dresses/dress-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#03226a",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "dresses/dress-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#411867",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "dresses/dress-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#76184c",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "dresses/dress-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#1e1e2c",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "dresses/dress-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#1d2023",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "dresses/dress-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     856,
+     539,
+     375,
+     591
+    ]
+   },
+   {
+    "group": "dress-3",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#efa2b7",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "dresses/dress-3_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#8e94b2",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "dresses/dress-3_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#74aded",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "dresses/dress-3_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#6b4d51",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "dresses/dress-3_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#8dbf39",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "dresses/dress-3_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#b6052a",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "dresses/dress-3_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#9bc2be",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "dresses/dress-3_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#6f024a",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "dresses/dress-3_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#eaada2",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "dresses/dress-3_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#fadf72",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "dresses/dress-3_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     818,
+     538,
+     433,
+     975
+    ]
+   },
+   {
+    "group": "dress-4",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#5a2d45",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "dresses/dress-4_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#7fb22f",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "dresses/dress-4_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#8db7bb",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "dresses/dress-4_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#b20528",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "dresses/dress-4_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#003cbb",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "dresses/dress-4_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#a7ad5b",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "dresses/dress-4_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#e0a9a1",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "dresses/dress-4_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#6e024a",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "dresses/dress-4_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#be7c9b",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "dresses/dress-4_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#aaafb2",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "dresses/dress-4_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     839,
+     538,
+     416,
+     883
+    ]
+   },
+   {
+    "group": "muslimdress-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#b70504",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "dresses/muslimdress-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#014539",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "dresses/muslimdress-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#92716a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "dresses/muslimdress-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#1c1e2a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "dresses/muslimdress-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#fada6d",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "dresses/muslimdress-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#71024c",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "dresses/muslimdress-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#71a5eb",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "dresses/muslimdress-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#ed4a7e",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "dresses/muslimdress-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#93716a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "dresses/muslimdress-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#5f1683",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "dresses/muslimdress-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     814,
+     508,
+     445,
+     1208
+    ]
+   }
+  ],
+  "Earrings": [
+   {
+    "group": "earrings-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#8bc3bc",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "earrings/earrings-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#a30316",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "earrings/earrings-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#535354",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "earrings/earrings-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#f5c024",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "earrings/earrings-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#729ee4",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "earrings/earrings-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#e0278c",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "earrings/earrings-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#420c76",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "earrings/earrings-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#e8b4a5",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "earrings/earrings-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#4f3c3e",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "earrings/earrings-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#0436a3",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "earrings/earrings-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     969,
+     441,
+     127,
+     15
+    ]
+   },
+   {
+    "group": "earrings-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#d1baa2",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "earrings/earrings-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#7caae4",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "earrings/earrings-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#b60018",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "earrings/earrings-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#f6c521",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "earrings/earrings-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#312a94",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "earrings/earrings-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#eb719e",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "earrings/earrings-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#5f5046",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "earrings/earrings-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#927359",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "earrings/earrings-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#8e34d1",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "earrings/earrings-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#afb89c",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "earrings/earrings-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     966,
+     443,
+     133,
+     53
+    ]
+   }
+  ],
+  "Eyebrows": [
+   {
+    "group": "eyebrows-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#000000",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#44241c",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#673b28",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#915e43",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#be8463",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#734849",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#99765b",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#543223",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#a07755",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#3d272b",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     981,
+     398,
+     103,
+     12
+    ]
+   },
+   {
+    "group": "eyebrows-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#43241b",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#b49279",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#9a7d68",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#2b1316",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#000000",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#8a633a",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#74494b",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#756d72",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#43241c",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#653a27",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     986,
+     403,
+     93,
+     10
+    ]
+   },
+   {
+    "group": "eyebrows-3",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#41261d",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-3_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#3b2729",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-3_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#000000",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-3_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#6a2f17",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-3_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#8b3a18",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-3_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#ab8161",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-3_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#451d12",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-3_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#917565",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-3_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#b3653d",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-3_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#b69275",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-3_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     984,
+     401,
+     97,
+     12
+    ]
+   },
+   {
+    "group": "eyebrows-4",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#946059",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-4_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#6f3e38",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-4_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#33130f",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-4_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#000000",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-4_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#94605a",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-4_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#8c6c54",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-4_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#737072",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-4_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#432421",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-4_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#865033",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-4_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#b98854",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-4_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     984,
+     403,
+     97,
+     13
+    ]
+   },
+   {
+    "group": "eyebrows-5",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#804d33",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-5_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#000000",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-5_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#42251e",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-5_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#be8563",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-5_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#7b4c4e",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-5_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#9e7e6a",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-5_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#9c6845",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-5_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#521b0e",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-5_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#3d2729",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-5_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#a05313",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "eyebrows/eyebrows-5_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     983,
+     401,
+     100,
+     12
+    ]
+   }
+  ],
+  "Eyes": [
+   {
+    "group": "eyes-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#785446",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "back": "eyes/eyes-1_1_back.webp",
+       "front": "eyes/eyes-1_1_front.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#6c3c35",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "back": "eyes/eyes-1_2_back.webp",
+       "front": "eyes/eyes-1_2_front.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#466a32",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "back": "eyes/eyes-1_3_back.webp",
+       "front": "eyes/eyes-1_3_front.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#3a2928",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "back": "eyes/eyes-1_4_back.webp",
+       "front": "eyes/eyes-1_4_front.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#444c61",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "back": "eyes/eyes-1_5_back.webp",
+       "front": "eyes/eyes-1_5_front.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#6f2f29",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "back": "eyes/eyes-1_6_back.webp",
+       "front": "eyes/eyes-1_6_front.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#682c09",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "back": "eyes/eyes-1_7_back.webp",
+       "front": "eyes/eyes-1_7_front.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#a63a06",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "back": "eyes/eyes-1_8_back.webp",
+       "front": "eyes/eyes-1_8_front.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#354354",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "back": "eyes/eyes-1_9_back.webp",
+       "front": "eyes/eyes-1_9_front.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#36192e",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "back": "eyes/eyes-1_10_back.webp",
+       "front": "eyes/eyes-1_10_front.webp"
+      }
+     }
+    ],
+    "bbox": [
+     983,
+     409,
+     100,
+     22
+    ]
+   },
+   {
+    "group": "eyes-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#7c6861",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "back": "eyes/eyes-2_1_back.webp",
+       "front": "eyes/eyes-2_1_front.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#4d3732",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "back": "eyes/eyes-2_2_back.webp",
+       "front": "eyes/eyes-2_2_front.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#b43370",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "back": "eyes/eyes-2_3_back.webp",
+       "front": "eyes/eyes-2_3_front.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#bfb820",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "back": "eyes/eyes-2_4_back.webp",
+       "front": "eyes/eyes-2_4_front.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#2174cb",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "back": "eyes/eyes-2_5_back.webp",
+       "front": "eyes/eyes-2_5_front.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#4765bc",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "back": "eyes/eyes-2_6_back.webp",
+       "front": "eyes/eyes-2_6_front.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#855fbe",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "back": "eyes/eyes-2_7_back.webp",
+       "front": "eyes/eyes-2_7_front.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#7e6199",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "back": "eyes/eyes-2_8_back.webp",
+       "front": "eyes/eyes-2_8_front.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#620b02",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "back": "eyes/eyes-2_9_back.webp",
+       "front": "eyes/eyes-2_9_front.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#0a3e31",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "back": "eyes/eyes-2_10_back.webp",
+       "front": "eyes/eyes-2_10_front.webp"
+      }
+     }
+    ],
+    "bbox": [
+     983,
+     411,
+     100,
+     18
+    ]
+   },
+   {
+    "group": "eyes-3",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#521f15",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "back": "eyes/eyes-3_1_back.webp",
+       "front": "eyes/eyes-3_1_front.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#54270a",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "back": "eyes/eyes-3_2_back.webp",
+       "front": "eyes/eyes-3_2_front.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#4c123e",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "back": "eyes/eyes-3_3_back.webp",
+       "front": "eyes/eyes-3_3_front.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#3d3840",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "back": "eyes/eyes-3_4_back.webp",
+       "front": "eyes/eyes-3_4_front.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#951428",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "back": "eyes/eyes-3_5_back.webp",
+       "front": "eyes/eyes-3_5_front.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#181f7b",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "back": "eyes/eyes-3_6_back.webp",
+       "front": "eyes/eyes-3_6_front.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#592829",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "back": "eyes/eyes-3_7_back.webp",
+       "front": "eyes/eyes-3_7_front.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#4f4240",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "back": "eyes/eyes-3_8_back.webp",
+       "front": "eyes/eyes-3_8_front.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#493255",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "back": "eyes/eyes-3_9_back.webp",
+       "front": "eyes/eyes-3_9_front.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#820a07",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "back": "eyes/eyes-3_10_back.webp",
+       "front": "eyes/eyes-3_10_front.webp"
+      }
+     }
+    ],
+    "bbox": [
+     988,
+     411,
+     92,
+     18
+    ]
+   }
+  ],
+  "Girdles": [
+   {
+    "group": "girdle-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#0f1019",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "girdles/girdle-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#383e32",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "girdles/girdle-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#322747",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "girdles/girdle-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#c9ccdf",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "girdles/girdle-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#16153b",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "girdles/girdle-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#4e3a3a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "girdles/girdle-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#5f000a",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "girdles/girdle-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#608dce",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "girdles/girdle-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#003b3a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "girdles/girdle-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#240015",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "girdles/girdle-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     951,
+     762,
+     148,
+     38
+    ]
+   }
+  ],
+  "Glasses": [
+   {
+    "group": "glasses-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#1d1e2a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "glasses/glasses-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#8fc2bb",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "glasses/glasses-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#f1a4bc",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "glasses/glasses-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#71a5eb",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "glasses/glasses-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#f4c423",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "glasses/glasses-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#be0706",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "glasses/glasses-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#dacdde",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "glasses/glasses-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#5e0440",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "glasses/glasses-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#82b531",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "glasses/glasses-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#7b5a5e",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "glasses/glasses-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     971,
+     404,
+     123,
+     42
+    ]
+   },
+   {
+    "group": "glasses-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#130f12",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "glasses/glasses-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#d8669d",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "glasses/glasses-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#3f8da4",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "glasses/glasses-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#975f50",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "glasses/glasses-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#855c7a",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "glasses/glasses-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#b52e36",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "glasses/glasses-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#6247e2",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "glasses/glasses-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#390764",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "glasses/glasses-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#815460",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "glasses/glasses-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#7186bd",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "glasses/glasses-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     971,
+     404,
+     123,
+     48
+    ]
+   }
+  ],
+  "Gloves": [
+   {
+    "group": "gloves-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#76b3aa",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "gloves/gloves-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#0d0e16",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "gloves/gloves-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#4e393a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "gloves/gloves-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#f1ca66",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "gloves/gloves-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#dd4274",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "gloves/gloves-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#5b6453",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "gloves/gloves-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#6a99df",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "gloves/gloves-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#9259e4",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "gloves/gloves-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#00392e",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "gloves/gloves-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#ddc6b6",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "gloves/gloves-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     716,
+     564,
+     616,
+     430
+    ]
+   }
+  ],
+  "Hair": [
+   {
+    "group": "hair-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#181921",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#653b29",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "hair/hair-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#a16e4f",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hair/hair-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#a26a67",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "hair/hair-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#745444",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "hair/hair-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#d68e8d",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "hair/hair-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#22140d",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#cca56c",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hair/hair-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#411509",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#493334",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     894,
+     306,
+     227,
+     441
+    ]
+   },
+   {
+    "group": "hair-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#bca087",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hair/hair-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#150809",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#ae824a",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hair/hair-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#9c6562",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "hair/hair-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#b3a9ae",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "hair/hair-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#5f3626",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "hair/hair-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#453030",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#5f2712",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "hair/hair-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#13141c",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#833907",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "hair/hair-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     879,
+     279,
+     280,
+     418
+    ]
+   },
+   {
+    "group": "hair-3",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#c1976d",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hair/hair-3_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#baafb4",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "hair/hair-3_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#181821",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-3_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#471f0f",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "hair/hair-3_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#b5968b",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hair/hair-3_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#493334",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-3_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#3e1617",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "hair/hair-3_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#2f1d14",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-3_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#c47a4b",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hair/hair-3_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#c2a68e",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hair/hair-3_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     916,
+     306,
+     235,
+     267
+    ]
+   },
+   {
+    "group": "hair-4",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#baafb4",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "hair/hair-4_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#623826",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "hair/hair-4_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#9d5b39",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "hair/hair-4_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#1e100a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-4_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#13131b",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-4_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#ae8056",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hair/hair-4_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#bda088",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hair/hair-4_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#9e6764",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "hair/hair-4_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#853a08",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "hair/hair-4_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#644535",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "hair/hair-4_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     948,
+     263,
+     175,
+     270
+    ]
+   },
+   {
+    "group": "hair-5",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#2d1b13",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-5_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#0e2421",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-5_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#2a0e2d",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-5_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#8f6952",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hair/hair-5_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#ae8349",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hair/hair-5_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#3e1408",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-5_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#603726",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "hair/hair-5_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#815655",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "hair/hair-5_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#b99a84",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hair/hair-5_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#180a0b",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hair/hair-5_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     908,
+     294,
+     225,
+     220
+    ]
+   }
+  ],
+  "Hats": [
+   {
+    "group": "hat-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#84b8b3",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "hats/hat-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#8f8858",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "hats/hat-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#171924",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hats/hat-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#9d0606",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "hats/hat-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#610642",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "hats/hat-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#1b5b3b",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "hats/hat-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#e69db3",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "hats/hat-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#f8d36a",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "hats/hat-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#503b3c",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hats/hat-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#e5d1c2",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "hats/hat-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     943,
+     274,
+     190,
+     127
+    ]
+   },
+   {
+    "group": "hat-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#f19cb3",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "hats/hat-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#81bcb4",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "hats/hat-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#291d2b",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hats/hat-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#6a0347",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "hats/hat-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#e1cdbd",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hats/hat-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#f4ce65",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "hats/hat-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#af0503",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "hats/hat-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#003c3b",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hats/hat-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#5a4442",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hats/hat-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#8e58e1",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "hats/hat-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     953,
+     281,
+     158,
+     138
+    ]
+   },
+   {
+    "group": "hat-3",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#65687e",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hats/hat-3_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#f8cf67",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "hats/hat-3_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#3a4485",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "hats/hat-3_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#ad0503",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "hats/hat-3_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#4a0e6c",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "hats/hat-3_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#5d6655",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hats/hat-3_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#e64376",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "hats/hat-3_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#b38677",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hats/hat-3_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#e1cbbb",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hats/hat-3_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#14151e",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hats/hat-3_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     926,
+     283,
+     215,
+     127
+    ]
+   },
+   {
+    "group": "hat-4",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#175734",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "hats/hat-4_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#75005c",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "hats/hat-4_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#6898df",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "hats/hat-4_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#c77300",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "hats/hat-4_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#70afa6",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "hats/hat-4_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#9b0301",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "hats/hat-4_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#dac2b1",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hats/hat-4_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#dd3f71",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "hats/hat-4_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#8552d5",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "hats/hat-4_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#090a10",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hats/hat-4_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     961,
+     308,
+     157,
+     105
+    ]
+   }
+  ],
+  "Hijabs": [
+   {
+    "group": "hijab-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#f09fb5",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "hijabs/hijab-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#291219",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hijabs/hijab-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#c5c9dd",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "hijabs/hijab-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#81625b",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "hijabs/hijab-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#685343",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "hijabs/hijab-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#d91fa1",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "hijabs/hijab-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#90a5c2",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "hijabs/hijab-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#e74679",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "hijabs/hijab-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#4c0e6f",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "hijabs/hijab-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#ddc4b4",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "hijabs/hijab-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     921,
+     306,
+     220,
+     295
+    ]
+   }
+  ],
+  "InHandLeft": [
+   {
+    "group": "in_hand_left-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#8d6144",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#463934",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#1c1b22",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#66534f",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#9a766a",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#997c3c",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#bb6c03",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#855b53",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#709ad3",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#7c9ea2",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     704,
+     882,
+     80,
+     120
+    ]
+   },
+   {
+    "group": "in_hand_left-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#7db0df",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#cdafc0",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#f4da6a",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#6c0446",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#af7db9",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#2e7441",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#c98484",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#d4a287",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#ba5f49",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#948489",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     663,
+     904,
+     155,
+     157
+    ]
+   },
+   {
+    "group": "in_hand_left-3",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#537ab2",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-3_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#bd3963",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-3_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#c8ac55",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-3_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#4a6868",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-3_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#32282c",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-3_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#6a41ac",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-3_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#600240",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-3_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#638f25",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-3_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#9c0404",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-3_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#685f5e",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-3_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     733,
+     946,
+     67,
+     435
+    ]
+   },
+   {
+    "group": "in_hand_left-4",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#834fd2",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-4_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#4f3a3b",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-4_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#e44377",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-4_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#7eb9b0",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-4_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#10111a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-4_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#af0402",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-4_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#545c4d",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-4_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#006427",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-4_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#f4bc17",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-4_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#6a0346",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "inhandleft/in_hand_left-4_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     666,
+     841,
+     163,
+     242
+    ]
+   }
+  ],
+  "InHandRight": [
+   {
+    "group": "in_hand_right-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#6e9de2",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#00682a",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#594441",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#75034f",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#3c0b6d",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#d07f01",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#b80605",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#3e4235",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#98694b",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#003dbc",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     1194,
+     494,
+     147,
+     152
+    ]
+   },
+   {
+    "group": "in_hand_right-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#90c6be",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#64697c",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#4d0637",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#e9467a",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#a07972",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#5b6453",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#1e6841",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#0039b6",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#f6d469",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#b40503",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     1227,
+     593,
+     130,
+     327
+    ]
+   },
+   {
+    "group": "in_hand_right-3",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#c9a08a",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-3_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#efd1a3",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-3_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#c0ade2",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-3_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#615fb3",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-3_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#9177c1",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-3_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#f1b793",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-3_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#855ab5",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-3_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#9ec85d",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-3_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#847fa0",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-3_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#b9697d",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-3_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     1192,
+     484,
+     162,
+     167
+    ]
+   },
+   {
+    "group": "in_hand_right-4",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#94736c",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-4_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#eba496",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-4_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#5e3546",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-4_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#f34677",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-4_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#766d78",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-4_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#729ef1",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-4_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#4e3db0",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-4_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#26475c",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-4_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#d5d6e0",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-4_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#858db0",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "inhandright/in_hand_right-4_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     1241,
+     524,
+     95,
+     110
+    ]
+   }
+  ],
+  "Irises": [
+   {
+    "group": "irises-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#250a0a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "irises/irises-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#403d46",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "irises/irises-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#0a3a64",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "irises/irises-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#1c3a15",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "irises/irises-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#3f1a03",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "irises/irises-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#0c0608",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "irises/irises-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#082a22",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "irises/irises-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#251817",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "irises/irises-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#390a32",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "irises/irises-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#374663",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "irises/irises-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     999,
+     416,
+     67,
+     12
+    ]
+   }
+  ],
+  "Jackets": [
+   {
+    "group": "jacket-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#f1d269",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "jackets/jacket-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#f7a7bd",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "jackets/jacket-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#0b493c",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "jackets/jacket-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#442e2a",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "jackets/jacket-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#616b5a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "jackets/jacket-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#7ca8eb",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "jackets/jacket-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#d00706",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "jackets/jacket-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#71024b",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "jackets/jacket-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#0040cc",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "jackets/jacket-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#2d2744",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "jackets/jacket-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     833,
+     501,
+     420,
+     380
+    ]
+   },
+   {
+    "group": "jacket-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#e64579",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "jackets/jacket-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#e3cfbf",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "jackets/jacket-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#7aad2b",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "jackets/jacket-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#f6d269",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "jackets/jacket-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#e9474d",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "jackets/jacket-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#84beb5",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "jackets/jacket-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#11131c",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "jackets/jacket-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#5b6453",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "jackets/jacket-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#945be8",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "jackets/jacket-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#e7aea5",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "jackets/jacket-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     826,
+     533,
+     430,
+     373
+    ]
+   },
+   {
+    "group": "jacket-3",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#8dc4bc",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "jackets/jacket-3_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#161823",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "jackets/jacket-3_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#ca0705",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "jackets/jacket-3_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#f2a2b7",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "jackets/jacket-3_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#f8d66b",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "jackets/jacket-3_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#3b231e",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "jackets/jacket-3_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#70024b",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "jackets/jacket-3_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#d5d8e7",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "jackets/jacket-3_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#003bba",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "jackets/jacket-3_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#7eb12d",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "jackets/jacket-3_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     803,
+     506,
+     460,
+     446
+    ]
+   }
+  ],
+  "Leggings": [
+   {
+    "group": "leggings-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#14141d",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "leggings/leggings-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#60494a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "leggings/leggings-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#fbe576",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "leggings/leggings-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#9a725b",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "leggings/leggings-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#5e6756",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "leggings/leggings-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#e36797",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "leggings/leggings-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#dadeeb",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "leggings/leggings-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#a062f5",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "leggings/leggings-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#edbdbd",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "leggings/leggings-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#74798e",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "leggings/leggings-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     876,
+     827,
+     290,
+     903
+    ]
+   }
+  ],
+  "Lips": [
+   {
+    "group": "lips-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#ab345a",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#952d20",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#910506",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#bc416a",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#500108",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "lips/lips-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#580436",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#b04f2e",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "lips/lips-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#ad3679",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#6c1713",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#a84f49",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     1009,
+     466,
+     47,
+     20
+    ]
+   },
+   {
+    "group": "lips-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#bd4b60",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#ac0319",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#68000c",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#590239",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#5b0f20",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#db608b",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#b50878",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#b44661",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#b45d5a",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#a35a50",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     1009,
+     466,
+     48,
+     20
+    ]
+   },
+   {
+    "group": "lips-3",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#882429",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-3_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#4d0b1f",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-3_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#852c65",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-3_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#843a36",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-3_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#b6514c",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-3_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#b93d5a",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-3_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#b7447c",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-3_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#b55a50",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-3_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#7e3d38",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-3_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#d55683",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-3_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     1012,
+     464,
+     40,
+     23
+    ]
+   },
+   {
+    "group": "lips-4",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#85081a",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-4_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#b0305b",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-4_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#91003a",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-4_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#8d1f5e",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-4_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#843444",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-4_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#771c16",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-4_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#8c000a",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-4_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#9e5053",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-4_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#9e3442",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-4_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#bb0551",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-4_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     1014,
+     466,
+     38,
+     20
+    ]
+   },
+   {
+    "group": "lips-5",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#850f13",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-5_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#af3054",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-5_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#862f22",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-5_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#861129",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-5_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#980655",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-5_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#8d021d",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-5_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#8a2735",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-5_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#5c0038",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-5_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#8b3d48",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-5_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#8c1d54",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-5_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     1009,
+     468,
+     47,
+     17
+    ]
+   },
+   {
+    "group": "lips-6",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#a23b2e",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-6_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#b03a6b",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-6_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#b3160a",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-6_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#bd3983",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-6_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#a0554d",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-6_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#b2012b",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-6_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#78004b",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-6_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#9f3e57",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "lips/lips-6_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#a24844",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-6_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#863c38",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "lips/lips-6_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     1012,
+     468,
+     40,
+     18
+    ]
+   }
+  ],
+  "Necklaces": [
+   {
+    "group": "necklace-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#b18c55",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "necklaces/necklace-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#ae5843",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "necklaces/necklace-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#b55d6e",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "necklaces/necklace-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#a8895f",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "necklaces/necklace-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#a68159",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "necklaces/necklace-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#8e898a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "necklaces/necklace-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#cea354",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "necklaces/necklace-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#ac7584",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "necklaces/necklace-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#678e5f",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "necklaces/necklace-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#c16e6b",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "necklaces/necklace-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     974,
+     533,
+     105,
+     93
+    ]
+   },
+   {
+    "group": "necklace-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#221d1f",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "necklaces/necklace-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#674e46",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "necklaces/necklace-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#ac0302",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "necklaces/necklace-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#87b5a7",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "necklaces/necklace-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#847e84",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "necklaces/necklace-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#5e15b5",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "necklaces/necklace-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#e05d8f",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "necklaces/necklace-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#0035aa",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "necklaces/necklace-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#f2b61b",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "necklaces/necklace-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#deaa98",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "necklaces/necklace-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     998,
+     509,
+     68,
+     123
+    ]
+   }
+  ],
+  "Scarves": [
+   {
+    "group": "scarf-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#ec4a7e",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "scarves/scarf-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#b80503",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "scarves/scarf-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#5f6857",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "scarves/scarf-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#006e2c",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "scarves/scarf-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#e9d8ca",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "scarves/scarf-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#70024a",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "scarves/scarf-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#6fa5ea",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "scarves/scarf-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#181a25",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "scarves/scarf-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#f9d96d",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "scarves/scarf-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#965cea",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "scarves/scarf-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     948,
+     489,
+     178,
+     333
+    ]
+   },
+   {
+    "group": "scarf-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#0039b5",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "scarves/scarf-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#ef9cb2",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "scarves/scarf-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#7eb8af",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "scarves/scarf-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#e22186",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "scarves/scarf-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#e5aca2",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "scarves/scarf-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#400976",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "scarves/scarf-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#4e3a3a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "scarves/scarf-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#737fa0",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "scarves/scarf-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#cfd2e3",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "scarves/scarf-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#e7454b",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "scarves/scarf-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     933,
+     489,
+     182,
+     210
+    ]
+   }
+  ],
+  "Shoes": [
+   {
+    "group": "shoes-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#0c0d14",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shoes/shoes-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#f29c00",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "shoes/shoes-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#63667b",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shoes/shoes-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#b89094",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "shoes/shoes-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#4c3839",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shoes/shoes-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#dc568a",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "shoes/shoes-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#c8cbdf",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "shoes/shoes-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#470c68",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "shoes/shoes-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#6b9de4",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "shoes/shoes-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#a60014",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "shoes/shoes-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     876,
+     1574,
+     208,
+     163
+    ]
+   },
+   {
+    "group": "shoes-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#f6cf66",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "shoes/shoes-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#13151e",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shoes/shoes-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#ac0402",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "shoes/shoes-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#003c3b",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shoes/shoes-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#7cb8af",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "shoes/shoes-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#374182",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "shoes/shoes-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#e0cbbb",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "shoes/shoes-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#e44276",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "shoes/shoes-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#6d0249",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "shoes/shoes-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#4d3939",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shoes/shoes-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     871,
+     1532,
+     218,
+     205
+    ]
+   },
+   {
+    "group": "shoes-3",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#e7679a",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "shoes/shoes-3_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#cea8aa",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "shoes/shoes-3_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#1a1b27",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shoes/shoes-3_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#342bae",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "shoes/shoes-3_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#71014b",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "shoes/shoes-3_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#777d91",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shoes/shoes-3_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#f9d86d",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "shoes/shoes-3_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#b80604",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "shoes/shoes-3_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#5c4647",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shoes/shoes-3_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#004545",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shoes/shoes-3_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     876,
+     1196,
+     237,
+     541
+    ]
+   }
+  ],
+  "Shorts": [
+   {
+    "group": "shorts-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#e9d7c9",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "shorts/shorts-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#dfe2ee",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "shorts/shorts-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#1a1c28",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shorts/shorts-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#40473b",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shorts/shorts-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#f9d86d",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "shorts/shorts-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#3c498d",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "shorts/shorts-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#71014b",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "shorts/shorts-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#b80504",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "shorts/shorts-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#9f62f3",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "shorts/shorts-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#81b430",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "shorts/shorts-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     918,
+     777,
+     252,
+     295
+    ]
+   }
+  ],
+  "ShoulderBags": [
+   {
+    "group": "shoulder_left-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#5b5f4c",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_left-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#7981a0",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_left-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#81b7ab",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_left-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#cf7a00",
+      "tags": [
+       "cafe"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_left-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#846458",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_left-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#3f2c61",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_left-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#e99aab",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_left-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#db9d8b",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_left-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#19181d",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_left-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#6b0346",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_left-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     911,
+     538,
+     217,
+     380
+    ]
+   },
+   {
+    "group": "shoulder_right-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#0036ac",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_right-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#523d3b",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_right-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#f1ca64",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_right-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#6b0247",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_right-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#ac0402",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_right-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#1d653e",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_right-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#e14274",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_right-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#6b9be2",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_right-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#dcc4b1",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_right-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#15151b",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "shoulderbags/shoulder_right-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     954,
+     524,
+     210,
+     385
+    ]
+   }
+  ],
+  "Skirts": [
+   {
+    "group": "skirt-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#8f8857",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "skirts/skirt-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#1b1d2a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "skirts/skirt-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#ad0707",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "skirts/skirt-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#7bb0ed",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "skirts/skirt-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#660545",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "skirts/skirt-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#1d603e",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "skirts/skirt-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#e9a5ba",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "skirts/skirt-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#4d1690",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "skirts/skirt-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#91bebb",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "skirts/skirt-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#d88604",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "skirts/skirt-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     899,
+     782,
+     308,
+     333
+    ]
+   },
+   {
+    "group": "skirt-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#606a59",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "skirts/skirt-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#b60018",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "skirts/skirt-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#1a1c27",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "skirts/skirt-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#70a4ea",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "skirts/skirt-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#f79fa1",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "skirts/skirt-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#480e83",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "skirts/skirt-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#93c8c0",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "skirts/skirt-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#f9d86d",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "skirts/skirt-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#ec4a7e",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "skirts/skirt-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#e9d7c9",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "skirts/skirt-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     908,
+     782,
+     272,
+     670
+    ]
+   },
+   {
+    "group": "skirt-3",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#97cbc4",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "skirts/skirt-3_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#dcdeec",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "skirts/skirt-3_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#cf5d70",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "skirts/skirt-3_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#606a59",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "skirts/skirt-3_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#003dc1",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "skirts/skirt-3_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#71024c",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "skirts/skirt-3_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#bc0604",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "skirts/skirt-3_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#f0bfbe",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "skirts/skirt-3_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#1b1d29",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "skirts/skirt-3_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#fbc922",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "skirts/skirt-3_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     883,
+     782,
+     285,
+     740
+    ]
+   }
+  ],
+  "Socks": [
+   {
+    "group": "socks-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#e0e3ef",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "socks/socks-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#a0d2cb",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "socks/socks-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#facf29",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "socks/socks-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#c50706",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "socks/socks-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#71014c",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "socks/socks-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#1a1b27",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "socks/socks-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#f45a8f",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "socks/socks-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#eab0a1",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "socks/socks-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#7cb7f6",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "socks/socks-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#a162f4",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "socks/socks-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     878,
+     1509,
+     207,
+     222
+    ]
+   }
+  ],
+  "Stockings": [
+   {
+    "group": "stockings-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#c20705",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "stockings/stockings-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#fadc70",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "stockings/stockings-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#01463a",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "stockings/stockings-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#616a59",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "stockings/stockings-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#97cbc4",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "stockings/stockings-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#1a1c27",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "stockings/stockings-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#970075",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "stockings/stockings-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#f5a6bc",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "stockings/stockings-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#ecdacc",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "stockings/stockings-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#73a8ed",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "stockings/stockings-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     878,
+     1242,
+     235,
+     488
+    ]
+   }
+  ],
+  "Swimsuits": [
+   {
+    "group": "swimsuit-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#14151f",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "swimsuits/swimsuit-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#e25f93",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "swimsuits/swimsuit-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#6d9ee5",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "swimsuits/swimsuit-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#420b78",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "swimsuits/swimsuit-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#f5b91c",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "swimsuits/swimsuit-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#e03111",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "swimsuits/swimsuit-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#1f6a42",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "swimsuits/swimsuit-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#cfd3e4",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "swimsuits/swimsuit-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#90006f",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "swimsuits/swimsuit-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#c896b1",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "swimsuits/swimsuit-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     921,
+     536,
+     230,
+     435
+    ]
+   }
+  ],
+  "Tops": [
+   {
+    "group": "top-1",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#a47251",
+      "tags": [
+       "naranja"
+      ],
+      "files": {
+       "main": "tops/top-1_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#dda8a0",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "tops/top-1_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#586153",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "tops/top-1_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#b00426",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "tops/top-1_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#f6d56b",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "tops/top-1_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#70024a",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "tops/top-1_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#272f27",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "tops/top-1_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#b7bac9",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "tops/top-1_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#8fc4bc",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "tops/top-1_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#003cbd",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "tops/top-1_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     856,
+     493,
+     365,
+     343
+    ]
+   },
+   {
+    "group": "top-2",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#751550",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "tops/top-2_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#75adee",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "tops/top-2_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#fde374",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "tops/top-2_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#9bc8c0",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "tops/top-2_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#977971",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "tops/top-2_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#8f58dd",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "tops/top-2_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#ab0427",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "tops/top-2_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#8fc23a",
+      "tags": [
+       "verde"
+      ],
+      "files": {
+       "main": "tops/top-2_8.webp"
+      }
+     },
+     {
+      "id": "9",
+      "hex": "#babec3",
+      "tags": [
+       "blanco"
+      ],
+      "files": {
+       "main": "tops/top-2_9.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#1c1d28",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "tops/top-2_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     919,
+     538,
+     208,
+     270
+    ]
+   },
+   {
+    "group": "top-3",
+    "variants": [
+     {
+      "id": "1",
+      "hex": "#f8d56a",
+      "tags": [
+       "amarillo"
+      ],
+      "files": {
+       "main": "tops/top-3_1.webp"
+      }
+     },
+     {
+      "id": "2",
+      "hex": "#9b60f0",
+      "tags": [
+       "morado"
+      ],
+      "files": {
+       "main": "tops/top-3_2.webp"
+      }
+     },
+     {
+      "id": "3",
+      "hex": "#503c3c",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "tops/top-3_3.webp"
+      }
+     },
+     {
+      "id": "4",
+      "hex": "#b10426",
+      "tags": [
+       "rojo"
+      ],
+      "files": {
+       "main": "tops/top-3_4.webp"
+      }
+     },
+     {
+      "id": "5",
+      "hex": "#930071",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "tops/top-3_5.webp"
+      }
+     },
+     {
+      "id": "6",
+      "hex": "#6da0e6",
+      "tags": [
+       "azul"
+      ],
+      "files": {
+       "main": "tops/top-3_6.webp"
+      }
+     },
+     {
+      "id": "7",
+      "hex": "#89c1b8",
+      "tags": [
+       "azul",
+       "verde"
+      ],
+      "files": {
+       "main": "tops/top-3_7.webp"
+      }
+     },
+     {
+      "id": "8",
+      "hex": "#f3a1b7",
+      "tags": [
+       "rosa"
+      ],
+      "files": {
+       "main": "tops/top-3_8.webp"
+      }
+     },
+     {
+      "id": "10",
+      "hex": "#171924",
+      "tags": [
+       "negro"
+      ],
+      "files": {
+       "main": "tops/top-3_10.webp"
+      }
+     }
+    ],
+    "bbox": [
+     879,
+     529,
+     295,
+     272
+    ]
+   }
+  ]
+ }
+}
