@@ -7,14 +7,16 @@ export const LAYER_Z: Record<LayerId, number> = {
   hairFront: 80, hairAcc: 84, glasses: 86, hat: 88, bag: 90, stickers: 95,
   // Paquetes ilustrados: cinturón sobre el vestido, guantes sobre mangas, velo sobre el cabello.
   belt: 52, gloves: 66, veil: 86.5, handL: 91, handR: 91.5,
+  // Medias/calcetas bajo los zapatos; bufanda sobre la chamarra.
+  legwear: 25, scarf: 58,
 };
 
 export const WEAR_SLOTS: WearSlot[] = [
   'shoes', 'bottom', 'top', 'dress', 'outer', 'necklace', 'earrings', 'bracelet', 'ring',
-  'glasses', 'hairAcc', 'hat', 'bag', 'gloves', 'belt', 'veil', 'handL', 'handR',
+  'glasses', 'hairAcc', 'hat', 'bag', 'gloves', 'belt', 'veil', 'handL', 'handR', 'legwear', 'scarf',
 ];
-export const CLOTHES_SLOTS: WearSlot[] = ['dress', 'top', 'bottom', 'outer', 'belt', 'gloves', 'shoes'];
-export const ACCESSORY_SLOTS: WearSlot[] = ['hat', 'veil', 'earrings', 'necklace', 'bracelet', 'ring', 'glasses', 'hairAcc', 'bag', 'handL', 'handR'];
+export const CLOTHES_SLOTS: WearSlot[] = ['dress', 'top', 'bottom', 'outer', 'legwear', 'belt', 'gloves', 'shoes'];
+export const ACCESSORY_SLOTS: WearSlot[] = ['hat', 'veil', 'scarf', 'earrings', 'necklace', 'bracelet', 'ring', 'glasses', 'hairAcc', 'bag', 'handL', 'handR'];
 
 export const MAKEUP_ORDER: MakeupKind[] = [
   'freckles', 'blush', 'eyeshadow', 'liner', 'lashes', 'brows', 'lips', 'gloss', 'sparkle',
@@ -45,4 +47,5 @@ export const SLOT_THUMB: Record<WearSlot, [number, number, number, number]> = {
   glasses: [160, 210, 280, 130], hairAcc: [0, -40, 160, 130], hat: [90, 0, 420, 260], bag: [340, 600, 170, 210],
   // Solo se usan como respaldo: los ítems ilustrados traen su propio `thumb`.
   gloves: [160, 420, 280, 260], belt: [200, 540, 200, 120], veil: [90, 0, 420, 600], handL: [100, 560, 200, 220], handR: [300, 560, 200, 220],
+  legwear: [200, 650, 200, 330], scarf: [220, 400, 160, 160],
 };

@@ -49,6 +49,8 @@ export const KIND_NOUNS: Record<string, Noun> = {
   'tutú': { w: 'tutú', g: 'm', pl: false }, zapatillas: { w: 'zapatillas', g: 'f', pl: true },
   velo: { w: 'velo', g: 'm', pl: false }, guantes: { w: 'guantes', g: 'm', pl: true },
   'cinturón': { w: 'cinturón', g: 'm', pl: false },
+  calcetas: { w: 'calcetas', g: 'f', pl: true }, medias: { w: 'medias', g: 'f', pl: true },
+  bufanda: { w: 'bufanda', g: 'f', pl: false },
 };
 
 export const ACCESSORY_SLOTS: WearSlot[] = ['necklace', 'earrings', 'bracelet', 'ring', 'glasses', 'hairAcc', 'hat', 'bag'];
