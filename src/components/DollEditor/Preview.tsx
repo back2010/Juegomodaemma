@@ -46,8 +46,9 @@ export const MakeupPreview = memo(function MakeupPreview({ kind, styleId, color,
 });
 
 export const HairPreview = memo(function HairPreview({ styleId, color, dollId }: { styleId: string; color: HairColor; dollId: string }) {
-  const look = { ...base(dollId), hair: { styleId, color } };
   const doll = catalog.doll(dollId);
+  // Ilustradas: con ojos y labios para que la miniatura no salga "sin cara".
+  const look = { ...base(dollId), hair: { styleId, color }, ...(doll?.crops ? { makeup: defaultLookFor(dollId).makeup } : {}) };
   // Muñecas ilustradas: el cabello se ve mejor sobre la cara completa (cuerpo + rasgos).
   const only: LayerId[] = doll?.crops ? ['hairBack', 'body', 'face', 'makeup', 'hairFront'] : ['hairBack', 'head', 'face', 'hairFront'];
   return <DollRenderer look={look} only={only} crop={doll?.crops?.hair ?? [100, 50, 400, 560]} />;

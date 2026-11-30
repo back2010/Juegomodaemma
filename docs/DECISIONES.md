@@ -23,3 +23,7 @@
   peinados y maquillaje del catálogo; cada elemento tiene `family` y la muñeca solo usa su familia. El arte
   SVG original queda en el catálogo (pruebas/respaldo) pero el juego solo muestra `playableDolls`.
 - D17. Los recursos de paquetes comprados no deben publicarse sueltos: el repositorio debe ser privado.
+- D18. Fondos comprados (`src/packs/fondos`): elegibles para las pantallas (botón en la barra) y primeros en la foto.
+- D19. `src/packs/createPack.tsx` es la fábrica común de paquetes ilustrados; cada paquete es una familia.
+  Segundo paquete: "estudiante" (Student Girl, 10 tonos de piel, sin ropa interior: se usa el traje de baño
+  como base fija). Slots nuevos: `legwear` (leggings, calcetas, medias) y `scarf` (bufanda).
